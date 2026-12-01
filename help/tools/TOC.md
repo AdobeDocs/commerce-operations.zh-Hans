@@ -4,9 +4,9 @@ user-guide-description: 了解可与Adobe Commerce一起使用的各种工具、
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: b46bc52dc5a1c8ba561b06eec55ef9590fe8e486
+source-git-commit: 1f388720e86b049a7fc05bfcced965ab74f239d5
 workflow-type: tm+mt
-source-wordcount: '11436'
+source-wordcount: '11453'
 ht-degree: 0%
 ---
 
@@ -1100,6 +1100,7 @@ ht-degree: 0%
       - [ACP2E-4741：保存链接的产品会使用自定义库存隐藏店面中的其他产品](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-84/acp2e-4741.md)
     - v1.1.85 {#v1-1-85}
       - [概述： [!DNL Quality Patches Tool] (QPT) v1.1.85](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/overview.md)
+      - [ACP2E-5077：并发的customerCart GraphQL查询或POST /V1/carts/我的REST请求创建重复的活动购物车](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5077.md)
       - [ACP2E-3991：未正确确定客户端IP地址](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-3991.md)
       - [ACP2E-4929：“比较产品”页面上的属性标签显示不同商店视图的翻译，而不是当前商店视图](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)
     - v1.1.86 {#v1-1-86}
