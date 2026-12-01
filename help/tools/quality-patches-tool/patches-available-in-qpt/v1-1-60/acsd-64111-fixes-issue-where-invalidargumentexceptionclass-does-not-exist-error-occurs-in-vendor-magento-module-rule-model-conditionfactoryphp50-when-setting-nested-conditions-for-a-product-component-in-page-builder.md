@@ -1,24 +1,21 @@
 ---
-title: ACSD-64111：修复了在 [!DNL Page Builder]中设置产品组件的嵌套条件时出现*InvalidArgumentException：类不存在*错误
+title: ACSD-64111：修复了在[!DNL Page Builder]中设置产品组件的嵌套条件时出现*InvalidArgumentException：类不存在*错误
 description: 应用ACSD-64111修补程序以修复Adobe Commerce问题，该问题导致在Page Builder中将条件组合添加到产品小部件条件会引发InvalidArgumentException，因为vendor/magento/module-rule/Model/ConditionFactory.php中不存在该类。
 feature: Products, Page Builder
 role: Admin, Developer
 exl-id: dc39c65b-fb78-4105-b0e8-92a78b49adaf
 type: Troubleshooting
-source-git-commit: 4266dbeca837bc62e5a76b2ef22b065a3452e088
+source-git-commit: 4e4eca3fd920327645823f94f8ab072a7599e9ab
 workflow-type: tm+mt
-source-wordcount: '406'
+source-wordcount: '398'
 ht-degree: 0%
-
 ---
-
 # ACSD-64111：修复了在[!DNL Page Builder]中设置产品组件的嵌套条件时出现&#x200B;*InvalidArgumentException：类不存在*&#x200B;错误
 
 ACSD-64111修补程序修复了以下问题： *InvalidArgumentException：类不存在*，在[!DNL Page Builder]中为产品组件设置嵌套条件时在`vendor/magento/module-rule/Model/ConditionFactory.php:50`中发生错误。 安装[[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.60时，此修补程序可用。 修补程序ID为ACSD-64111。 请注意，该问题计划在Adobe Commerce 2.4.8中修复。
 
 ## 受影响的产品和版本
 
-**为Adobe Commerce版本创建了修补程序：**
 
 * Adobe Commerce（所有部署方法） 2.4.6-p8
 
@@ -28,7 +25,7 @@ ACSD-64111修补程序修复了以下问题： *InvalidArgumentException：类�
 
 >[!NOTE]
 >
->该修补程序可能适用于具有新[!DNL Quality Patches Tool]发行版本的其他版本。 要检查修补程序是否与您的Adobe Commerce版本兼容，请将`magento/quality-patches`包更新到最新版本，并在[[!DNL Quality Patches Tool]：搜索修补程序页面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans)上检查兼容性。 使用修补程序ID作为搜索关键字来查找修补程序。
+>该修补程序可能适用于具有新[!DNL Quality Patches Tool]发行版本的其他版本。 要检查修补程序是否与您的Adobe Commerce版本兼容，请将`magento/quality-patches`包更新到最新版本，并在[[!DNL Quality Patches Tool]：搜索修补程序页面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html)上检查兼容性。 使用修补程序ID作为搜索关键字来查找修补程序。
 
 ## 问题
 
@@ -42,7 +39,7 @@ ACSD-64111修补程序修复了以下问题： *InvalidArgumentException：类�
 1. 展开&#x200B;**[!UICONTROL Content]**&#x200B;部分并单击&#x200B;**[!UICONTROL Edit with Page Builder]**。
 1. 添加新行，然后添加&#x200B;**[!UICONTROL Products]**&#x200B;构件。
 1. 配置&#x200B;**[!UICONTROL Products]**&#x200B;小组件。
-1. 选择&#x200B;**[!UICONTROL Select Products By]**&#x200B;下的&#x200B;**[!UICONTROL Condition]**。
+1. Select **[!UICONTROL Select Products By]**&#x200B;下的&#x200B;**[!UICONTROL Condition]**。
 1. 添加新条件并从下拉列表中选择&#x200B;**[!UICONTROL Conditions Combination]**。
 
 <u>预期的结果</u>：
@@ -60,7 +57,7 @@ ACSD-64111修补程序修复了以下问题： *InvalidArgumentException：类�
 要应用单独的修补程序，请根据您的部署方法使用以下链接：
 
 * Adobe Commerce或Magento Open Source内部部署： [!DNL Quality Patches Tool]指南中的[[!DNL Quality Patches Tool] >使用情况](/help/tools/quality-patches-tool/usage.md)。
-* 云基础架构上的Adobe Commerce：云基础架构上的Commerce指南中的[升级和修补程序>应用修补程序](https://experienceleague.adobe.com/zh-hans/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
+* 云基础架构上的Adobe Commerce：云基础架构上的Commerce指南中的[升级和修补程序>应用修补程序](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
 
 
 ## 相关阅读
