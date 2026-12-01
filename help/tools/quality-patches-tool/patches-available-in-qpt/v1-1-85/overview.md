@@ -49,7 +49,7 @@ role_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 9098bc31c9700adc972b2d6cf50d0ef67c3e6e8b
+source-git-commit: 73b960d8735c3bfc493bbafc77f0d5857ee047b2
 workflow-type: tm+mt
 source-wordcount: '359'
 ht-degree: 0%
@@ -67,7 +67,7 @@ QPT v1.1.85包含以下修补程序：
 1. **ACP2E-5088**：修复了会话过期时客户永久购物车被清除的问题。
 1. **[ACP2E-3991](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-3991.md)**：修复了未正确确定客户端IP地址的问题。
 1. **[ACP2E-5092](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5092.md)**：修复了以下问题：当没有区域保存的公司地址稍后将区域添加到其国家/地区时，“公司配置文件”页面和“管理员客户编辑”页面显示错误。
-1. **ACP2E-5124**：修复了当&#x200B;**[!UICONTROL Validation Strategy]**&#x200B;设置为&#x200B;**[!UICONTROL Stop on Error]**&#x200B;时，验证失败后，**[!UICONTROL Import]**&#x200B;按钮在验证结果中保持可用的问题。
+1. **[ACP2E-5124](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5124.md)**：修复了当&#x200B;**[!UICONTROL Validation Strategy]**&#x200B;设置为&#x200B;**[!UICONTROL Stop on Error]**&#x200B;时，验证失败后，**[!UICONTROL Import]**&#x200B;按钮在验证结果中保持可用的问题。
 1. **[AC-17456](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/ac-17456.md)**：修复了在管理面板的“设计配置”页面上编辑“全局范围”时，在PHP 8.4和8.5上返回HTTP 500错误的问题。
 1. **[ACP2E-5212](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5212.md)**：修复了&#x200B;**[!UICONTROL Quick Order]**&#x200B;接受使用`.csv`扩展名重命名的非CSV文件的问题。
 1. **[ACP2E-5300](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5300.md)**：修复了在“管理面板订单”网格中搜索多个以空格分隔或逗号分隔的订单编号时，关键词未返回匹配订单的问题。
