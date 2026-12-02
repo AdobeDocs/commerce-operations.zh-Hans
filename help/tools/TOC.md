@@ -4,9 +4,9 @@ user-guide-description: 了解可与Adobe Commerce一起使用的各种工具、
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: b5fcab2851e57e0b195514dd987e32b4f1f7a972
+source-git-commit: c0da5d579e08f71ef0147258a2d67793c1df5d39
 workflow-type: tm+mt
-source-wordcount: '11584'
+source-wordcount: '11666'
 ht-degree: 0%
 ---
 
@@ -1114,6 +1114,11 @@ ht-degree: 0%
       - [ACP2E-4929：“比较产品”页面上的属性标签显示不同商店视图的翻译，而不是当前商店视图](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)
     - v1.1.86 {#v1-1-86}
       - [概述： [!DNL Quality Patches Tool] (QPT) v1.1.86](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/overview.md)
+      - [ACP2E-5254：在清除缓存之前，客户打开申请列表时不会显示添加到申请列表中的产品](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5254.md)
+      - [ACP2E-5094：设置MAGENTO_DC_*环境变量时，页面加载速度较慢](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5094.md)
+      - [ACP2E-5221：如果在安装中启用了快速订购功能，则在安装许多商店和客户组时，目录产品权限索引器需要较长时间](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5221.md)
+      - [ACP2E-5185：当存储有多个URL重写时，在类别树中移动类别会显示错误或需要几分钟的时间](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5185.md)
+      - [ACP2E-5146：当客户具有相同ID时，仅限特定网站的管理员用户无法删除客户](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5146.md)
       - [ACP2E-5280：客户在启用类别权限的情况下登录时遇到错误](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5280.md)
       - [ACP2E-5248：没有&#x200B;**[!UICONTROL Edit Product Status]**&#x200B;权限的管理用户在PHP 8.5的&#x200B;**[!UICONTROL Add Product]**&#x200B;页面上看到弃用错误](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5248.md)
       - [ACP2E-5425：客户会收到同一订单的重复订单确认电子邮件](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5425.md)
