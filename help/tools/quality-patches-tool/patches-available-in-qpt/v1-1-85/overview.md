@@ -44,9 +44,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: d7a9463a2016aa1a7ef650705be88563f74f5e87
+source-git-commit: 9c355c2f4db63865cdba7fe5a65257456598a2f4
 workflow-type: tm+mt
-source-wordcount: '296'
+source-wordcount: '347'
 ht-degree: 0%
 ---
 
@@ -56,6 +56,8 @@ ht-degree: 0%
 
 QPT v1.1.85包含以下修补程序：
 
+1. **[ACP2E-5354](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5354.md)**：修复了通过REST API更新客户导致与公司帐户关联的客户在管理客户网格中出现多次的问题。
+1. **ACP2E-5208**：修复了在每个Storefront页面导航中重新加载&#x200B;**[!UICONTROL Requisition List]**&#x200B;部分的问题，即使未进行任何更改也是如此。
 1. **[ACP2E-5075](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5075.md)**：修复了类别条件为的固定金额购物车价格规则在规则仅与捆绑包父产品匹配时将折扣错误地应用于动态价格捆绑包产品的所有子项的问题。
 1. **[ACP2E-4929](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)**：修复了&#x200B;**[!UICONTROL Compare Products]**&#x200B;页面上的属性标签显示来自其他商店视图（而非当前商店视图）的翻译的问题。
 1. **[ACP2E-5077](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5077.md)**：修复了并发的`customerCart`个GraphQL查询或`POST /V1/carts/mine`个REST请求为尚未拥有有效购物车的客户创建重复的活动购物车的问题。
