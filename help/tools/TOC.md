@@ -4,9 +4,9 @@ user-guide-description: 了解可与Adobe Commerce一起使用的各种工具、
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: d7a9463a2016aa1a7ef650705be88563f74f5e87
+source-git-commit: b5fcab2851e57e0b195514dd987e32b4f1f7a972
 workflow-type: tm+mt
-source-wordcount: '11555'
+source-wordcount: '11584'
 ht-degree: 0%
 ---
 
@@ -1100,6 +1100,8 @@ ht-degree: 0%
       - [ACP2E-4741：保存链接的产品会使用自定义库存隐藏店面中的其他产品](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-84/acp2e-4741.md)
     - v1.1.85 {#v1-1-85}
       - [概述： [!DNL Quality Patches Tool] (QPT) v1.1.85](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/overview.md)
+      - [ACP2E-5208：申购单列表部分在每次店面页面导航时重新加载，无任何更改](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5208.md)
+      - [ACP2E-5354：更新REST API后，公司帐户客户在管理员客户网格中出现多次](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5354.md)
       - [ACP2E-5088：当客户会话过期时，会清除永久购物车](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5088.md)
       - [ACP2E-5124：当验证策略出错时停止时，验证失败后验证结果中会提供导入按钮](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5124.md)
       - [AC-17456：在PHP 8.4和8.5的“设计配置”页面上编辑“全局范围”时出现HTTP 500错误](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/ac-17456.md)
