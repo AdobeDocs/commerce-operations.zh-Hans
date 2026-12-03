@@ -19,9 +19,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+source-git-commit: a3013213045d429e3534415b035c1967d5f57d72
 workflow-type: tm+mt
-source-wordcount: '222'
+source-wordcount: '237'
 ht-degree: 0%
 ---
 # [!DNL Quality Patches Tool]：用于高质量修补程序的自助服务工具
@@ -43,4 +43,6 @@ ht-degree: 0%
 ## 相关阅读
 
 * [Quality Patches Tool中提供的修补程序](/help/tools/quality-patches-tool/usage.md)
-* [质量修补程序工具发行说明](/help/tools/quality-patches-tool/release-notes.md)
+* 质量修补程序工具发行说明 {#quality-patches-tool-release-notes}
+  * [Quality Patches Tool v1.0.3-1.0.26发行说明](/help/tools/quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-0-x.md)
+  * [质量修补程序工具v1.1.0 - 1.1.X发行说明](/help/tools/quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-1-x.md)

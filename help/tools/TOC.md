@@ -4,9 +4,9 @@ user-guide-description: 了解可与Adobe Commerce一起使用的各种工具、
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: c0da5d579e08f71ef0147258a2d67793c1df5d39
+source-git-commit: fe210a5f1afc3ddc69146f2dd1332cc16cb25bec
 workflow-type: tm+mt
-source-wordcount: '11666'
+source-wordcount: '11739'
 ht-degree: 0%
 ---
 
@@ -55,7 +55,9 @@ ht-degree: 0%
   - [[!DNL Quality Patches Tool]：用于高质量修补程序的自助服务工具](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md)
   - [[!DNL Quality Patches Tool]：搜索修补程序](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans){target="_blank"}
   - [使用情况](quality-patches-tool/usage.md)
-  - [发行说明](quality-patches-tool/release-notes.md)
+  - 质量修补程序工具发行说明 {#quality-patches-tool-release-notes}
+    - [质量修补程序工具v1.1.0 - 1.1.X发行说明](quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-1-x.md)
+    - [Quality Patches Tool v1.0.3-1.0.26发行说明](quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-0-x.md)
   - Quality Patches Tool中提供的修补程序 {#patches-available-in-qpt}
     - [概述](quality-patches-tool/patches-available-in-qpt/patches-available-in-qpt-tool-overview.md)
     - v1.1.0 {#v1-1-0}
@@ -1114,6 +1116,9 @@ ht-degree: 0%
       - [ACP2E-4929：“比较产品”页面上的属性标签显示不同商店视图的翻译，而不是当前商店视图](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)
     - v1.1.86 {#v1-1-86}
       - [概述： [!DNL Quality Patches Tool] (QPT) v1.1.86](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/overview.md)
+      - [ACP2E-5295：在库存索引器之后运行时，并行产品价格重新索引失败，并出现子进程错误](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5295.md)
+      - [ACP2E-5057：当目录价格范围设置为网站时，GraphQL返回全局捆绑包选项价格而非网站价格](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5057.md)
+      - [ACP2E-5333：使用“订单总数”条件刷新客户区段且不是运算符，失败并显示未知运算符错误](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5333.md)
       - [ACP2E-5254：在清除缓存之前，客户打开申请列表时不会显示添加到申请列表中的产品](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5254.md)
       - [ACP2E-5094：设置MAGENTO_DC_*环境变量时，页面加载速度较慢](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5094.md)
       - [ACP2E-5221：如果在安装中启用了快速订购功能，则在安装许多商店和客户组时，目录产品权限索引器需要较长时间](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5221.md)

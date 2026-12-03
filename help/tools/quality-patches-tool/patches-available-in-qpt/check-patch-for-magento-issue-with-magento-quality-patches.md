@@ -20,9 +20,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 28065887dc2539b1e594792cbbff3bfff146163a
+source-git-commit: a3013213045d429e3534415b035c1967d5f57d72
 workflow-type: tm+mt
-source-wordcount: '445'
+source-wordcount: '456'
 ht-degree: 0%
 ---
 # 使用Quality Patches Tool检查Adobe Commerce问题的修补程序
@@ -72,5 +72,7 @@ ht-degree: 0%
 
 ## 相关阅读
 
-* 开发人员文档中的[Quality Patches Tool发行说明](/help/tools/quality-patches-tool/release-notes.md)。
+* 质量修补程序工具发行说明 {#quality-patches-tool-release-notes}
+  * [Quality Patches Tool v1.0.3-1.0.26发行说明](/help/tools/quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-0-x.md)
+  * [质量修补程序工具v1.1.0 - 1.1.X发行说明](/help/tools/quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-1-x.md)
 * [如何应用Adobe](https://experienceleague.adobe.com/zh-hans/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/how-to-apply-a-composer-patch-provided-by-magento)在&#x200B;_Adobe支持和工具指南_&#x200B;中提供的编辑器修补程序。
