@@ -4,9 +4,9 @@ user-guide-description: 了解可与Adobe Commerce一起使用的各种工具、
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: 490a2d6e115fd0f766cc68480f5e232f3de6f123
+source-git-commit: fe210a5f1afc3ddc69146f2dd1332cc16cb25bec
 workflow-type: tm+mt
-source-wordcount: '11704'
+source-wordcount: '11739'
 ht-degree: 0%
 ---
 
@@ -53,7 +53,7 @@ ht-degree: 0%
   - [Adobe Commerce的受管警报： CPU警告警报](/help/tools/managed-alerts-for-adobe-commerce/managed-alerts-for-magento-commerce-cpu-warning-alert.md)
 - Quality Patches工具 {#quality-patches-tool}
   - [[!DNL Quality Patches Tool]：用于高质量修补程序的自助服务工具](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md)
-  - [[!DNL Quality Patches Tool]：搜索修补程序](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans){target="_blank"}
+  - [[!DNL Quality Patches Tool]：搜索修补程序](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html){target="_blank"}
   - [使用情况](quality-patches-tool/usage.md)
   - 质量修补程序工具发行说明 {#quality-patches-tool-release-notes}
     - [质量修补程序工具v1.1.0 - 1.1.X发行说明](quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-1-x.md)
@@ -903,8 +903,8 @@ ht-degree: 0%
       - [ACSD-67603：启用图像包含功能的产品，其Sitemap生成过程将需要较长的处理时间](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-71/acsd-67603.md)
       - [ACSD-67093：使用日期范围筛选器通过GraphQL检索订单时，会返回错误结果](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-71/acsd-67093.md)
       - [ACSD-67652：在GraphQL调用中将捆绑产品状态返回为缺货，并且子产品和父产品有库存](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-71/acsd-67652.md)
-      - [ACSD-60624：上传 [!DNL Page Builder]中图像、横幅和滑块部分中的空内容图像失败](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-71/acsd-60624.md)
-      - [ACSD-67904：如果城市名称包含数字(0-9)、&amp;符号(&amp;)、句点(.)或圆括号()，则无法下达订单](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-71/acsd-67904.md)
+      - [ACSD-60624：上传 [!DNL Page Builder]](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-71/acsd-60624.md)中图像、横幅和滑块部分中的空内容图像失败
+      - [ACSD-67904：如果城市名称包含数字(0-9)、&amp;符号(&amp;)、句点(.)或圆括号()](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-71/acsd-67904.md)，则无法下达订单
       - [ACSD-67459：无法导入描述长度超过65,536个字符的产品](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-71/acsd-67459.md)
     - v1.1.72 {#v1-1-72}
       - [概述： [!DNL Quality Patches Tool] (QPT) v1.1.72](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-72/overview.md)
@@ -1116,6 +1116,8 @@ ht-degree: 0%
       - [ACP2E-4929：“比较产品”页面上的属性标签显示不同商店视图的翻译，而不是当前商店视图](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)
     - v1.1.86 {#v1-1-86}
       - [概述： [!DNL Quality Patches Tool] (QPT) v1.1.86](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/overview.md)
+      - [ACP2E-5295：在库存索引器之后运行时，并行产品价格重新索引失败，并出现子进程错误](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5295.md)
+      - [ACP2E-5057：当目录价格范围设置为网站时，GraphQL返回全局捆绑包选项价格而非网站价格](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5057.md)
       - [ACP2E-5333：使用“订单总数”条件刷新客户区段且不是运算符，失败并显示未知运算符错误](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5333.md)
       - [ACP2E-5254：在清除缓存之前，客户打开申请列表时不会显示添加到申请列表中的产品](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5254.md)
       - [ACP2E-5094：设置MAGENTO_DC_*环境变量时，页面加载速度较慢](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5094.md)
@@ -1156,7 +1158,7 @@ ht-degree: 0%
   - [“警报”选项卡](observation-for-adobe-commerce/alerts-tab.md)
   - [WAF选项卡](observation-for-adobe-commerce/waf-tab.md)
   - [CDN选项卡](observation-for-adobe-commerce/cdn-tab.md)
-  - [&#x200B; [!DNL RabbitMQ] 选项卡](observation-for-adobe-commerce/rabbitmq-tab.md)
+  - [ [!DNL RabbitMQ] 选项卡](observation-for-adobe-commerce/rabbitmq-tab.md)
   - [Cron选项卡](observation-for-adobe-commerce/cron-tab.md)
   - [索引选项卡](observation-for-adobe-commerce/indexing-tab.md)
   - [QuickView选项卡](observation-for-adobe-commerce/oac-quickview-tab.md)
@@ -1184,6 +1186,6 @@ ht-degree: 0%
     - [需要手动迁移的数据](data-migration-tool/migrate-data/manual.md)
     - [数据迁移后的步骤](data-migration-tool/migrate-data/post-migration.md)
   - 资源 {#resources}
-    - [故障排除](https://experienceleague.adobe.com/zh-hans/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/data-migration-tool-troubleshooting)
+    - [故障排除](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/data-migration-tool-troubleshooting)
     - [Changelog](https://github.com/magento/data-migration-tool/blob/2.4/CHANGELOG.md)
-- [返回到操作指南](https://experienceleague.adobe.com/docs/commerce-operations/operational-guides/home.html?lang=zh-Hans)
+- [返回到操作指南](https://experienceleague.adobe.com/docs/commerce-operations/operational-guides/home.html)
