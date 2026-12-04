@@ -44,9 +44,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: a412d5ee22acbe0333d5f65c3dacac8c2ddb4a62
+source-git-commit: 3d633a3d9e4b54bb03796e3732607abdeaa72304
 workflow-type: tm+mt
-source-wordcount: '660'
+source-wordcount: '658'
 ht-degree: 0%
 ---
 # 概述：[!DNL Quality Patches Tool] (QPT) v1.1.86
@@ -74,7 +74,7 @@ QPT v1.1.86包含以下修补程序：
 1. **[ACP2E-5248](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5248.md)**：修复了以下问题：在PHP 8.5上打开&#x200B;**[!UICONTROL Add Product]**&#x200B;页面时，没有&#x200B;**[!UICONTROL Edit Product Status]**&#x200B;权限的Admin用户会看到&#x200B;*null作为数组偏移*&#x200B;弃用错误。
 1. **[ACP2E-5245](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5245.md)**：修复了在首次订购时使用相同地址进行配送和计费的新注册客户在下次结帐期间看到该地址被列出两次的问题。
 1. **[ACP2E-5268](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5268.md)**：修复了将&#x200B;**[!UICONTROL Enable Frontend Resize]**&#x200B;设置为&#x200B;**[!UICONTROL No]**&#x200B;时创建可配置产品失败的问题。
-1. **[ACP2E-5280](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5280.md)**：修复了在启用类别权限的情况下客户登录时遇到错误的问题。
+1. **[ACP2E-5280](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5280.md)**：修复了在启用&#x200B;**[!UICONTROL Category Permissions]**&#x200B;的情况下客户登录时遇到错误的问题。
 1. **[ACP2E-3752](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-3752.md)**：修复了在创建多个产品导入操作时，产品导入处理引发错误&#x200B;*警告：未定义数组键“apply_to”*&#x200B;的问题。
 1. **[ACP2E-5295](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5295.md)**：修复了在同一进程中的&#x200B;**[!UICONTROL Inventory]**&#x200B;索引器之后运行时，并行产品价格重新索引失败并出现错误`Fail in child process`的问题。
 1. **[ACP2E-5298](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5298.md)**：修复了对购物车价格规则具有仅查看访问权限的管理员用户可以生成或删除优惠券代码的问题。
