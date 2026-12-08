@@ -282,7 +282,7 @@ ht-degree: 1%
 | 导出配置 | `system/full_page_cache/varnish/export_button_version4` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | 日志中保存的天数 | `system/bulk/lifetime` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | 媒体存储 | `system/media_storage_configuration/media_storage` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
-| 选择媒体数据库 | `system/media_storage_configuration/media_database` （在Commerce 2.4.3中已弃用） | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
+| Select媒体数据库 | `system/media_storage_configuration/media_database` （在Commerce 2.4.3中已弃用） | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | 环境更新时间 | `system/media_storage_configuration/configuration_update_time` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | 保存文件，天 | `system/magento_scheduled_import_export_log/save_days` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | 启用计划文件历史记录清理 | `system/magento_scheduled_import_export_log/enabled` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
