@@ -23,9 +23,9 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+source-git-commit: 26d4813c28a6b13b1e12d038748c9d22b728bb30
 workflow-type: tm+mt
-source-wordcount: '1223'
+source-wordcount: '1431'
 ht-degree: 0%
 ---
 # [!DNL Commerce Version Tool]疑难解答
@@ -216,6 +216,24 @@ Failed to forward-apply prerequisite 247p9-2026-04-001-EE when preparing dry-run
 - 将结果与相关安全修补程序发行说明进行比较。
 - 确认检查的代码库与要报告的已部署环境相匹配。
 - 如果未知状态阻止修正计划，请联系Adobe Commerce支持。
+
+### 未知的CVE状态 {#unknown-cve-status}
+
+如果`vulnerability_status`中的常见漏洞和暴露(CVE)条目的状态为`UNKNOWN`，则[!DNL CVT]无法确定安装是否受该CVE的保护。 此状态不会确认修补程序是否丢失或安装是否受保护。
+
+`UNKNOWN` CVE状态可能来自工具无法分类的相关修补程序，列在`unknown_patches`下。 自定义代码会阻止修补程序检测检查与预期的代码匹配。
+
+要调查，请执行以下操作：
+
+1. 查看`unknown_patches`并使用修补程序注册表识别与CVE关联的修补程序。
+1. 在调查代码差异之前，请检查`warnings`是否存在注册表或patch-diff访问问题。
+1. 在`var/log/patch_status.log`中查看未知修补程序的正向和反向试运行结果。
+1. 比较未与检查的代码库中的任何自定义项匹配的文件和代码部分。
+1. 解决检测问题后再次运行报告并查看CVE状态。
+
+有关补丁程序检测警告和修正，请参阅前面关于缺少或未知的补丁程序以及补丁程序差异访问的各节。 如果状态仍为`UNKNOWN`，请联系Adobe Commerce支持，其详细信息列于[获取帮助](#getting-help)中。
+
+请不要假定未知CVE状态与报告中的每个修补程序相关。 没有映射到其CVE的修补程序无法生成`UNKNOWN` CVE状态，即使它出现在`missing_patches`下也是如此。
 
 ### 未生成输出
 
