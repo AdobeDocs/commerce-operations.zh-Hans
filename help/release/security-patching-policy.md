@@ -99,7 +99,7 @@ ht-degree: 0%
 1. **确认资格。** 验证您的版本行是否处于其仅安全过渡期内。
 1. **查看安全公告和安装说明。** 确定受影响的漏洞、组件和任何修补程序先决条件。
 1. **确认您的基线版本。** 隔离的安全修补程序仅针对适用版本行的最新安全修补程序发行版（最新的`-p`版本）进行测试。 在应用独立的修补程序之前，请升级到该基线。
-1. **检查已安装的修复。** 使用[Commerce版本工具](../tools/commerce-version-tool/intro.md)识别已安装修补程序和缺少的修补程序。 Cloud客户在手动应用可能已包含的修补程序之前，还应审查其为Commerce版本](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/release-notes/cloud-patches#latest)安装的[Cloud修补程序。
+1. **检查已安装的修复。** 使用[Commerce版本工具](../tools/commerce-version-tool/intro.md)识别已安装修补程序和缺少的修补程序。 Cloud客户在手动应用可能已包含的修补程序之前，还应审查其为Commerce版本[&#128279;](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/release-notes/cloud-patches#latest)安装的Cloud修补程序。
 1. **按顺序应用所有适用的缺失修补程序。** 按照安装说明操作，并使用与已安装的组件版本匹配的文件。 仅应用最新的独立修补程序不包含以前的修补程序。
 1. **验证并部署。** 在暂存环境中测试，通过正常更改流程进行部署，并验证生成的修补程序状态。
 
