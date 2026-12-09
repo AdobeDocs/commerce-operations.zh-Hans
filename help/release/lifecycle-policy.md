@@ -31,7 +31,7 @@ Adobe不提供对第三方服务和软件依赖项（例如PHP和MySQL）的安�
 
 从正式发布(GA)日期开始的标准三年支持期。 标准支持包括质量修复、安全补丁和完整的Adobe Commerce电话支持。
 
-- **质量修复** — 客户可以通过联系[Adobe Commerce支持](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide)或通过自助服务[[!DNL Quality Patches Tool]](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html)访问质量修复。
+- **质量修复** — 客户可以通过联系[Adobe Commerce支持](https://experienceleague.adobe.com/zh-hans/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide)或通过自助服务[[!DNL Quality Patches Tool]](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans)访问质量修复。
 
 - **安全修复** - Adobe在三年支持期内通过累积的[安全修补程序](versioning-policy.md#security-patch-release)提供安全修复。 对于公共漏洞评分系统(CVSS)分数为9.0或更高的漏洞，Adobe还发布了可选的[隔离的关键安全修复](versioning-policy.md#isolated-critical-security-fix)。
 
@@ -221,7 +221,7 @@ Adobe不提供对第三方服务和软件依赖项（例如PHP和MySQL）的安�
 - 您可以访问Adobe的最新功能：AI支持的促销、可组合的店面架构和本机Adobe Experience Cloud集成。
 - 您可以消除循环升级周期。
 
-请联系您的Adobe客户团队以开始迁移评估。 有关产品概述，请参阅[Adobe Commerce as a Cloud Service](https://experienceleague.adobe.com/en/docs/commerce/cloud-service/overview)。
+请联系您的Adobe客户团队以开始迁移评估。 有关产品概述，请参阅[Adobe Commerce as a Cloud Service](https://experienceleague.adobe.com/zh-hans/docs/commerce/cloud-service/overview)。
 
 ### 替代路径：升级到支持的Adobe Commerce云版或内部部署版
 
