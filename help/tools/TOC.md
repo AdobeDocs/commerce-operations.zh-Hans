@@ -53,7 +53,7 @@ ht-degree: 0%
   - [Adobe Commerce的受管警报： CPU警告警报](/help/tools/managed-alerts-for-adobe-commerce/managed-alerts-for-magento-commerce-cpu-warning-alert.md)
 - Quality Patches工具 {#quality-patches-tool}
   - [[!DNL Quality Patches Tool]：用于高质量修补程序的自助服务工具](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md)
-  - [[!DNL Quality Patches Tool]：搜索修补程序](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html){target="_blank"}
+  - [[!DNL Quality Patches Tool]：搜索修补程序](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans){target="_blank"}
   - [使用情况](quality-patches-tool/usage.md)
   - 质量修补程序工具发行说明 {#quality-patches-tool-release-notes}
     - [质量修补程序工具v1.1.0 - 1.1.X发行说明](quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-1-x.md)
@@ -1190,6 +1190,6 @@ ht-degree: 0%
     - [需要手动迁移的数据](data-migration-tool/migrate-data/manual.md)
     - [数据迁移后的步骤](data-migration-tool/migrate-data/post-migration.md)
   - 资源 {#resources}
-    - [故障排除](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/data-migration-tool-troubleshooting)
+    - [故障排除](https://experienceleague.adobe.com/zh-hans/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/data-migration-tool-troubleshooting)
     - [Changelog](https://github.com/magento/data-migration-tool/blob/2.4/CHANGELOG.md)
-- [返回到操作指南](https://experienceleague.adobe.com/docs/commerce-operations/operational-guides/home.html)
+- [返回到操作指南](https://experienceleague.adobe.com/docs/commerce-operations/operational-guides/home.html?lang=zh-Hans)
