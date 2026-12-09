@@ -4,10 +4,10 @@ user-guide-description: 在一个位置访问Adobe Commerce修补程序和服务
 feature: Release Notes
 recommendations: noDisplay, noCatalog
 nudge: true
-source-git-commit: ffc6ecc659b60ec50957942a2102f4b804a8b424
+source-git-commit: 10f9c85ddd73e1ddb8e24c709c4587ad41d3712f
 workflow-type: tm+mt
-source-wordcount: '114'
-ht-degree: 30%
+source-wordcount: '112'
+ht-degree: 31%
 ---
 
 # 发行信息 {#release}
@@ -55,7 +55,7 @@ ht-degree: 30%
 - 规划和策略 {#planning}
   - [生命周期政策](lifecycle-policy.md)
   - [保护Commerce环境所需的操作和截止日期](security-enforcement-policy.md)
-  - [每月安全隔离修补策略](monthly-isolated-security-patches.md)
+  - [安全修补策略](security-patching-policy.md)
   - [版本控制策略](versioning-policy.md)
   - [发布计划](schedule.md)
 - [按版本显示的功能](features.md)

@@ -35,9 +35,9 @@ level_v2:
     internal-label: Experienced
 badgePaas: label="Adobe Commerce on Cloud 2.4.4 — 仅限2.4.9" type="Informative" url="https://experienceleague.adobe.com/zh-hans/docs/commerce/user-guides/product-solutions" tooltip="仅适用于Cloud 2.4.4到2.4.9版本的Adobe Commerce"
 nudge: true
-source-git-commit: 5cfbac0f93bc8f82c1af04057c0d9ac3b1f3abb4
+source-git-commit: 4ccfba681106c8eae3da2589dd68335293c0771f
 workflow-type: tm+mt
-source-wordcount: '2181'
+source-wordcount: '2185'
 ht-degree: 0%
 ---
 
@@ -51,7 +51,7 @@ ht-degree: 0%
 
 在Adobe，我们仍致力于应对不断变化的风险，并确保在云上客户设置符合最高安全标准的Adobe Commerce。 这包括：
 
-1. 每月进行隔离的安全修复，以针对关键漏洞提供更快、更可预测的保护
+1. 每月发布安全修补程序并隔离关键安全修补程序，以针对关键漏洞提供更快、更可预测的保护
 
 2. Commerce的云修补程序包，用于确保交付Adobe修补程序和修补程序，以改进与云环境的集成并允许快速解决关键问题
 
@@ -156,8 +156,8 @@ Adobe将帮助您直接升级这些软件依赖项。
 
 | 云上的Adobe Commerce的当前版本 | 必需操作 | 截止日期 |
 | --- |--- |--- |
-| 版本2.4.4或2.4.5 | 升级到Cloud上的Adobe Commerce版本2.4.9（或最新版本）或迁移到[!DNL Adobe Commerce as a Cloud Service]。<br>原因：在2027年5月31日之前，版本2.4.4和2.4.5将仅接收核心应用程序的有限且独立的安全修复。 这不包括质量修复、对应用程序依赖项（例如，PHP）的兼容性支持或平台依赖项更新。 请参阅Adobe的[生命周期策略](/help/release/lifecycle-policy.md)。 | 2027年6月1日 |
-| 版本2.4.6或2.4.7 | 升级到Cloud上的Adobe Commerce版本2.4.9（或最新版本）或迁移到[!DNL Adobe Commerce as a Cloud Service]。<br>原因：在2027年8月30日之前，版本2.4.6将获得扩展支持，并且在2028年5月31日之前，将仅获得核心应用程序的有限且独立的安全修复。 版本2.4.7将在2027年5月31日之前获得标准支持，并在2028年5月31日之前获得扩展支持。 请参阅Adobe的[生命周期策略](/help/release/lifecycle-policy.md)。 | 2028年6月1日 |
+| 版本2.4.4或2.4.5 | 升级到Cloud上的Adobe Commerce版本2.4.9（或最新版本）或迁移到[!DNL Adobe Commerce as a Cloud Service]。<br>原因：在2027年5月31日之前，版本2.4.4和2.4.5将仅接收核心应用程序的有限隔离安全修补程序。 这不包括质量修复、对应用程序依赖项（例如，PHP）的兼容性支持或平台依赖项更新。 请参阅Adobe的[生命周期策略](/help/release/lifecycle-policy.md)。 | 2027年6月1日 |
+| 版本2.4.6或2.4.7 | 升级到Cloud上的Adobe Commerce版本2.4.9（或最新版本）或迁移到[!DNL Adobe Commerce as a Cloud Service]。<br>原因：版本2.4.6将在2027年8月31日之前获得扩展支持，并将在2028年5月31日之前接收核心应用程序的仅安全级 — p修补程序。 版本2.4.7将在2027年5月31日之前获得标准支持，并在2028年5月31日之前获得扩展支持。 请参阅Adobe的[生命周期策略](/help/release/lifecycle-policy.md)。 | 2028年6月1日 |
 | 版本2.4.8或2.4.9 | 无需Adobe Commerce on Cloud版本升级操作。 操作1中的第三方软件依赖项截止日期仍然适用。<br>原因：未设置截止日期。 | 不适用 |
 
 #### 步骤2：确定升级或迁移路径

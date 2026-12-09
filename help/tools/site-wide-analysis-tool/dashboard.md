@@ -13,9 +13,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+source-git-commit: 10f9c85ddd73e1ddb8e24c709c4587ad41d3712f
 workflow-type: tm+mt
-source-wordcount: '867'
+source-wordcount: '869'
 ht-degree: 0%
 ---
 # [!UICONTROL Dashboard]
@@ -32,7 +32,7 @@ ht-degree: 0%
 [!UICONTROL Upgrade Compatibility Tool]允许您识别何时对自定义功能进行了核心代码更改。
 
 * **[!UICONTROL Security Center Widget]**：显示网站的安全分析。
-所显示的安全信息包括[技术 [!DNL Stack] 版本合规性，符合 [!DNL end of life (EOL)]](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/system-requirements.html?lang=zh-Hans), [Adobe Security Bulletin](https://helpx.adobe.com/cn/security/security-bulletin.html), [Recommendations from the [!DNL Security Scan Tool]](https://experienceleague.adobe.com/docs/commerce-admin/systems/security/security-scan.html?lang=zh-Hans), and [[!DNL Site-Wide Analysis Tool] 最佳实践安全建议](https://experienceleague.adobe.com/docs/commerce-operations/tools/site-wide-analysis-tool/recommendations.html?lang=zh-Hans)。<br>
+所显示的安全信息包括[技术 [!DNL Stack] 版本合规性，符合 [!DNL end of life (EOL)]](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/system-requirements.html?lang=zh-Hans), [Adobe Security Bulletin](https://www.adobe.com/trust/security/bulletins-and-advisories.html), [Recommendations from the [!DNL Security Scan Tool]](https://experienceleague.adobe.com/docs/commerce-admin/systems/security/security-scan.html?lang=zh-Hans), and [[!DNL Site-Wide Analysis Tool] 最佳实践安全建议](https://experienceleague.adobe.com/docs/commerce-operations/tools/site-wide-analysis-tool/recommendations.html?lang=zh-Hans)。<br>
 [[!UICONTROL Security Scan Tool]](https://experienceleague.adobe.com/docs/commerce-admin/systems/security/security-scan.html?lang=zh-Hans)监控Adobe Commerce站点的安全风险。 它可以主动高效地检测商家商店中的恶意软件，并在存在任何安全风险、恶意软件或威胁时通知商家，还可以识别丢失的Adobe Commerce补丁和更新。
 
 * **[!UICONTROL Extensions]**：显示当前安装在Adobe Commerce实例上的扩展。 为此处列出的扩展提供了[Adobe Commerce Marketplace](https://commercemarketplace.adobe.com//extensions.html)信息（如果可用）。

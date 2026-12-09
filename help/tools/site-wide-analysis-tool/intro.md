@@ -13,9 +13,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+source-git-commit: 10f9c85ddd73e1ddb8e24c709c4587ad41d3712f
 workflow-type: tm+mt
-source-wordcount: '649'
+source-wordcount: '653'
 ht-degree: 2%
 ---
 # [!DNL Site-Wide Analysis Tool]
@@ -47,7 +47,7 @@ ht-degree: 2%
     它还包含一个历史图表，用于跟踪网站运行状况随时间的变化。
   - 显示提供指向以下资源的链接的&#x200B;**[!UICONTROL Security Center Widget]**：
     - [符合 [!DNL end of life (EOL)]的技术 [!DNL Stack] 版本合规性](/help/installation/system-requirements.md)
-    - [Adobe安全公告](https://helpx.adobe.com/cn/security/security-bulletin.html)
+    - [Adobe安全公告](https://www.adobe.com/trust/security/bulletins-and-advisories.html)
     - [来自 [!DNL Security Scan Tool]的建议](https://experienceleague.adobe.com/zh-hans/docs/commerce-admin/systems/security/security-scan)
     - [[!DNL Site-Wide Analysis Tool]最佳实践安全建议](/help/tools/site-wide-analysis-tool/recommendations.md)
 
@@ -69,7 +69,7 @@ ht-degree: 2%
 在一个位置查看有关您网站的重要见解。 [!DNL Site-Wide Analysis Tool]允许您从[!UICONTROL Security Center Widget]、[!DNL Upgrade Compatibility Tool]和[!DNL Managed Alerts]直接访问和获取信息。
 
 - **[!UICONTROL Security Center Widget]** — 显示网站的安全分析。<br>
-安全信息包括[技术 [!DNL Stack] 版本符合性 [!DNL end of life (EOL)]](/help/installation/system-requirements.md), [Adobe Security Bulletin](https://helpx.adobe.com/cn/security/security-bulletin.html), [Recommendations from the [!DNL Security Scan Tool]](https://experienceleague.adobe.com/zh-hans/docs/commerce-admin/systems/security/security-scan), and [[!DNL Site-Wide Analysis Tool] 最佳实践安全建议](/help/tools/site-wide-analysis-tool/recommendations.md)。
+安全信息包括[技术 [!DNL Stack] 版本符合性 [!DNL end of life (EOL)]](/help/installation/system-requirements.md), [Adobe Security Bulletin](https://www.adobe.com/trust/security/bulletins-and-advisories.html), [Recommendations from the [!DNL Security Scan Tool]](https://experienceleague.adobe.com/zh-hans/docs/commerce-admin/systems/security/security-scan), and [[!DNL Site-Wide Analysis Tool] 最佳实践安全建议](/help/tools/site-wide-analysis-tool/recommendations.md)。
 
   [[!DNL Security Scan Tool]](https://experienceleague.adobe.com/zh-hans/docs/commerce-admin/systems/security/security-scan)通过主动检测恶意软件并在其存储遭到破坏时向其发出警报，为Adobe Commerce和Magento Open-Source客户提供了对其存储安全状态的实时洞察。
 
