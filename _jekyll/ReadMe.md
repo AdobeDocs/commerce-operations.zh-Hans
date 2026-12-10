@@ -1,21 +1,9 @@
 ---
-product_v2:
-  - id: eadea719-cf89-469b-a6fd-a236a7138047
-    internal-label: Commerce
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-    internal-label: Admin
-  - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
-    internal-label: Developer
-level_v2:
-  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
-    internal-label: Experienced
-source-git-commit: 63e52c8451f368e2d2a36096fc11c7ead62ee94e
+source-git-commit: d02d269fd7ceb987c8f1fe5c0d809778b105e0c6
 workflow-type: tm+mt
-source-wordcount: '704'
+source-wordcount: '1014'
 ht-degree: 0%
 ---
-
 # 概述
 
 此项目使用Rake任务自动执行部分文档工作流。 大多数任务在ExL Commerce文档存储库之间共享，并来自[`adobe-comdox-exl-rake-tasks`](https://github.com/commerce-docs/adobe-comdox-exl-rake-tasks) gem。 下面的一些任务特定于此存储库。
@@ -101,6 +89,34 @@ bundle exec rake whatsnew_feedback
 输入必须已存在。 当您要刷新`bundle exec rake whatsnew_consolidated`时，请单独运行它。 反馈任务不会获取远程内容、读取项目配置或重新生成其输入。
 
 缺少输入或输入格式错误会导致任务失败，而不会替换现有的已过滤包含。 输入文件永远不会被修改，过滤的输出会自动发布。
+
+### `check_product_availability_versions`
+
+根据[`_data/product-availability.yml`](_data/product-availability.yml)中链接的发行说明检查其扩展和服务版本。 使用此任务可以刷新产品可用性数据并确定需要手动审阅的条目。
+
+只更新每个产品支持行中标记为`(latest)`的版本。 所有其他支持行中的版本保持不变。
+
+**用法：**
+
+```sh
+bundle exec rake check_product_availability_versions
+```
+
+该任务不需要任何参数，并且需要网络访问链接的发行说明。 它使用其`docs.Release Notes` URL和`core`值包含`latest`的支持行检查`extensions`和`services`下的每个条目。
+
+当前版本只能包含两部分或三部分的版本号，如`1.2`或`1.2.3`。 该任务请求带有后缀`.md`且不含任何片段的发行说明URL。 跳过第一个标题后，它会在不包含alpha或beta标记的标题中使用第一个版本号。
+
+> **注意：**&#x200B;添加新的扩展或服务时，请将`docs.Release Notes`设置为在页面标题后面的标题中包含最新版本号的页面。 支持的标题示例包括`## Version 1.2.3`、`## Live Search 4.7.2`和`### 2.15.0`。 该任务要求版本标题按照从新到新的顺序排列。 仅正文中的版本号或无法检测到表。 例如，检查[`_data/product-availability.yml`](_data/product-availability.yml)中现有的扩展和服务条目及其链接的发行说明。
+
+**输出：**
+
+- 当检测到的版本不同时，在每个产品的`(latest)`支持行之后立即更新`version`。 这是差异检查，而不是较新版本的比较。
+- 保留数据文件中的其他支持行、注释和格式。
+- 写入`tmp/product-availability-report.md`并将报告打印到控制台，包括需要手动审阅的版本更改和条目。
+
+缺少发行说明URL、当前版本不可用、获取失败以及没有可检测版本的发行说明使受影响的条目保持不变，并显示在报表中。 这些条目不会导致任务失败，因此即使命令成功，也需检查报告。
+
+该任务仅更新YAML数据和报表。 它不会重新生成产品可用性包含。
 
 ### `get_released_versions`
 
