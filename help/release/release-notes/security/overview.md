@@ -2,7 +2,7 @@
 title: 安全修补程序发行说明
 description: 有关支持的版本，请查看Adobe Commerce安全修补程序发行说明，包括安全改进、修复和每个修补程序版本包含的内容。
 exl-id: a3d78211-41ff-4df2-ad29-21465c096027
-last-update: 2026-11-18
+last-update: 2026-12-09
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
@@ -14,7 +14,7 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: cc7d3343d4a08e46235eb0c3ef42631907510a1b
+source-git-commit: 5c11323fedae3b7343996f93cd250398476c16a3
 workflow-type: tm+mt
 source-wordcount: '52'
 ht-degree: 0%
