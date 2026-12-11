@@ -1,6 +1,6 @@
 ---
 title: 安装和使用
-description: 了解如何使用Quality Patches Tool来应用和管理Adobe Commerce的修补程序。 了解测试、应用程序和修补程序管理技术。
+description: 了解如何使用Quality Patches Tool查看、应用、还原和管理Adobe Commerce的质量修补程序。
 exl-id: f9ad37e9-2d0f-4bc8-a98b-6d60b6f56d42
 feature: Configuration, Install
 type: Troubleshooting
@@ -20,30 +20,37 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+source-git-commit: 5219b4574e819db7cb72abdbdfbe30a562e9120c
 workflow-type: tm+mt
-source-wordcount: '944'
+source-wordcount: '1065'
 ht-degree: 0%
 ---
 # 安装和使用
 
-[[!DNL Quality Patches Tool]](https://github.com/magento/quality-patches)提供了由Adobe和Magento Open Source社区开发的各个修补程序。 它允许您应用、还原和查看有关已安装Adobe Commerce版本可用的所有单个修补程序的一般信息。 无论谁开发了修补程序，您都可以将修补程序应用到Adobe Commerce项目。 例如，您可以将社区开发的修补程序应用于Adobe Commerce项目。
+[[!DNL Quality Patches Tool]](https://github.com/magento/quality-patches) (QPT)提供由Adobe和Magento Open Source社区开发的策划后的质量修复集合。 使用QPT查看、应用、还原和管理Adobe Commerce或Magento Open Source安装的修补程序。
 
-观看此[技术视频](https://experienceleague.adobe.com/docs/commerce-learn/tutorials/tools/quality-patch-tool.html?lang=zh-Hans)，了解如何使用Adobe Commerce的Quality Patches Tool。
+QPT通过在计划产品发布之外跨商家群分发为广泛影响而选择的一组重点修复，来补充常规的Adobe Commerce发布周期。 单个错误修复可能无法通过QPT获得，并且修补程序的可用性因Adobe Commerce版本而异。 如果修补程序不可用，则并不一定表示不支持该问题。
+
+QPT旨在提供有针对性的问题解决方案，而非进行中的维护。 对于长期质量修复策略，请升级到最新支持的Adobe Commerce版本。 QPT修补程序可以解决质量问题，并且不会替换所需的安全更新。 在应用修补程序之前，请使用适用的安全修补程序版本保持安装最新，并遵循[Adobe Commerce安全修补策略](/help/release/security-patching-policy.md)。
+
+QPT不会取代Adobe Commerce升级、安全更新过程或自定义开发。
+
+观看[技术视频](https://experienceleague.adobe.com/docs/commerce-learn/tutorials/tools/quality-patch-tool.html)，了解如何使用质量修补程序工具。
 
 >[!INFO]
 >
->有关将修补程序应用于Adobe Commerce项目的说明，请参阅[应用单个修补程序](#apply-individual-patches)。 请参阅[[!DNL Quality Patches Tool]：搜索修补程序](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans)以查看已发布修补程序的完整列表。
+>有关将修补程序应用于Adobe Commerce项目的说明，请参阅[应用单个修补程序](#apply-individual-patches)。
+>请参阅[[!DNL Quality Patches Tool]：搜索修补程序](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html)以查看已发布的修补程序及其支持的Adobe Commerce版本。
 
 >[!WARNING]
 >
->不建议使用[!DNL Quality Patches Tool]来应用大量修补程序，因为它会增加代码的复杂性，并使升级到新版本变得更加困难。
+>应用大量修补程序可能会增加代码库的复杂性，并使未来升级更加困难。 如有可能，请升级到支持的Adobe Commerce版本，而不是依赖大量单独的修补程序。
 
 ## 安装
 
->[!INFO]
->
->如果尚未安装，则必须先安装[[!DNL Git]](https://github.com/git-guides/install-git)或[修补程序](https://man7.org/linux/man-pages/man1/patch.1.html)，然后再安装[!DNL Quality Patches Tool]。 将`magento/quality-patches`编辑器包添加到您的`composer.json`文件：
+对于云基础架构上的Adobe Commerce，`magento/quality-patches`包包含在ECE-Tools包中。 对于内部部署和Magento Open Source，请将包添加到您的项目中。
+
+在内部部署或Magento Open Source项目上安装包之前，请安装[[!DNL Git]](https://github.com/git-guides/install-git)或[修补程序](https://man7.org/linux/man-pages/man1/patch.1.html)。 然后将`magento/quality-patches`编辑器包添加到`composer.json`：
 
 ```shell
 composer require magento/quality-patches
@@ -51,13 +58,13 @@ composer require magento/quality-patches
 
 ## 查看单个修补程序
 
-要查看适用于您的Adobe Commerce版本的各个修补程序的列表，请执行以下操作：
+要查看适用于您的Adobe Commerce版本的修补程序，请执行以下操作：
 
 ```shell
 ./vendor/bin/magento-patches status
 ```
 
-您会看到类似于以下内容的输出：
+示例输出：
 
 | Id | 标题 | 类型 | 状态 | 详细信息 |
 |--- |--- |--- |--- |--- |
@@ -73,45 +80,55 @@ composer require magento/quality-patches
 
 Adobe Commerce 2.3.5。
 
-状态表包括：
+可用的修补程序由以下因素确定：
+- 已安装的Adobe Commerce版本。
+- 已安装的QPT版本。
+- 修补程序兼容性要求。
 
-- **类型**：
-  - `Optional` — [!DNL Quality Patches Tool]和[Commerce on Cloud Infrastructure Guide > Apply patches](https://experienceleague.adobe.com/zh-hans/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)包中的所有修补程序对于Adobe Commerce安装都是可选的。
-  - `Deprecated` — Adobe已弃用单个修补程序。 如果您已应用修补程序，我们建议您恢复它。 还原操作还会从状态表中删除修补程序。
+### 修补程序类型
 
-- **状态**：
-  - `Applied` — 已应用修补程序。
-  - `Not applied` — 尚未应用修补程序。
-  - `N/A` — 由于存在冲突，无法定义修补程序的状态。
+| 类型 | 描述 |
+|--- |--- |
+| 可选 | 对于Adobe Commerce安装，[!DNL Quality Patches Tool]和[Commerce on Cloud Infrastructure Guide > Apply patches](https://experienceleague.adobe.com/docs/commerce-cloud-service/user-guide/develop/upgrade/apply-patches.html)程序包中的所有修补程序都是可选的。 |
+| 已弃用 | 不再建议使用的修补程序，通常已替换为其他修补程序。 如果您已应用修补程序，我们建议您恢复它。 恢复修补程序后，它会从状态表中删除。 |
 
-- **详细信息**：
-  - `Affected components` — 受影响的模块列表。
-  - `Required patches` — 必须应用的修补程序列表才能使指定的修补程序正常工作（依赖关系）。
-  - `Recommended replacement` — 建议替换已弃用修补程序的修补程序。
+### 修补程序状态
 
->[!INFO]
->
->升级到Adobe Commerce的新版本后，如果修补程序未包含在新版本中，则必须重新应用修补程序。 请参阅[升级后重新应用修补程序](#re-apply-patches-after-an-upgrade)。
+| 状态 | 描述 |
+|--- |--- |
+| 已应用 | 已应用该修补程序。 |
+| 未应用 | 尚未应用该修补程序。 |
+| 不适用 | 由于存在冲突，无法确定修补程序状态。 |
+
+### 补丁程序详细信息
+
+| 详细信息 | 描述 |
+|--- |--- |
+| 受影响的组件 | 受问题影响的Adobe Commerce模块。 |
+| 所需的修补程序 | 所选修补程序正常工作之前必须应用的修补程序。 |
+| 推荐的替代方案 | 建议用于替换已弃用修补程序的修补程序。 |
 
 ## 应用单个修补程序 {#apply-individual-patches}
 
 >[!WARNING]
 >
->在部署到生产环境之前，最佳做法是在暂存或开发环境中测试所有修补程序。 还建议在应用修补程序之前备份数据。 请参阅[备份和回滚文件系统、介质和数据库](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html?lang=zh-Hans)。
+>在部署到生产环境之前，在开发或暂存环境中测试修补程序。 在应用修补程序之前创建备份。 请参阅[备份和回滚文件系统、介质和数据库](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html)。
 
-要应用单个修补程序，请运行以下命令，其中`MAGETWO-XXXX`是在状态表中指定的修补程序ID：
+在应用修补程序之前，请查看修补程序说明，确定问题是否影响您的环境。
 
-```shell
-./vendor/bin/magento-patches apply MAGETWO-XXXX
-```
-
-还可以通过用空格分隔每个附加的修补程序ID来同时应用多个修补程序：
+要应用单个修补程序，请运行以下命令，其中`ACP2E-XXXX`是在状态表中指定的修补程序ID：
 
 ```shell
-./vendor/bin/magento-patches apply MAGETWO-XXXX MAGETWO-YYYY
+./vendor/bin/magento-patches apply ACP2E-XXXX
 ```
 
-在应用修补程序后必须清除缓存，才能查看Adobe Commerce应用程序中的更改：
+还可以通过用空格分隔修补程序ID来应用多个修补程序：
+
+```shell
+./vendor/bin/magento-patches apply ACP2E-XXXX ACP2E-YYYY
+```
+
+应用补丁程序后，请先清理缓存，然后再验证更改：
 
 ```shell
 ./bin/magento cache:clean
@@ -119,24 +136,24 @@ Adobe Commerce 2.3.5。
 
 >[!INFO]
 >
->请考虑将已应用修补程序的列表保留在单独的位置。 升级到新版Adobe Commerce后，您可能需要重新应用其中的一些插件。 请参阅[升级后重新应用修补程序](#re-apply-patches-after-an-upgrade)。
+>升级到新的Adobe Commerce版本后，重新应用该版本中未包含的任何修补程序。 请参阅[升级后重新应用修补程序](#re-apply-patches-after-an-upgrade)。 在升级之前，Adobe建议保留应用于项目的修补程序的记录。 此记录可帮助您识别升级后可能需要重新应用的任何修补程序。
 
 ## 还原单个修补程序
 
 >[!WARNING]
 >
->在部署到生产环境之前，最佳做法是在暂存或开发环境中测试所有修补程序。 还建议在应用修补程序之前备份数据。 请参阅[备份和回滚文件系统、介质和数据库](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html?lang=zh-Hans)。
+>在部署到生产环境之前，在开发或暂存环境中测试修补程序重新版本。 在还原修补程序之前创建备份。 请参阅[备份和回滚文件系统、介质和数据库](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html)。
 
-要还原单个修补程序，请运行以下命令，其中`MAGETWO-XXXX`是状态表中指定的修补程序ID：
+要还原单个修补程序，请运行以下命令，其中`ACP2E-XXXX`是状态表中指定的修补程序ID：
 
 ```shell
-./vendor/bin/magento-patches revert MAGETWO-XXXX
+./vendor/bin/magento-patches revert ACP2E-XXXX
 ```
 
-此外，还可以通过用空格分隔每个附加的修补程序ID来同时还原多个修补程序：
+要还原多个修补程序：
 
 ```shell
-./vendor/bin/magento-patches revert MAGETWO-XXXX MAGETWO-YYYY
+./vendor/bin/magento-patches revert ACP2E-XXXX ACP2E-YYYY
 ```
 
 还原所有应用的修补程序：
@@ -145,25 +162,25 @@ Adobe Commerce 2.3.5。
 ./vendor/bin/magento-patches revert --all
 ```
 
-还原修补程序后必须清除缓存，才能查看Adobe Commerce应用程序中的更改：
+还原修补程序后，请先清理缓存，然后再验证更改：
 
 ```shell
 ./bin/magento cache:clean
 ```
 
-## 获取更新
+## 更新QPT
 
-Adobe Commerce会定期发布新的单个修补程序。 您必须更新[!DNL Quality Patches Tool]以获取新的单个修补程序：
+Adobe会定期发布新的单个修补程序。 要访问新发布的修补程序，请将[!DNL Quality Patches Tool]更新到最新版本：
 
 ```shell
 composer update magento/quality-patches
 ```
 
-查看添加的修补程序：
+要查看新提供的修补程序，请运行：
 
 >[!TIP]
 >
->新的添加修补程序显示在表的底部。
+>在最新版本中添加的修补程序将显示在表的底部。
 
 ```shell
 ./vendor/bin/magento-patches status
@@ -171,25 +188,23 @@ composer update magento/quality-patches
 
 ## 升级后重新应用修补程序 {#re-apply-patches-after-an-upgrade}
 
-升级到新版本的Adobe Commerce时，如果新版本中未包含修补程序，则必须重新应用修补程序。
-
-要重新应用修补程序，请执行以下操作：
+升级Adobe Commerce后，重新应用升级版本中未包含的任何修补程序。
 
 1. 更新[!DNL Quality Patches Tool]：
 
    ```shell
-   composer update magento/quality-patches.
+   composer update magento/quality-patches
    ```
 
-1. 打开[应用单个修补程序](#apply-individual-patches)中建议的先前应用的修补程序列表。
+1. 查看在升级之前维护的先前应用的修补程序的记录。 请参阅[应用单个修补程序](#apply-individual-patches)中的建议。
 
-1. 应用修补程序：
+1. 应用任何仍然需要的修补程序：
 
    ```shell
-   ./vendor/bin/magento-patches apply MAGETWO-XXXX
+   ./vendor/bin/magento-patches apply ACP2E-XXXX
    ```
 
-   最佳做法是逐个应用修补程序。
+   单独应用修补程序可简化验证和故障排除。
 
 1. 清理缓存：
 
@@ -203,4 +218,4 @@ composer update magento/quality-patches
 
 ## 记录
 
-[!DNL Quality Patches Tool]在`<Magento_root>/var/log/patch.log`文件中记录所有操作。
+[!DNL Quality Patches Tool]在`<Commerce_root>/var/log/patch.log`文件中记录所有操作。
