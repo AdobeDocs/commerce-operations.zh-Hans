@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 4a626a71013be5e53d4b5fa65ca2f2ce3bb252d5
+source-git-commit: 5e568796537da1e5ec6901ab1929e3148497bee6
 workflow-type: tm+mt
 source-wordcount: '754'
 ht-degree: 0%
@@ -76,16 +76,16 @@ QPT v1.1.87包含以下修补程序：
 1. **ACP2E-5346**：修复了以下问题：随着客户保存的地址数的增加，即使更新仅更改了帐户字段，`updateCustomerV2`GraphQL突变也需要更长的时间才能做出响应。
 1. **ACP2E-5367**：修复了与客户区段匹配的访客导致不必要的&#x200B;**[!UICONTROL Full Page Cache]**&#x200B;碎片化的问题。
 1. **ACP2E-5375**：修复了由于数据库死锁或&#x200B;*触发器已存在*&#x200B;错误而导致对同一数据库表的订阅的并发更新失败的问题。
-1. **ACP2E-5379**：修复了使用变量预览电子邮件模板时生成错误的问题。
+1. **[ACP2E-5379](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)**：修复了使用变量预览电子邮件模板时生成错误的问题。
 1. **ACP2E-5390**：修复了类别URL管理的问题，包括URL键更改后的过期存储视图URL路径、将URL键重置为&#x200B;**[!UICONTROL Use Default Value]**&#x200B;时URL路径更新不正确、在包含大量URL重写的存储中移动类别时失败，以及移动的类别及其子类别缺少URL路径重新计算。
 1. **ACP2E-5326**：修复了以下问题：如果将父类别的URL键恢复为商店视图的默认值，则会覆盖子类别URL路径，即使这些路径与用于所有商店视图的值匹配也是如此，除非子类别具有自己的URL键覆盖。
 1. **ACP2E-5411**：修复了在保存公司用户的帐户信息时，公司用户的活动访问令牌意外被撤销的问题。
 1. **ACP2E-5441**：修复了&#x200B;**[!UICONTROL Display Product Prices in Catalog]**&#x200B;和&#x200B;**[!UICONTROL Display Shipping Amount]**&#x200B;均设置为`Including Tax`时GraphQL产品价格无需纳税返回的问题。
-1. **ACP2E-5457**：修复了在并发订单处理期间禁用&#x200B;**[!UICONTROL Manage Stock]**&#x200B;时，客户无法完成产品签出的问题。
+1. **[ACP2E-5457](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)**：修复了在并发订单处理期间禁用&#x200B;**[!UICONTROL Manage Stock]**&#x200B;时，客户无法完成产品签出的问题。
 1. **ACP2E-5477**：修复了在同时处理类别权限时更新共享目录可能会导致锁定等待超时的问题。
 1. **ACP2E-5496**：修复了在可协商报价的订单汇总中，签出显示原始发运费率而非议定$0.00发运金额的问题。
 1. **ACP2E-5498**：修复了在省略电话号码时，即使&#x200B;**[!UICONTROL Show Telephone]**&#x200B;设置为`Optional`，GraphQL设置购物车帐单或送货地址的请求也会被拒绝的问题。
-1. **ACP2E-5510**：修复了将索引器从&#x200B;**[!UICONTROL Update on Save]**&#x200B;切换到&#x200B;**[!UICONTROL Update by Schedule]**&#x200B;失败的问题，并修复了缺少所需的更改日志表的错误。
+1. **[ACP2E-5510](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5510.md)**：修复了将索引器从&#x200B;**[!UICONTROL Update on Save]**&#x200B;切换到&#x200B;**[!UICONTROL Update by Schedule]**&#x200B;失败的问题，并修复了缺少所需的更改日志表的错误。
 1. **ACP2E-5522**：修复了以下问题：当请求中包含`X-Adobe-Company`标头时，`updateCustomerV2`GraphQL突变不会为非默认网站上的客户保存客户自定义属性值。
 1. **ACP2E-5532**：修复了以下问题：在具有许多客户区段的商店中，根据客户区段提供购物车价格规则折扣，并且GraphQL购物车操作响应缓慢，当符合条件的产品添加到购物车或从购物车中删除时，这些商店不会更新。
 1. **ACP2E-3493**：修复了`persistent_clear_expired` cron作业运行时未清除过期的永久引号的问题。
