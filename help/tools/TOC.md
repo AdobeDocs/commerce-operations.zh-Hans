@@ -4,9 +4,9 @@ user-guide-description: 了解可与Adobe Commerce一起使用的各种工具、
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: 4a626a71013be5e53d4b5fa65ca2f2ce3bb252d5
+source-git-commit: 5623ad9b0cf590284a92b1bdb3a232f33aa37d8b
 workflow-type: tm+mt
-source-wordcount: '11814'
+source-wordcount: '11876'
 ht-degree: 0%
 ---
 
@@ -1143,6 +1143,11 @@ ht-degree: 0%
       - [ACP2E-5050：在“管理员”中查看或保存RMA时，不会在操作日志报告中显示RMA编号](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)
     - v1.1.87 {#v1-1-87}
       - [概述： [!DNL Quality Patches Tool] (QPT) v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
+      - [ACP2E-5367：与客户区段匹配的访客的完整页缓存碎片](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5367.md)
+      - [ACP2E-5346：UpdateCustomerV2突变响应时间随客户地址计数而增加](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5346.md)
+      - [ACP2E-5457：在并发订单处理期间禁用“管理库存”时，签出失败](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)
+      - [ACP2E-5379：预览带变量的电子邮件模板时出错](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)
+      - [ACP2E-5510：索引器无法切换到“按计划更新”，因为缺少更改日志表错误](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5510.md)
       - [ACP2E-5305：创建或编辑税率时出现PHP 8.5弃用错误](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5305.md)
       - [ACP2E-5257：在具有大型产品目录的商店中，使用共享目录缓慢添加到购物车](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5257.md)
       - [ACP2E-5320：通过API进行的部分客户更新将属性重置为默认值](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)
