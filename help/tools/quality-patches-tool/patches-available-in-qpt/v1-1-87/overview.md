@@ -55,9 +55,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 5e568796537da1e5ec6901ab1929e3148497bee6
+source-git-commit: c4cf8355145c99133491607680cbb985d6151fc2
 workflow-type: tm+mt
-source-wordcount: '754'
+source-wordcount: '755'
 ht-degree: 0%
 ---
 # 概述：[!DNL Quality Patches Tool] (QPT) v1.1.87
@@ -71,9 +71,9 @@ QPT v1.1.87包含以下修补程序：
 1. **ACP2E-5252**：修复了以下问题：将特定商店视图的产品保存为权限有限的管理员用户可能会禁用该产品，即使其状态已在全局范围内配置且未发生更改也是如此。
 1. **[ACP2E-5257](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5257.md)**：修复了使用共享目录的客户向购物车添加产品速度缓慢的问题，尤其是在具有大型产品目录或许多共享目录分配的商店中。
 1. **ACP2E-5278**：修复了导出[!DNL Advanced Reporting]的大型数据集失败的问题。
+1. **[ACP2E-5346](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5346.md)**：修复了updateCustomerV2 GraphQL突变在客户保存的地址计数增加时响应时间较长的问题，即使更新仅更改帐户字段也是如此。
 1. **[ACP2E-5305](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5305.md)**：修复了在创建或编辑税率时出现PHP 8.5弃用错误的问题。
 1. **[ACP2E-5320](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)**：修复了通过API更新部分客户帐户时会重置具有默认值的客户属性的问题，即使这些属性未包含在请求中也是如此。
-1. **ACP2E-5346**：修复了以下问题：随着客户保存的地址数的增加，即使更新仅更改了帐户字段，`updateCustomerV2`GraphQL突变也需要更长的时间才能做出响应。
 1. **ACP2E-5367**：修复了与客户区段匹配的访客导致不必要的&#x200B;**[!UICONTROL Full Page Cache]**&#x200B;碎片化的问题。
 1. **ACP2E-5375**：修复了由于数据库死锁或&#x200B;*触发器已存在*&#x200B;错误而导致对同一数据库表的订阅的并发更新失败的问题。
 1. **[ACP2E-5379](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)**：修复了使用变量预览电子邮件模板时生成错误的问题。
