@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 3fde5388343e3a693a6ec807b11f7522e04ebd33
+source-git-commit: 80c04df5239b9635370f37ac3d130bf3917754e6
 workflow-type: tm+mt
 source-wordcount: '777'
 ht-degree: 0%
@@ -92,7 +92,7 @@ QPT v1.1.87包含以下修补程序：
 1. **ACP2E-3493**：修复了`persistent_clear_expired` cron作业运行时未清除过期的永久引号的问题。
 1. **[ACP2E-5547](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5547.md)**：修复了当“商店视图”中的产品属性显式为空时，目录价格规则将产品价格降低为零的问题。
 1. **ACP2E-5550**：修复了当规则具有相同的优先级时，可配置产品变体未收到所有匹配的目录价格规则折扣的问题。
-1. **ACP2E-5240**：修复了在下单过程中发生错误时某些库存预留未清除的问题。
+1. **[ACP2E-5240](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5240.md)**：修复了在下单过程中发生错误时某些库存预留未清除的问题。
 1. **[AC-15054](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/ac-15054.md)**：修复了未分配到当前网站的产品仍可以添加到购物车中并购买的问题。
 
 使用左侧的菜单导航到特定的修补程序页面。
