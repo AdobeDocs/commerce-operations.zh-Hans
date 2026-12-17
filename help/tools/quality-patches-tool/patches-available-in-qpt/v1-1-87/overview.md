@@ -55,9 +55,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 0c3ad960ed181c21589429b2b3949a0ad9fa76d6
+source-git-commit: 099816a68cab159514024ae305a15aabe9b7878b
 workflow-type: tm+mt
-source-wordcount: '777'
+source-wordcount: '757'
 ht-degree: 0%
 ---
 # 概述：[!DNL Quality Patches Tool] (QPT) v1.1.87
@@ -68,7 +68,7 @@ QPT v1.1.87包含以下修补程序：
 
 1. **AC-17867**：修复了旧版[!DNL Redis]、[!DNL Valkey]、文件和L1/L2缓存配置在升级到Adobe Commerce 2.4.9后停止工作的问题。
 1. **[ACP2E-5167](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5167.md)**：修复了[!DNL Customer Grid]索引器在部署期间失效的问题，即使其配置未更改也会触发不必要的完全重新索引。
-1. **ACP2E-5252**：修复了以下问题：将特定商店视图的产品保存为权限有限的管理员用户可能会禁用该产品，即使其状态已在全局范围内配置且未发生更改也是如此。
+1. **[ACP2E-5252](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5252.md)**：修复了以下问题：将特定商店视图中的产品保存为权限有限的管理员用户可能会禁用该产品，即使其状态已在&#x200B;**[!UICONTROL Global]**&#x200B;范围中配置且未发生更改也是如此。
 1. **[ACP2E-5257](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5257.md)**：修复了使用共享目录的客户向购物车添加产品速度缓慢的问题，尤其是在具有大型产品目录或许多共享目录分配的商店中。
 1. **ACP2E-5278**：修复了导出[!DNL Advanced Reporting]的大型数据集失败的问题。
 1. **[ACP2E-5375](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5375.md)**：修复对同一数据库表的订阅的并发更新可能失败，并出现数据库死锁或“触发器已存在”错误的问题。
@@ -81,7 +81,6 @@ QPT v1.1.87包含以下修补程序：
 1. **ACP2E-5326**：修复了以下问题：如果将父类别的URL键恢复为商店视图的默认值，则会覆盖子类别URL路径，即使这些路径与用于所有商店视图的值匹配也是如此，除非子类别具有自己的URL键覆盖。
 1. **ACP2E-5411**：修复了在保存公司用户的帐户信息时，公司用户的活动访问令牌意外被撤销的问题。
 1. **[ACP2E-5441](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5441.md)**：修复了&#x200B;**[!UICONTROL Display Product Prices in Catalog]**&#x200B;和&#x200B;**[!UICONTROL Display Shipping Amount]**&#x200B;均设置为`Including Tax`时GraphQL产品价格无需纳税返回的问题。
-1. **ACP2E-5457**：修复了在并发订单处理期间禁用&#x200B;**[!UICONTROL Manage Stock]**&#x200B;时，客户无法完成产品签出的问题。
 1. **[ACP2E-5477](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5477.md)**：修复了在同时处理类别权限时更新共享目录可能会导致锁定等待超时的问题。
 1. **[ACP2E-5457](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)**：修复了在并发订单处理期间禁用&#x200B;**[!UICONTROL Manage Stock]**&#x200B;时，客户无法完成产品签出的问题。
 1. **ACP2E-5496**：修复了在可协商报价的订单汇总中，签出显示原始发运费率而非议定$0.00发运金额的问题。
