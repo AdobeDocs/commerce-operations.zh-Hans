@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 80c04df5239b9635370f37ac3d130bf3917754e6
+source-git-commit: 0c3ad960ed181c21589429b2b3949a0ad9fa76d6
 workflow-type: tm+mt
 source-wordcount: '777'
 ht-degree: 0%
@@ -71,11 +71,11 @@ QPT v1.1.87包含以下修补程序：
 1. **ACP2E-5252**：修复了以下问题：将特定商店视图的产品保存为权限有限的管理员用户可能会禁用该产品，即使其状态已在全局范围内配置且未发生更改也是如此。
 1. **[ACP2E-5257](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5257.md)**：修复了使用共享目录的客户向购物车添加产品速度缓慢的问题，尤其是在具有大型产品目录或许多共享目录分配的商店中。
 1. **ACP2E-5278**：修复了导出[!DNL Advanced Reporting]的大型数据集失败的问题。
+1. **[ACP2E-5375](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5375.md)**：修复对同一数据库表的订阅的并发更新可能失败，并出现数据库死锁或“触发器已存在”错误的问题。
 1. **[ACP2E-5346](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5346.md)**：修复了updateCustomerV2 GraphQL突变在客户保存的地址计数增加时响应时间较长的问题，即使更新仅更改帐户字段也是如此。
 1. **[ACP2E-5305](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5305.md)**：修复了在创建或编辑税率时出现PHP 8.5弃用错误的问题。
 1. **[ACP2E-5320](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)**：修复了通过API更新部分客户帐户时会重置具有默认值的客户属性的问题，即使这些属性未包含在请求中也是如此。
 1. **[ACP2E-5367](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5367.md)**：修复了与客户区段匹配的访客导致不必要的全页缓存片段的问题。
-1. **ACP2E-5375**：修复了由于数据库死锁或&#x200B;*触发器已存在*&#x200B;错误而导致对同一数据库表的订阅的并发更新失败的问题。
 1. **[ACP2E-5379](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)**：修复了使用变量预览电子邮件模板时生成错误的问题。
 1. **ACP2E-5390**：修复了类别URL管理的问题，包括URL键更改后的过期存储视图URL路径、将URL键重置为&#x200B;**[!UICONTROL Use Default Value]**&#x200B;时URL路径更新不正确、在包含大量URL重写的存储中移动类别时失败，以及移动的类别及其子类别缺少URL路径重新计算。
 1. **ACP2E-5326**：修复了以下问题：如果将父类别的URL键恢复为商店视图的默认值，则会覆盖子类别URL路径，即使这些路径与用于所有商店视图的值匹配也是如此，除非子类别具有自己的URL键覆盖。
