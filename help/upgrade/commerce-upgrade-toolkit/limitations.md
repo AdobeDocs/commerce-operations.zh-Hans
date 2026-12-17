@@ -58,7 +58,7 @@ ht-degree: 0%
   - GraphQL或仅限SOAP的声明上缺少访问控制检查。
   - 缺少`ADMIN_RESOURCE`。
 
-  工具包未设置[!DNL Psalm]污点分析，该分析通过代码跟踪不受信任的输入。 若要使用它，请自行配置[!DNL Psalm]。 请参阅Psalm](https://psalm.dev/docs/security_analysis/)中的[安全性分析。
+  工具包未设置[!DNL Psalm]污点分析，该分析通过代码跟踪不受信任的输入。 若要使用它，请自行配置[!DNL Psalm]。 请参阅Psalm[&#128279;](https://psalm.dev/docs/security_analysis/)中的安全性分析。
 
 - 门会扫描建议的文件，而不是周围的项目。 缺少的扫描仪、PHPCS或PHPUnit永远不会计为已通过。
 - 在更改之前在相同行上已经存在的调查结果将显示为预先存在，并且不会阻止不相关的编辑。 新代码或已编辑的代码始终处于选中状态。
