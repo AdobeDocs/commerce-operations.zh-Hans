@@ -97,4 +97,4 @@ Toolkit安装程序不安装UCT。 如果评估运行时缺少UCT，代理可以
 - [工具包安装指南](https://github.com/adobe/commerce-upgrade-toolkit/blob/main/docs/setup-guide.md)
 - [报告工具包问题](https://github.com/adobe/commerce-upgrade-toolkit/issues)
 
-请勿在公开问题中包含客户代码、凭据、个人数据或机密资料。 通过[Adobe的安全报告渠道](https://helpx.adobe.com/security/alertus.html)报告可疑的漏洞。
+请勿在公开问题中包含客户代码、凭据、个人数据或机密资料。 通过[Adobe的安全报告渠道](https://helpx.adobe.com/cn/security/alertus.html)报告可疑的漏洞。

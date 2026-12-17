@@ -109,4 +109,4 @@ ht-degree: 0%
 
 [工具包存储库](https://github.com/adobe/commerce-upgrade-toolkit/issues)中报告可复制、非敏感的工具包问题。 包括工具包版本、编码代理、开发外壳内的操作系统、运行时版本以及失败步骤的净化说明。
 
-不要附加客户源、原始捕获、密码或机密配置。 使用[Adobe的安全报表通道](https://helpx.adobe.com/security/alertus.html)查找可疑漏洞。
+不要附加客户源、原始捕获、密码或机密配置。 使用[Adobe的安全报表通道](https://helpx.adobe.com/cn/security/alertus.html)查找可疑漏洞。
