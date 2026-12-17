@@ -33,9 +33,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 4ccfba681106c8eae3da2589dd68335293c0771f
+source-git-commit: 714d4402be559dc59bb40662f1c014c6be2dea71
 workflow-type: tm+mt
-source-wordcount: '1173'
+source-wordcount: '1151'
 ht-degree: 0%
 ---
 # 安全修补策略
@@ -57,7 +57,7 @@ ht-degree: 0%
 
 ## 隔离的关键安全修复
 
-从2027年1月开始，当漏洞的CVSS分数为9.0或更高的时候，Adobe将为标准或扩展支持中的发行行每月发布[个隔离的关键安全修复](versioning-policy.md#isolated-critical-security-fix)。 应用它们是可选的，相应的`-pN`版本包括每个修复。 它们不会取代升级到最新的`-pN`版本。 在仅限安全使用的过渡期间，Adobe Commerce 2.4.4和2.4.5会接收独立的安全修补程序，而2.4.6会接收仅限安全使用的`-pN`发行版。
+从2027年1月开始，当严重漏洞的CVSS分数较高时，Adobe将为标准或扩展支持中的发行行每月发布[个隔离的关键安全修复](versioning-policy.md#isolated-critical-security-fix)。 应用它们是可选的，相应的`-pN`版本包括每个修复。 它们不会取代升级到最新的`-pN`版本。 在仅限安全使用的过渡期间，Adobe Commerce 2.4.4和2.4.5会接收独立的安全修补程序。
 
 ## 仅安全过渡期间隔离的安全补丁程序
 
@@ -99,7 +99,7 @@ ht-degree: 0%
 1. **确认资格。** 验证您的版本行是否处于其仅安全过渡期内。
 1. **查看安全公告和安装说明。** 确定受影响的漏洞、组件和任何修补程序先决条件。
 1. **确认您的基线版本。** 隔离的安全修补程序仅针对适用版本行的最新安全修补程序发行版（最新的`-p`版本）进行测试。 在应用独立的修补程序之前，请升级到该基线。
-1. **检查已安装的修复。** 使用[Commerce版本工具](../tools/commerce-version-tool/intro.md)识别已安装修补程序和缺少的修补程序。 Cloud客户在手动应用可能已包含的修补程序之前，还应审查其为Commerce版本[&#128279;](https://experienceleague.adobe.com/zh-hans/docs/commerce-on-cloud/user-guide/release-notes/cloud-patches#latest)安装的Cloud修补程序。
+1. **检查已安装的修复。** 使用[Commerce版本工具](../tools/commerce-version-tool/intro.md)识别已安装修补程序和缺少的修补程序。 Cloud客户在手动应用可能已包含的修补程序之前，还应审查其为Commerce版本](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/release-notes/cloud-patches#latest)安装的[Cloud修补程序。
 1. **按顺序应用所有适用的缺失修补程序。** 按照安装说明操作，并使用与已安装的组件版本匹配的文件。 仅应用最新的独立修补程序不包含以前的修补程序。
 1. **验证并部署。** 在暂存环境中测试，通过正常更改流程进行部署，并验证生成的修补程序状态。
 
@@ -113,7 +113,7 @@ ht-degree: 0%
 
 ### 独立的关键安全修补程序与独立的安全修补程序有何不同？
 
-从2027年1月开始，独立的关键安全修复将为标准或扩展支持中的版本行提供可选的单更新修复，相应的`-pN`版本将包含这些修复。 将仅针对CVSS分数为9.0或更高的漏洞发布它们。 根据此策略，在Adobe Commerce 2.4.4和2.4.5仅用于安全过渡期间，将仅为其提供隔离的安全修补程序。 这两个发行行不接收新的`-pN`发行。 Adobe Commerce 2.4.6在过渡期间改为接收仅安全版本的`-pN`版本。
+从2027年1月开始，独立的关键安全修复将为标准或扩展支持中的版本行提供可选的单更新修复，相应的`-pN`版本将包含这些修复。 将仅针对具有高CVSS分数的严重漏洞发布它们。 根据此策略，在Adobe Commerce 2.4.4和2.4.5仅用于安全过渡期间，将仅为其提供隔离的安全修补程序。 这两个发行行不接收新的`-pN`发行。
 
 ### 每个旧版本系列是否都会收到独立的安全修补程序？
 
