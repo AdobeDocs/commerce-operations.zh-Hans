@@ -1,7 +1,7 @@
 ---
-source-git-commit: d02d269fd7ceb987c8f1fe5c0d809778b105e0c6
+source-git-commit: 8c2adee2e55901fbdd48a972d9df42b0939c3612
 workflow-type: tm+mt
-source-wordcount: '1014'
+source-wordcount: '1032'
 ht-degree: 0%
 ---
 # 概述
@@ -86,7 +86,7 @@ bundle exec rake whatsnew_feedback
 
 匹配行、重复项、纯文本项目标题、源句子（如果存在）以及项目和行顺序保持不变。 省略没有匹配条目的项目。 如果没有任何匹配，输出将包含一个总体无反馈消息。
 
-输入必须已存在。 当您要刷新`bundle exec rake whatsnew_consolidated`时，请单独运行它。 反馈任务不会获取远程内容、读取项目配置或重新生成其输入。
+输入必须已存在，并且使用UTF-8编码。 任务会将其明确读取为UTF-8，而不考虑Ruby的默认编码。 当您要刷新`bundle exec rake whatsnew_consolidated`时，请单独运行它。 反馈任务不会获取远程内容、读取项目配置或重新生成其输入。
 
 缺少输入或输入格式错误会导致任务失败，而不会替换现有的已过滤包含。 输入文件永远不会被修改，过滤的输出会自动发布。
 

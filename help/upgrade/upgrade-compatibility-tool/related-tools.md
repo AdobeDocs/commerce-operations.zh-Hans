@@ -13,9 +13,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+source-git-commit: 81004b66138185cccf07fd502a770cd30f33e9ad
 workflow-type: tm+mt
-source-wordcount: '221'
+source-wordcount: '263'
 ht-degree: 0%
 ---
 # [!DNL Upgrade Compatibility Tool]相关工具
@@ -35,3 +35,5 @@ ht-degree: 0%
   >[!DNL AmpersandHQ]不是Adobe官方工具。
 
 - **[!DNL Quality Patches Tool]**：为Adobe Commerce提供高质量修补程序的命令行工具。 有关详细信息，请参阅[[!DNL Quality patches tool] 用户指南](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans){target="_blank"}。
+
+- **Commerce升级工具包**：用于升级云基础架构(PaaS)上的Adobe Commerce的AI引导式工作流。 它使用[!DNL Upgrade Compatibility Tool] (UCT)结果来支持升级评估、规划和开发人员批准的更改，目前在Beta版中提供。 有关详细信息，请参阅[Commerce升级工具包](../commerce-upgrade-toolkit/overview.md)。

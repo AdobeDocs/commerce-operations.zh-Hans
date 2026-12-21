@@ -3,7 +3,7 @@ title: 软件生命周期政策
 description: 了解Adobe Commerce标准支持、扩展支持和仅限安全的过渡期，以及每个发行行的支持终止日期。
 exl-id: 9ee4ecc8-d893-412a-a605-5a8606a1b9a9
 nudge: true
-last-update: 2026-12-09
+last-update: 2026-12-15
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
@@ -15,9 +15,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 5c11323fedae3b7343996f93cd250398476c16a3
+source-git-commit: d22c483644bb746412e7b05d2589dee4d48f2ce9
 workflow-type: tm+mt
-source-wordcount: '1557'
+source-wordcount: '1589'
 ht-degree: 0%
 ---
 
@@ -33,13 +33,13 @@ Adobe不提供对第三方服务和软件依赖项（例如PHP和MySQL）的安�
 
 - **质量修复** — 客户可以通过联系[Adobe Commerce支持](https://experienceleague.adobe.com/zh-hans/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide)或通过自助服务[[!DNL Quality Patches Tool]](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans)访问质量修复。
 
-- **安全修复** - Adobe在三年支持期内通过累积的[安全修补程序](versioning-policy.md#security-patch-release)提供安全修复。 对于公共漏洞评分系统(CVSS)分数为9.0或更高的漏洞，Adobe还发布了可选的[隔离的关键安全修复](versioning-policy.md#isolated-critical-security-fix)。
+- **安全修复** - Adobe在三年支持期内通过累积的[安全修补程序](versioning-policy.md#security-patch-release)提供安全修复。 对于通用漏洞评分系统(CVSS)得分较高的严重漏洞，Adobe还发布了可选的[隔离的关键安全修复](versioning-policy.md#isolated-critical-security-fix)。
 
 - **修补程序** — 对于严重的安全问题，例如零日漏洞，Adobe为使用受支持版本的所有客户提供了[修补程序](https://support.magento.com/hc/en-us/sections/360003869892-Known-issues-patches-attached-)，即使他们不在最新修补程序或安全修补程序版本上。 请注意，修补程序并不全面，也不能解决通过升级到最新版本可解决的所有安全问题。
 
 ## 扩展支持
 
-- Adobe鼓励客户尽快升级。 但是，为了提供更大的灵活性以符合升级计划和业务需求，Adobe在版本2.4.6和2.4.7上为Adobe Commerce客户提供一年的额外支持，而不产生额外费用。 支持扩展包括核心应用程序的质量和安全修补程序。 对Adobe Commerce 2.4.4和2.4.5版本的扩展支持按计划于2026年4月和8月结束。
+- Adobe鼓励客户尽快升级。 但是，为了提供更大的灵活性以符合升级计划和业务需求，Adobe在版本2.4.6和2.4.7上为Adobe Commerce客户提供一年的额外支持，而不产生额外费用。 支持扩展包括核心应用程序的质量和安全修补程序。 在此期间，Adobe不为第三方服务和软件依赖项提供安全和质量修复。 对Adobe Commerce 2.4.4和2.4.5版本的扩展支持按计划于2026年4月和8月结束。
 
 >[!NOTE]
 >
@@ -50,11 +50,11 @@ Adobe不提供对第三方服务和软件依赖项（例如PHP和MySQL）的安�
 一次性有限过渡期仅适用于版本2.4.4、2.4.5（其长期支持于2025或2026年结束）和2.4.6（其长期支持于2027年8月31日结束）。 仅安全过渡期仅为2.4.4和2.4.5提供有限的隔离安全修复（无质量修复），为2.4.6提供仅安全补丁。
 
 对于Adobe Commerce 2.4.6，此期限为2027年9月1日至2028年5月31日。 Adobe继续发布仅限安全性的`-p`修补程序，如`2.4.6-p24`、`2.4.6-p25`和`2.4.6-p26`，但没有新的质量修复。 Adobe Commerce支持部门不修复在此期间升级的功能错误。
-
 在此期间：
 
 - Adobe发行了2.4.4和2.4.5的隔离安全修补程序，并发行了2.4.6的仅用于安全性的`-p`修补程序。
 - Adobe不通过Adobe Commerce支持提供质量修复、[!DNL Quality Patches Tool]修补程序或工程帮助。
+- 在此期间，Adobe不为第三方服务和软件依赖项提供安全修复。
 - 不能保证PCI合规性。 请参阅[PHP生命周期结束和PCI合规性](#php-end-of-life-and-pci-compliance)。
 - 独立的安全修补程序仅适用于Adobe Commerce客户，而不适用于Magento Open Source。
 

@@ -3,7 +3,6 @@ source-git-commit: ad378db06a034877b456c2cc2bdf491e40dc2258
 workflow-type: tm+mt
 source-wordcount: '96'
 ht-degree: 0%
-
 ---
 # 适用于云的PHP扩展
 
@@ -40,10 +39,10 @@ ht-degree: 0%
                 soap<br>
                 套接字<br>
                 SPL<br>
-                standard<br>
-                swoole<br>
+                标准<br>
+                斯沃勒<br>
                 sysvmsg<br>
-                sysvsem<br>
+                系统<br>
                 sysvshm<br>
                 zip<br>
                 zlib<br>
@@ -55,7 +54,7 @@ ht-degree: 0%
                 dba<br>
                 dom<br>
                 文件信息<br>
-                筛选器<br>
+                筛选<br>
                 ftp<br>
                 哈希<br>
                 iconv<br>
@@ -63,13 +62,13 @@ ht-degree: 0%
                 mbstring<br>
                 mysqlnd<br>
                 openssl<br>
-                pcre<br>
+                密码<br>
                 pdo<br>
                 pdo_sqlite<br>
                 phar<br>
                 posix<br>
-                读取行<br>
-                会话<br>
+                readline<br>
+                session<br>
                 sqlite3<br>
                 tokenizer<br>
                 xml<br>
@@ -94,10 +93,10 @@ ht-degree: 0%
                 raphf<br>
                 recode<br>
                 redis<br>
-                shmop插座<br>
+                绒毛插座<br>
                 钠<br>
                 ssh2<br>
-                整齐<br>
+                整洁<br>
                 xdebug<br>
                 xmlrpc<br>
                 xsl<br>
