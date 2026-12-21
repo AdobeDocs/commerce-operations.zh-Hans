@@ -1,6 +1,6 @@
 ---
 title: MDVA-41061：从管理员保存产品时，库存状态将重置为可销售
-description: MDVA-41061修补程序修复了在从管理员保存产品时，库存状态重置为可销售的问题。 安装[Quality Patches Tool (QPT)](https://experienceleague.adobe.com/zh-hans/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.5后，即可使用此修补程序。 修补程序ID为MDVA-41061。 QPT 1.1.15中提供了最新的修补程序版本，带有MDVA-41061-V3修补程序ID。 请注意，Adobe Commerce 2.4.4中已修复该问题。
+description: MDVA-41061修补程序修复了在从管理员保存产品时，库存状态重置为可销售的问题。 安装[Quality Patches Tool (QPT)](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.5后，即可使用此修补程序。 修补程序ID为MDVA-41061。 QPT 1.1.15中提供了最新的修补程序版本，带有MDVA-41061-V3修补程序ID。 请注意，Adobe Commerce 2.4.4中已修复该问题。
 feature: Admin Workspace, Orders, Products
 role: Admin
 exl-id: ddbc30ef-bc88-4878-8bd8-6880823819a2
@@ -24,9 +24,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-08-19
+source-git-commit: ac422b32b3f7ae6980aef7a4f9f136ef23018701
 workflow-type: tm+mt
-source-wordcount: '518'
+source-wordcount: '463'
 ht-degree: 0%
 ---
 # MDVA-41061：从管理员保存产品时，库存状态将重置为可销售
@@ -43,9 +44,7 @@ Adobe Commerce（所有部署方法） 2.4.2-p1
 
 Adobe Commerce（所有部署方法） 2.4.2 - 2.4.2-p2、2.4.3 - 2.4.3-p2
 
->[!NOTE]
->
->该修补程序可能适用于具有新的Quality Patches Tool版本的其他版本。 要检查修补程序是否与您的Adobe Commerce版本兼容，请将`magento/quality-patches`包更新到最新版本，并在[[!DNL Quality Patches Tool]：搜索修补程序页面](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md)上检查兼容性。 使用修补程序ID作为搜索关键字来查找修补程序。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 问题
 
@@ -78,7 +77,7 @@ Adobe Commerce（所有部署方法） 2.4.2 - 2.4.2-p2、2.4.3 - 2.4.3-p2
 要应用单独的修补程序，请根据您的部署方法使用以下链接：
 
 * Adobe Commerce或Magento Open Source内部部署： [!DNL Quality Patches Tool]指南中的[[!DNL Quality Patches Tool] >使用情况](/help/tools/quality-patches-tool/usage.md)。
-* 云基础架构上的Adobe Commerce：云基础架构上的Commerce指南中的[升级和修补程序>应用修补程序](https://experienceleague.adobe.com/zh-hans/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
+* 云基础架构上的Adobe Commerce：云基础架构上的Commerce指南中的[升级和修补程序>应用修补程序](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
 
 ## 相关阅读
 
@@ -87,4 +86,4 @@ Adobe Commerce（所有部署方法） 2.4.2 - 2.4.2-p2、2.4.3 - 2.4.3-p2
 * 已发布[质量修补程序工具：支持知识库中用于自助提供质量修补程序](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md)的新工具。
 * [使用[!DNL Quality Patches Tool]指南中的Quality Patches Tool](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md)，检查修补程序是否可用于Adobe Commerce问题。
 
-有关QPT中其他可用修补程序的信息，请参阅[!DNL Quality Patches Tool]指南中的[[!DNL Quality Patches Tool]：搜索修补程序](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans)。
+有关QPT中其他可用修补程序的信息，请参阅[!DNL Quality Patches Tool]指南中的[[!DNL Quality Patches Tool]：搜索修补程序](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html)。

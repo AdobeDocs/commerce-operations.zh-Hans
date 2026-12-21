@@ -24,9 +24,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-18
+source-git-commit: ac422b32b3f7ae6980aef7a4f9f136ef23018701
 workflow-type: tm+mt
-source-wordcount: '493'
+source-wordcount: '434'
 ht-degree: 0%
 ---
 # ACSD-47908： *结账期间应出现小于或等于0的值*&#x200B;错误
@@ -43,9 +44,7 @@ ACSD-47908修补程序修复了错误&#x200B;*在结帐期间在送货步骤中�
 
 * Adobe Commerce（所有部署方法） 2.3.7 - 2.4.6
 
->[!NOTE]
->
->该修补程序可能适用于具有新[!DNL Quality Patches Tool]发行版本的其他版本。 要检查修补程序是否与您的Adobe Commerce版本兼容，请将`magento/quality-patches`包更新到最新版本，并在[[!DNL Quality Patches Tool]：搜索修补程序页面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans)上检查兼容性。 使用修补程序ID作为搜索关键字来查找修补程序。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 问题
 
@@ -65,7 +64,7 @@ ACSD-47908修补程序修复了错误&#x200B;*在结帐期间在送货步骤中�
 1. 转到&#x200B;**[!UICONTROL Sales]** > **[!UICONTROL Orders]**&#x200B;并创建新订单。
 1. 将这些产品添加到订单中并下单。
 1. 单击&#x200B;**[!UICONTROL Ship]**。
-1. 选择要从中发运的来源。
+1. Select作为发货来源。
 1. 指定要发运的每个项目的数量。
 1. 重新加载页面。
 1. 单击&#x200B;**[!UICONTROL Proceed to Shipment]**。
@@ -86,7 +85,7 @@ ACSD-47908修补程序修复了错误&#x200B;*在结帐期间在送货步骤中�
 要应用单独的修补程序，请根据您的部署方法使用以下链接：
 
 * Adobe Commerce或Magento Open Source内部部署： [!DNL Quality Patches Tool]指南中的[[!DNL Quality Patches Tool] >使用情况](/help/tools/quality-patches-tool/usage.md)。
-* 云基础架构上的Adobe Commerce：云基础架构上的Commerce指南中的[升级和修补程序>应用修补程序](https://experienceleague.adobe.com/zh-hans/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
+* 云基础架构上的Adobe Commerce：云基础架构上的Commerce指南中的[升级和修补程序>应用修补程序](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
 
 ## 相关阅读
 
@@ -96,4 +95,4 @@ ACSD-47908修补程序修复了错误&#x200B;*在结帐期间在送货步骤中�
 * [使用[!UICONTROL Quality Patches Tool]指南中的 [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md)检查修补程序是否可用于您的Adobe Commerce问题。
 
 
-有关QPT中其他可用修补程序的信息，请参阅[!DNL Quality Patches Tool]指南中的[[!DNL Quality Patches Tool]：搜索修补程序](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans)。
+有关QPT中其他可用修补程序的信息，请参阅[!DNL Quality Patches Tool]指南中的[[!DNL Quality Patches Tool]：搜索修补程序](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html)。
