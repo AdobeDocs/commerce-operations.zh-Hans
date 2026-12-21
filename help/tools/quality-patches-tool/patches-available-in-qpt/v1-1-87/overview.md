@@ -55,9 +55,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 2d67f866dc43ad4f7f76f804869c38b5a95c9f65
+source-git-commit: afa2e0fb9caca6f59dd3b335d1e5dfdd78a42bee
 workflow-type: tm+mt
-source-wordcount: '757'
+source-wordcount: '758'
 ht-degree: 0%
 ---
 # 概述：[!DNL Quality Patches Tool] (QPT) v1.1.87
@@ -84,7 +84,7 @@ QPT v1.1.87包含以下修补程序：
 1. **[ACP2E-5477](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5477.md)**：修复了在同时处理类别权限时更新共享目录可能会导致锁定等待超时的问题。
 1. **[ACP2E-5457](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)**：修复了在并发订单处理期间禁用&#x200B;**[!UICONTROL Manage Stock]**&#x200B;时，客户无法完成产品签出的问题。
 1. **ACP2E-5496**：修复了在可协商报价的订单汇总中，签出显示原始发运费率而非议定$0.00发运金额的问题。
-1. **ACP2E-5498**：修复了在省略电话号码时，即使&#x200B;**[!UICONTROL Show Telephone]**&#x200B;设置为`Optional`，GraphQL设置购物车帐单或送货地址的请求也会被拒绝的问题。
+1. **[ACP2E-5498](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5498.md)**：修复了在省略电话号码时，即使将&#x200B;**[!UICONTROL Show Telephone]**&#x200B;设置为&#x200B;*可选*，GraphQL设置购物车帐单或送货地址的请求也会被拒绝的问题。
 1. **[ACP2E-5510](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5510.md)**：修复了将索引器从&#x200B;**[!UICONTROL Update on Save]**&#x200B;切换到&#x200B;**[!UICONTROL Update by Schedule]**&#x200B;失败的问题，并修复了缺少所需的更改日志表的错误。
 1. **ACP2E-5522**：修复了以下问题：当请求中包含`X-Adobe-Company`标头时，`updateCustomerV2`GraphQL突变不会为非默认网站上的客户保存客户自定义属性值。
 1. **[ACP2E-5532](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5532.md)**：修复了以下问题：在具有许多客户区段的商店中，根据客户区段提供购物车价格规则折扣，并且GraphQL购物车操作响应缓慢，当符合条件的产品添加到购物车或从购物车中删除时，这些商店不会更新。
