@@ -55,9 +55,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 3523bdf621da1cf49e0754fe8ecaa71faef5f29d
+source-git-commit: c6dcb7684c4f5b297372dd00c77de314893f2c84
 workflow-type: tm+mt
-source-wordcount: '758'
+source-wordcount: '768'
 ht-degree: 0%
 ---
 # 概述：[!DNL Quality Patches Tool] (QPT) v1.1.87
@@ -79,7 +79,7 @@ QPT v1.1.87包含以下修补程序：
 1. **[ACP2E-5379](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)**：修复了使用变量预览电子邮件模板时生成错误的问题。
 1. **[ACP2E-5390](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5390.md)**：修复了类别URL管理的问题，包括URL键更改后的过期存储视图URL路径、将URL键重置为&#x200B;**[!UICONTROL Use Default Value]**&#x200B;时URL路径更新不正确、在包含大量URL重写的存储中移动类别时失败，以及移动的类别及其子类别缺少URL路径重新计算。
 1. **ACP2E-5326**：修复了以下问题：如果将父类别的URL键恢复为商店视图的默认值，则会覆盖子类别URL路径，即使这些路径与用于所有商店视图的值匹配也是如此，除非子类别具有自己的URL键覆盖。
-1. **ACP2E-5411**：修复了在保存公司用户的帐户信息时，公司用户的活动访问令牌意外被撤销的问题。
+1. **[ACP2E-5411](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5411.md)**：修复了以下问题：保存未分配给公司的客户的帐户信息会意外地撤销客户在B2B网站上的活动访问令牌。
 1. **[ACP2E-5441](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5441.md)**：修复了&#x200B;**[!UICONTROL Display Product Prices in Catalog]**&#x200B;和&#x200B;**[!UICONTROL Display Shipping Amount]**&#x200B;均设置为`Including Tax`时GraphQL产品价格无需纳税返回的问题。
 1. **[ACP2E-5477](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5477.md)**：修复了在同时处理类别权限时更新共享目录可能会导致锁定等待超时的问题。
 1. **[ACP2E-5457](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)**：修复了在并发订单处理期间禁用&#x200B;**[!UICONTROL Manage Stock]**&#x200B;时，客户无法完成产品签出的问题。
