@@ -4,9 +4,9 @@ user-guide-description: 了解可与Adobe Commerce一起使用的各种工具、
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: afa2e0fb9caca6f59dd3b335d1e5dfdd78a42bee
+source-git-commit: e749bb7365f933b3c1495ed0e3f2c0dca8ca3b86
 workflow-type: tm+mt
-source-wordcount: '12053'
+source-wordcount: '12121'
 ht-degree: 0%
 ---
 
@@ -1143,6 +1143,7 @@ ht-degree: 0%
       - [ACP2E-5050：在“管理员”中查看或保存RMA时，不会在操作日志报告中显示RMA编号](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)
     - v1.1.87 {#v1-1-87}
       - [概述： [!DNL Quality Patches Tool] (QPT) v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
+      - [ACP2E-5496：对于可协商的报价，结帐显示原始发运费率，而不是议定的$0.00](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5496.md)
       - [ACP2E-5498：当“显示电话”为可选状态时，在没有电话号码的情况下拒绝GraphQL地址请求](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5498.md)
       - [ACP2E-5390：URL存在的类别URL管理问题关键更改以及在具有许多URL重写内容的存储中移动类别](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5390.md)
       - [ACP2E-3493：未由persistent_clear_expired cron作业清除的过期持久性引号](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-3493.md)
