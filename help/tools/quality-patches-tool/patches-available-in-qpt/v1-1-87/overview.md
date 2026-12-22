@@ -55,9 +55,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 4581d847111c1453ea0b7cb6c0611e07e4f2030c
+source-git-commit: 3523bdf621da1cf49e0754fe8ecaa71faef5f29d
 workflow-type: tm+mt
-source-wordcount: '756'
+source-wordcount: '758'
 ht-degree: 0%
 ---
 # 概述：[!DNL Quality Patches Tool] (QPT) v1.1.87
@@ -67,10 +67,10 @@ ht-degree: 0%
 QPT v1.1.87包含以下修补程序：
 
 1. **AC-17867**：修复了旧版[!DNL Redis]、[!DNL Valkey]、文件和L1/L2缓存配置在升级到Adobe Commerce 2.4.9后停止工作的问题。
+1. **[ACP2E-5278](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5278.md)**：修复了为高级报表导出大型数据集失败的问题。
 1. **[ACP2E-5167](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5167.md)**：修复了[!DNL Customer Grid]索引器在部署期间失效的问题，即使其配置未更改也会触发不必要的完全重新索引。
 1. **[ACP2E-5252](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5252.md)**：修复了以下问题：将特定商店视图中的产品保存为权限有限的管理员用户可能会禁用该产品，即使其状态已在&#x200B;**[!UICONTROL Global]**&#x200B;范围中配置且未发生更改也是如此。
 1. **[ACP2E-5257](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5257.md)**：修复了使用共享目录的客户向购物车添加产品速度缓慢的问题，尤其是在具有大型产品目录或许多共享目录分配的商店中。
-1. **ACP2E-5278**：修复了导出[!DNL Advanced Reporting]的大型数据集失败的问题。
 1. **[ACP2E-5375](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5375.md)**：修复对同一数据库表的订阅的并发更新可能失败，并出现数据库死锁或“触发器已存在”错误的问题。
 1. **[ACP2E-5346](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5346.md)**：修复了updateCustomerV2 GraphQL突变在客户保存的地址计数增加时响应时间较长的问题，即使更新仅更改帐户字段也是如此。
 1. **[ACP2E-5305](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5305.md)**：修复了在创建或编辑税率时出现PHP 8.5弃用错误的问题。
