@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: c6dcb7684c4f5b297372dd00c77de314893f2c84
+source-git-commit: 66bbbc74aacce94657475038712ec07d19b6bc08
 workflow-type: tm+mt
 source-wordcount: '768'
 ht-degree: 0%
@@ -66,7 +66,7 @@ ht-degree: 0%
 
 QPT v1.1.87包含以下修补程序：
 
-1. **AC-17867**：修复了旧版[!DNL Redis]、[!DNL Valkey]、文件和L1/L2缓存配置在升级到Adobe Commerce 2.4.9后停止工作的问题。
+1. **[AC-17867](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/ac-17867.md)**：修复了旧版[!DNL Redis]、[!DNL Valkey]、文件和L1/L2缓存配置在升级到Adobe Commerce 2.4.9后停止工作的问题。
 1. **[ACP2E-5278](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5278.md)**：修复了为高级报表导出大型数据集失败的问题。
 1. **[ACP2E-5167](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5167.md)**：修复了[!DNL Customer Grid]索引器在部署期间失效的问题，即使其配置未更改也会触发不必要的完全重新索引。
 1. **[ACP2E-5252](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5252.md)**：修复了以下问题：将特定商店视图中的产品保存为权限有限的管理员用户可能会禁用该产品，即使其状态已在&#x200B;**[!UICONTROL Global]**&#x200B;范围中配置且未发生更改也是如此。
