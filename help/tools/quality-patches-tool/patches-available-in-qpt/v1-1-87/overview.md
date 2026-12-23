@@ -55,9 +55,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 66bbbc74aacce94657475038712ec07d19b6bc08
+source-git-commit: 2ec09b6aa5e5499b4867d0f1eedf9b91bbc78c2c
 workflow-type: tm+mt
-source-wordcount: '768'
+source-wordcount: '762'
 ht-degree: 0%
 ---
 # 概述：[!DNL Quality Patches Tool] (QPT) v1.1.87
@@ -71,14 +71,14 @@ QPT v1.1.87包含以下修补程序：
 1. **[ACP2E-5167](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5167.md)**：修复了[!DNL Customer Grid]索引器在部署期间失效的问题，即使其配置未更改也会触发不必要的完全重新索引。
 1. **[ACP2E-5252](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5252.md)**：修复了以下问题：将特定商店视图中的产品保存为权限有限的管理员用户可能会禁用该产品，即使其状态已在&#x200B;**[!UICONTROL Global]**&#x200B;范围中配置且未发生更改也是如此。
 1. **[ACP2E-5257](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5257.md)**：修复了使用共享目录的客户向购物车添加产品速度缓慢的问题，尤其是在具有大型产品目录或许多共享目录分配的商店中。
-1. **[ACP2E-5375](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5375.md)**：修复对同一数据库表的订阅的并发更新可能失败，并出现数据库死锁或“触发器已存在”错误的问题。
-1. **[ACP2E-5346](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5346.md)**：修复了updateCustomerV2 GraphQL突变在客户保存的地址计数增加时响应时间较长的问题，即使更新仅更改帐户字段也是如此。
+1. **[ACP2E-5375](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5375.md)**：修复了由于数据库死锁或&#x200B;*触发器已存在*&#x200B;错误而导致对同一数据库表的订阅的并发更新失败的问题。
 1. **[ACP2E-5305](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5305.md)**：修复了在创建或编辑税率时出现PHP 8.5弃用错误的问题。
 1. **[ACP2E-5320](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)**：修复了通过API更新部分客户帐户时会重置具有默认值的客户属性的问题，即使这些属性未包含在请求中也是如此。
-1. **[ACP2E-5367](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5367.md)**：修复了与客户区段匹配的访客导致不必要的全页缓存片段的问题。
+1. **[ACP2E-5346](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5346.md)**：修复了以下问题：随着客户保存的地址数的增加，即使更新仅更改了帐户字段，`updateCustomerV2`GraphQL突变也需要更长的时间才能做出响应。
+1. **[ACP2E-5367](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5367.md)**：修复了与客户区段匹配的访客导致不必要的&#x200B;**[!UICONTROL Full Page Cache]**&#x200B;碎片化的问题。
 1. **[ACP2E-5379](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)**：修复了使用变量预览电子邮件模板时生成错误的问题。
 1. **[ACP2E-5390](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5390.md)**：修复了类别URL管理的问题，包括URL键更改后的过期存储视图URL路径、将URL键重置为&#x200B;**[!UICONTROL Use Default Value]**&#x200B;时URL路径更新不正确、在包含大量URL重写的存储中移动类别时失败，以及移动的类别及其子类别缺少URL路径重新计算。
-1. **ACP2E-5326**：修复了以下问题：如果将父类别的URL键恢复为商店视图的默认值，则会覆盖子类别URL路径，即使这些路径与用于所有商店视图的值匹配也是如此，除非子类别具有自己的URL键覆盖。
+1. **[ACP2E-5326](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5326.md)**：修复了以下问题：将商店视图的父类别的[!UICONTROL URL Key]恢复为其默认值，会导致子类别URL路径被覆盖，即使它们与用于所有商店视图的值匹配也是如此，除非子类别具有自己的URL键覆盖。
 1. **[ACP2E-5411](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5411.md)**：修复了以下问题：保存未分配给公司的客户的帐户信息会意外地撤销客户在B2B网站上的活动访问令牌。
 1. **[ACP2E-5441](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5441.md)**：修复了&#x200B;**[!UICONTROL Display Product Prices in Catalog]**&#x200B;和&#x200B;**[!UICONTROL Display Shipping Amount]**&#x200B;均设置为`Including Tax`时GraphQL产品价格无需纳税返回的问题。
 1. **[ACP2E-5477](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5477.md)**：修复了在同时处理类别权限时更新共享目录可能会导致锁定等待超时的问题。
