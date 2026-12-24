@@ -4,9 +4,9 @@ user-guide-description: 了解可与Adobe Commerce一起使用的各种工具、
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: 2ec09b6aa5e5499b4867d0f1eedf9b91bbc78c2c
+source-git-commit: 3cb863f133cbdccd30a7db873c9aa2d159e6ffcb
 workflow-type: tm+mt
-source-wordcount: '12113'
+source-wordcount: '12147'
 ht-degree: 0%
 ---
 
@@ -1143,6 +1143,8 @@ ht-degree: 0%
       - [ACP2E-5050：在“管理员”中查看或保存RMA时，不会在操作日志报告中显示RMA编号](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)
     - v1.1.87 {#v1-1-87}
       - [概述： [!DNL Quality Patches Tool] (QPT) v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
+      - [ACP2E-5522： GraphQL updateCustomerV2突变不会使用X-Adobe-Company标头在非默认网站上保存自定义属性](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5522.md)
+      - [ACP2E-5550：当规则具有相同的优先级时，可配置产品变型缺少匹配的目录价格规则折扣](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5550.md)
       - [ACP2E-5326：将父类别[!UICONTROL URL Key]重置为[!UICONTROL Use Default Value]后，子类别URL路径仍被覆盖](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5326.md)
       - [AC-17867：旧版缓存向后兼容Symfony L2缓存](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/ac-17867.md)
       - [ACP2E-5411：启用公司后保存帐户信息时吊销客户访问令牌](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5411.md)

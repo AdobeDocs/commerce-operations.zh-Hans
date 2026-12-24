@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 2ec09b6aa5e5499b4867d0f1eedf9b91bbc78c2c
+source-git-commit: 3cb863f133cbdccd30a7db873c9aa2d159e6ffcb
 workflow-type: tm+mt
 source-wordcount: '762'
 ht-degree: 0%
@@ -86,11 +86,11 @@ QPT v1.1.87包含以下修补程序：
 1. **[ACP2E-5496](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5496.md)**：修复了以下问题：对于可协商的报价，**[!UICONTROL Order Summary]**&#x200B;中签出显示原始发货费率而不是协商的$0.00发货金额。
 1. **[ACP2E-5498](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5498.md)**：修复了在省略电话号码时，即使将&#x200B;**[!UICONTROL Show Telephone]**&#x200B;设置为&#x200B;*可选*，GraphQL设置购物车帐单或送货地址的请求也会被拒绝的问题。
 1. **[ACP2E-5510](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5510.md)**：修复了将索引器从&#x200B;**[!UICONTROL Update on Save]**&#x200B;切换到&#x200B;**[!UICONTROL Update by Schedule]**&#x200B;失败的问题，并修复了缺少所需的更改日志表的错误。
-1. **ACP2E-5522**：修复了以下问题：当请求中包含`X-Adobe-Company`标头时，`updateCustomerV2`GraphQL突变不会为非默认网站上的客户保存客户自定义属性值。
+1. **[ACP2E-5522](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5522.md)**：修复了以下问题：当请求中包含`X-Adobe-Company`标头时，`updateCustomerV2`GraphQL突变不会为非默认网站上的客户保存客户自定义属性值。
 1. **[ACP2E-5532](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5532.md)**：修复了以下问题：在具有许多客户区段的商店中，根据客户区段提供购物车价格规则折扣，并且GraphQL购物车操作响应缓慢，当符合条件的产品添加到购物车或从购物车中删除时，这些商店不会更新。
 1. **[ACP2E-3493](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-3493.md)**：修复了`persistent_clear_expired` cron作业运行时未清除过期的永久引号的问题。
 1. **[ACP2E-5547](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5547.md)**：修复了当“商店视图”中的产品属性显式为空时，目录价格规则将产品价格降低为零的问题。
-1. **ACP2E-5550**：修复了当规则具有相同的优先级时，可配置产品变体未收到所有匹配的目录价格规则折扣的问题。
+1. **[ACP2E-5550](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5550.md)**：修复了当规则具有相同的优先级时，可配置产品变体未收到所有匹配的目录价格规则折扣的问题。
 1. **[ACP2E-5240](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5240.md)**：修复了在下单过程中发生错误时某些库存预留未清除的问题。
 1. **[AC-15054](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/ac-15054.md)**：修复了未分配到当前网站的产品仍可以添加到购物车中并购买的问题。
 
