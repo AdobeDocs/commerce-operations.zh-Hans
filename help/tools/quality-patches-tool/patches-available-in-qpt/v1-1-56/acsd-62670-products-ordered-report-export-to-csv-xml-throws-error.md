@@ -34,7 +34,7 @@ ht-degree: 0%
 ---
 # ACSD-62670： *[!UICONTROL Ordered Products Report]*&#x200B;导出到CSV和XML时引发错误
 
-ACSD-62670修补程序修复了将&#x200B;*[!UICONTROL Ordered Products Report]*&#x200B;导出为CSV和XML时会引发错误的问题。 安装[[!DNL Quality Patches Tool (QPT)]](https://experienceleague.adobe.com/docs/commerce-operations/tools/quality-patches-tool/usage.html) 1.1.56时，此修补程序可用。 修补程序ID为ACSD-62670。 请注意，该问题计划在Adobe Commerce 2.4.8中修复。
+ACSD-62670修补程序修复了将&#x200B;*[!UICONTROL Ordered Products Report]*&#x200B;导出为CSV和XML时会引发错误的问题。 安装[[!DNL Quality Patches Tool (QPT)]](https://experienceleague.adobe.com/docs/commerce-operations/tools/quality-patches-tool/usage.html?lang=zh-Hans) 1.1.56时，此修补程序可用。 修补程序ID为ACSD-62670。 请注意，该问题计划在Adobe Commerce 2.4.8中修复。
 
 ## 受影响的产品和版本
 
@@ -70,7 +70,7 @@ ACSD-62670修补程序修复了将&#x200B;*[!UICONTROL Ordered Products Report]*
 要应用单独的修补程序，请根据您的部署方法使用以下链接：
 
 * Adobe Commerce或Magento Open Source内部部署： [!DNL Quality Patches Tool]指南中的[[!DNL Quality Patches Tool] >使用情况](/help/tools/quality-patches-tool/usage.md)。
-* 云基础架构上的Adobe Commerce：云基础架构上的Commerce指南中的[升级和修补程序>应用修补程序](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
+* 云基础架构上的Adobe Commerce：云基础架构上的Commerce指南中的[升级和修补程序>应用修补程序](https://experienceleague.adobe.com/zh-hans/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
 
 ## 相关阅读
 

@@ -1,6 +1,6 @@
 ---
 title: MDVA-39384：无法保存公司用户的自定义客户属性
-description: MDVA-39384修补程序解决了未保存公司用户的自定义客户属性的问题。 安装[Quality Patches Tool (QPT)](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.2后，即可使用此修补程序。 修补程序ID为MDVA-39384。 请注意，该问题计划在Adobe Commerce 2.4.4中修复。
+description: MDVA-39384修补程序解决了未保存公司用户的自定义客户属性的问题。 安装[Quality Patches Tool (QPT)](https://experienceleague.adobe.com/zh-hans/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.2后，即可使用此修补程序。 修补程序ID为MDVA-39384。 请注意，该问题计划在Adobe Commerce 2.4.4中修复。
 feature: Attributes, B2B, Companies
 role: Developer
 exl-id: 0ccaa4c5-ca43-4b25-963b-b9a547ecc71f

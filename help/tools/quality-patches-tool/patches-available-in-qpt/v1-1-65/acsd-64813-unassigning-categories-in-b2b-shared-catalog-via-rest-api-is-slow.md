@@ -60,7 +60,7 @@ ACSD-64813修补程序修复了通过REST API取消分配[!DNL B2B]共享目录�
 
 1. 启用&#x200B;**[!UICONTROL B2B]**、**[!UICONTROL Company]**&#x200B;和&#x200B;**[!UICONTROL Shared Catalog]**。
 1. 生成30,000个现成库存产品。
-1. 创建[自定义共享目录](https://experienceleague.adobe.com/en/docs/commerce-admin/b2b/shared-catalogs/catalog-shared#actions-controls)并为其分配所有产品。
+1. 创建[自定义共享目录](https://experienceleague.adobe.com/zh-hans/docs/commerce-admin/b2b/shared-catalogs/catalog-shared#actions-controls)并为其分配所有产品。
 1. 在默认根类别下创建一个新类别，并为其分配几个产品。
 1. 使用管理令牌以使用新类别ID调用REST API端点`rest/all/V1/sharedCatalog/<shared_catalog_id>/assignCategories`。
 
@@ -97,7 +97,7 @@ ACSD-64813修补程序修复了通过REST API取消分配[!DNL B2B]共享目录�
 要应用单独的修补程序，请根据您的部署方法使用以下链接：
 
 * Adobe Commerce或Magento Open Source内部部署： [!DNL Quality Patches Tool]指南中的[[!DNL Quality Patches Tool] >使用情况](/help/tools/quality-patches-tool/usage.md)。
-* 云基础架构上的Adobe Commerce：云基础架构上的Commerce指南中的[升级和修补程序>应用修补程序](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
+* 云基础架构上的Adobe Commerce：云基础架构上的Commerce指南中的[升级和修补程序>应用修补程序](https://experienceleague.adobe.com/zh-hans/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
 
 ## 相关阅读
 

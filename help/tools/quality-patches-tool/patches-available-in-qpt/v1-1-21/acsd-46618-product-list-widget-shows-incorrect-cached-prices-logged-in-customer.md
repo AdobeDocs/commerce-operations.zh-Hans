@@ -32,7 +32,7 @@ ht-degree: 0%
 ---
 # ACSD-46618：产品列表构件显示已登录客户的不正确缓存价格
 
-ACSD-46618修补程序解决了产品列表构件为已登录的客户显示不正确的缓存价格的问题。 安装[[!DNL Quality Patches Tool (QPT)]](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/announcements/commerce-announcements/magento-quality-patches-released-new-tool-to-self-serve-quality-patches.html) 1.1.21时，此修补程序可用。 修补程序ID为ACSD-46618。 请注意，该问题计划在Adobe Commerce 2.4.6中修复。
+ACSD-46618修补程序解决了产品列表构件为已登录的客户显示不正确的缓存价格的问题。 安装[[!DNL Quality Patches Tool (QPT)]](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/announcements/commerce-announcements/magento-quality-patches-released-new-tool-to-self-serve-quality-patches.html?lang=zh-Hans) 1.1.21时，此修补程序可用。 修补程序ID为ACSD-46618。 请注意，该问题计划在Adobe Commerce 2.4.6中修复。
 
 ## 受影响的产品和版本
 
