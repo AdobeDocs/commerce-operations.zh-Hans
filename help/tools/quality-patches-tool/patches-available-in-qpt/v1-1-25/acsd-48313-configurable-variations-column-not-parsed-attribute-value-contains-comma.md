@@ -19,9 +19,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '421'
+source-wordcount: '362'
 ht-degree: 0%
 ---
 # ACSD-48313：如果属性值包含逗号，则未解析&#x200B;**[!UICONTROL configurable_variations]**&#x200B;列
@@ -36,9 +37,7 @@ ACSD-48313修补程序解决了属性值包含逗号时无法解析&#x200B;**[!U
 **与Adobe Commerce版本兼容：**
 * Adobe Commerce（所有部署方法） 2.4.0 - 2.4.4-p5
 
->[!NOTE]
->
->该修补程序可能适用于具有新[!DNL Quality Patches Tool]发行版本的其他版本。 要检查修补程序是否与您的Adobe Commerce版本兼容，请将`magento/quality-patches`包更新到最新版本，并在[[!DNL Quality Patches Tool]：搜索修补程序页面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans)上检查兼容性。 使用修补程序ID作为搜索关键字来查找修补程序。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 问题
 
@@ -53,7 +52,7 @@ ACSD-48313修补程序解决了属性值包含逗号时无法解析&#x200B;**[!U
    * 15,5厘米
 1. **[!UICONTROL Advanced Attribute Properties]** — 范围： _全局_。
 1. 使用创建配置功能创建新的可配置产品。
-1. 选择上述属性&#x200B;_Size_&#x200B;和包含逗号的两个选项。
+1. Select上述属性&#x200B;_Size_&#x200B;和包含逗号的两个选项。
 1. 转到&#x200B;**[!UICONTROL System]** > **[!UICONTROL Data Transfer]** > **[!UICONTROL Export]**&#x200B;并创建新的产品导出（执行cron以触发CSV文件的生成）。
 1. 转到&#x200B;**[!UICONTROL System]** > **[!UICONTROL Data Transfer]** > **[!UICONTROL Import]**，然后尝试重新导入上面创建的相同CSV文件。
 
@@ -74,7 +73,7 @@ ACSD-48313修补程序解决了属性值包含逗号时无法解析&#x200B;**[!U
 要应用单独的修补程序，请根据您的部署方法使用以下链接：
 
 * Adobe Commerce或Magento Open Source内部部署： [!DNL Quality Patches Tool]指南中的[[!DNL Quality Patches Tool] >使用情况](/help/tools/quality-patches-tool/usage.md)。
-* 云基础架构上的Adobe Commerce：云基础架构上的Commerce指南中的[升级和修补程序>应用修补程序](https://experienceleague.adobe.com/zh-hans/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
+* 云基础架构上的Adobe Commerce：云基础架构上的Commerce指南中的[升级和修补程序>应用修补程序](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
 
 
 ## 相关阅读
@@ -85,4 +84,4 @@ ACSD-48313修补程序解决了属性值包含逗号时无法解析&#x200B;**[!U
 * [使用[!UICONTROL Quality Patches Tool]指南中的 [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md)检查修补程序是否可用于您的Adobe Commerce问题。
 
 
-有关QPT中其他可用修补程序的信息，请参阅[!DNL Quality Patches Tool]指南中的[[!DNL Quality Patches Tool]：搜索修补程序](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans)。
+有关QPT中其他可用修补程序的信息，请参阅[!DNL Quality Patches Tool]指南中的[[!DNL Quality Patches Tool]：搜索修补程序](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html)。

@@ -19,9 +19,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '483'
+source-wordcount: '424'
 ht-degree: 0%
 ---
 # ACSD-55241： **已使用**&#x200B;和&#x200B;**已使用次数**&#x200B;属性显示生成的赠券的值不正确
@@ -38,9 +39,7 @@ ACSD-55241修补程序修复了&#x200B;**已使用**&#x200B;和&#x200B;**已使�
 
 * Adobe Commerce（所有部署方法） 2.4.2 - 2.4.6-p3
 
->[!NOTE]
->
->该修补程序可能适用于具有新[!DNL Quality Patches Tool]发行版本的其他版本。 要检查修补程序是否与您的Adobe Commerce版本兼容，请将`magento/quality-patches`包更新到最新版本，并在[[!DNL Quality Patches Tool]：搜索修补程序页面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans)上检查兼容性。 使用修补程序ID作为搜索关键字来查找修补程序。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 问题
 
@@ -51,14 +50,14 @@ ACSD-55241修补程序修复了&#x200B;**已使用**&#x200B;和&#x200B;**已使�
 1. 从&#x200B;**[!UICONTROL Admin]** > **[!UICONTROL Marketing]** > **[!UICONTROL Promotion]**&#x200B;创建&#x200B;**[!UICONTROL Cart Price Rules]**&#x200B;并在下订单时添加任何匹配的条件（示例：小计大于&#x200B;*5$*）
 
    * 应用任何折扣。
-   * 选择&#x200B;**[!UICONTROL Auto Coupon]**。
+   * Select **[!UICONTROL Auto Coupon]**。
    * 它将通过&#x200B;**管理优惠券代码**&#x200B;生成几个优惠券代码。
    * 重新索引并清理缓存。
 
 1. 创建&#x200B;**[!UICONTROL customer account]**&#x200B;并登录到前端。
 1. 在购物车中添加一个数量超过&#x200B;*2*&#x200B;的产品，然后应用一个优惠券。
 1. 单击&#x200B;**[!UICONTROL Check Out with Multiple Addresses]**。
-1. 为每个数量选择单独的地址，下订单，然后完成结帐流程。
+1. Select为每个数量分别指定一个地址，下达订单并完成结账过程。
 1. 观察管理员的订单总额并查看应用的折扣。
 1. 使用其他优惠券再次下订单。
 1. 运行`php81 bin/Magento queue:consumers: start sales.rule.update.coupon.usage &`命令以更新优惠券代码用法。
@@ -76,7 +75,7 @@ ACSD-55241修补程序修复了&#x200B;**已使用**&#x200B;和&#x200B;**已使�
 要应用单独的修补程序，请根据您的部署方法使用以下链接：
 
 * Adobe Commerce或Magento Open Source内部部署： [!DNL Quality Patches Tool]指南中的[[!DNL Quality Patches Tool] >使用情况](/help/tools/quality-patches-tool/usage.md)。
-* 云基础架构上的Adobe Commerce：云基础架构上的Commerce指南中的[升级和修补程序>应用修补程序](https://experienceleague.adobe.com/zh-hans/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
+* 云基础架构上的Adobe Commerce：云基础架构上的Commerce指南中的[升级和修补程序>应用修补程序](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
 
 ## 相关阅读
 
@@ -86,4 +85,4 @@ ACSD-55241修补程序修复了&#x200B;**已使用**&#x200B;和&#x200B;**已使�
 * [使用[!UICONTROL Quality Patches Tool]指南中的 [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md)检查修补程序是否可用于您的Adobe Commerce问题。
 
 
-有关QPT中其他可用修补程序的信息，请参阅[!DNL Quality Patches Tool]指南中的[[!DNL Quality Patches Tool]：搜索修补程序](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans)。
+有关QPT中其他可用修补程序的信息，请参阅[!DNL Quality Patches Tool]指南中的[[!DNL Quality Patches Tool]：搜索修补程序](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html)。

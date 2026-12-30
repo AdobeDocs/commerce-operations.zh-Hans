@@ -21,9 +21,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '464'
+source-wordcount: '405'
 ht-degree: 0%
 ---
 # ACSD-56635：帐户共享设置为[!DNL Global]时，导入的客户使用相同的电子邮件地址重复
@@ -40,9 +41,7 @@ ACSD-56635修补程序修复了在帐户共享设置为[!DNL Global]的情况下
 
 * Adobe Commerce（所有部署方法） 2.4.6 - 2.4.6-p3
 
->[!NOTE]
->
->该修补程序可能适用于具有新[!DNL Quality Patches Tool]发行版本的其他版本。 要检查修补程序是否与您的Adobe Commerce版本兼容，请将`magento/quality-patches`包更新到最新版本，并在[[!DNL Quality Patches Tool]：搜索修补程序页面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans)上检查兼容性。 使用修补程序ID作为搜索关键字来查找修补程序。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 问题
 
@@ -59,7 +58,7 @@ ACSD-56635修补程序修复了在帐户共享设置为[!DNL Global]的情况下
 
 1. 在&#x200B;*主网站*&#x200B;下从管理员创建新客户，电子邮件地址用作<adb@yormail.com>。
 1. 在&#x200B;**[!UICONTROL Admin]**&#x200B;下，导航到&#x200B;**[!UICONTROL System]** > **[!UICONTROL Import]**。
-1. 选择&#x200B;**[!UICONTROL Customer Entity Type]**&#x200B;作为&#x200B;*[!UICONTROL Customers Main File]*。
+1. Select **[!UICONTROL Customer Entity Type]**&#x200B;作为&#x200B;*[!UICONTROL Customers Main File]*。
 1. 在其他网站上使用与<adb@yormail.com>相同的电子邮件地址，例如ws1。 请参阅下面给出的示例CSV文件customer.csv 。
 1. 完成导入以查看在&#x200B;*ws1*&#x200B;网站下创建的新用户使用相同的电子邮件地址。
 
@@ -83,7 +82,7 @@ adb@yopmail.com,ws1,sv111,,09/01/24 12:49,Default Store View,0,,newjon,,1,newDoe
 要应用单独的修补程序，请根据您的部署方法使用以下链接：
 
 * Adobe Commerce或Magento Open Source内部部署： [!DNL Quality Patches Tool]指南中的[[!DNL Quality Patches Tool] >使用情况](/help/tools/quality-patches-tool/usage.md)。
-* 云基础架构上的Adobe Commerce：云基础架构上的Commerce指南中的[升级和修补程序>应用修补程序](https://experienceleague.adobe.com/zh-hans/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
+* 云基础架构上的Adobe Commerce：云基础架构上的Commerce指南中的[升级和修补程序>应用修补程序](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
 
 ## 相关阅读
 
@@ -93,4 +92,4 @@ adb@yopmail.com,ws1,sv111,,09/01/24 12:49,Default Store View,0,,newjon,,1,newDoe
 * [使用[!UICONTROL Quality Patches Tool]指南中的 [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md)检查修补程序是否可用于您的Adobe Commerce问题。
 
 
-有关QPT中其他可用修补程序的信息，请参阅[!DNL Quality Patches Tool]指南中的[[!DNL Quality Patches Tool]：搜索修补程序](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans)。
+有关QPT中其他可用修补程序的信息，请参阅[!DNL Quality Patches Tool]指南中的[[!DNL Quality Patches Tool]：搜索修补程序](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html)。

@@ -1,17 +1,16 @@
 ---
-title: ACSD-63574：将[!UICONTROL Bundle Product]列表添加到via [!DNL Page Builder] 的块会导致错误
-description: '应用ACSD-63574修补程序以修复Adobe Commerce问题，该问题导致通过&lbrace;1**向块添加带有“复选框”或“多选”选项的**[!UICONTROL Bundle Product]会导致错误。 [!DNL Page Builder] '
+title: ACSD-63574：通过[!DNL Page Builder]将[!UICONTROL Bundle Product]列表添加到块会导致错误
+description: 应用ACSD-63574修补程序以修复Adobe Commerce问题，该问题导致通过[!DNL Page Builder]向块添加具有“Checkbox”或“Multi Select”选项的**[!UICONTROL Bundle Product]**时出错。
 feature: Page Builder, Page Content
 role: Admin, Developer
 exl-id: bb56c0c2-e094-4173-8260-da154df79748
 type: Troubleshooting
-source-git-commit: 4266dbeca837bc62e5a76b2ef22b065a3452e088
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '409'
+source-wordcount: '352'
 ht-degree: 0%
-
 ---
-
 # ACSD-63574：通过[!DNL Page Builder]将[!UICONTROL Bundle Product]列表添加到块会导致错误
 
 ACSD-63574修补程序修复了通过[!DNL Page Builder]将带有`Checkbox`或`Multi Select`选项的&#x200B;**[!UICONTROL Bundle Product]**&#x200B;添加到块中会导致错误的问题。 安装[[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.59时，此修补程序可用。 修补程序ID为ACSD-63574。 请注意，该问题计划在Adobe Commerce 2.4.8中修复。
@@ -26,9 +25,7 @@ Adobe Commerce（所有部署方法） 2.4.4-p10
 
 Adobe Commerce（所有部署方法） 2.4.4 - 2.4.4-p11
 
->[!NOTE]
->
->该修补程序可能适用于具有新[!DNL Quality Patches Tool]发行版本的其他版本。 要检查修补程序是否与您的Adobe Commerce版本兼容，请将`magento/quality-patches`包更新到最新版本，并在[[!DNL Quality Patches Tool]：搜索修补程序页面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans)上检查兼容性。 使用修补程序ID作为搜索关键字来查找修补程序。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 问题
 
@@ -49,7 +46,7 @@ report.CRITICAL: PDOException: SQLSTATE[42S02]: Base table or view not found: 11
 
 1. 使用捆绑选项类型`Checkbox`或`Multi Select`创建&#x200B;**[!UICONTROL Bundle Product]**，并将产品分配给类别。
 1. 转到&#x200B;**[!UICONTROL Content]** > **[!UICONTROL Blocks]** > **[!UICONTROL Edit Content with Page Builder]**。
-1. 选择所创建产品被分配到的类别，并尝试&#x200B;**[!UICONTROL Save]**。
+1. Select已创建产品所分配的类别，并尝试&#x200B;**[!UICONTROL Save]**。
 
 <u>预期的结果</u>：
 
@@ -65,7 +62,7 @@ report.CRITICAL: PDOException: SQLSTATE[42S02]: Base table or view not found: 11
 要应用单独的修补程序，请根据您的部署方法使用以下链接：
 
 * Adobe Commerce或Magento Open Source内部部署： [!DNL Quality Patches Tool]指南中的[[!DNL Quality Patches Tool] >使用情况](/help/tools/quality-patches-tool/usage.md)。
-* 云基础架构上的Adobe Commerce：云基础架构上的Commerce指南中的[升级和修补程序>应用修补程序](https://experienceleague.adobe.com/zh-hans/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
+* 云基础架构上的Adobe Commerce：云基础架构上的Commerce指南中的[升级和修补程序>应用修补程序](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
 
 
 ## 相关阅读

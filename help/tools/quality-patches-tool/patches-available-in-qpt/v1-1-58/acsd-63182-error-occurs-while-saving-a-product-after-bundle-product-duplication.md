@@ -21,9 +21,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '365'
+source-wordcount: '306'
 ht-degree: 0%
 ---
 # ACSD-63182：在复制捆绑产品后保存产品时出错
@@ -40,9 +41,7 @@ ACSD-63182修补程序修复了在复制捆绑产品后无法保存用作捆绑�
 
 * Adobe Commerce（所有部署方法） 2.4.4 - 2.4.7-p3
 
->[!NOTE]
->
->该修补程序可能适用于具有新[!DNL Quality Patches Tool]发行版本的其他版本。 要检查修补程序是否与您的Adobe Commerce版本兼容，请将`magento/quality-patches`包更新到最新版本，并在[[!DNL Quality Patches Tool]：搜索修补程序页面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans)上检查兼容性。 使用修补程序ID作为搜索关键字来查找修补程序。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 问题
 
@@ -53,7 +52,7 @@ ACSD-63182修补程序修复了在复制捆绑产品后无法保存用作捆绑�
 1. 创建新的MSI源和库存。
 1. 创建两个简单的产品： **p1**&#x200B;和&#x200B;**p2**。
 1. 创建捆绑产品&#x200B;**b1**，并将&#x200B;**p1**&#x200B;和&#x200B;**p2**&#x200B;作为捆绑选项。
-1. 编辑&#x200B;**捆绑产品b1**&#x200B;并单击&#x200B;***[!UICONTROL Save and Duplicate]***。
+1. 编辑&#x200B;**捆绑产品b1**&#x200B;并单击***[!UICONTROL Save and Duplicate]***。
 1. 编辑&#x200B;**简单产品p1**&#x200B;并单击&#x200B;**[!UICONTROL Save]**。
 
 <u>预期的结果</u>：
@@ -70,7 +69,7 @@ ACSD-63182修补程序修复了在复制捆绑产品后无法保存用作捆绑�
 要应用单独的修补程序，请根据您的部署方法使用以下链接：
 
 * Adobe Commerce或Magento Open Source内部部署： [!DNL Quality Patches Tool]指南中的[[!DNL Quality Patches Tool] >使用情况](/help/tools/quality-patches-tool/usage.md)。
-* 云基础架构上的Adobe Commerce：云基础架构上的Commerce指南中的[升级和修补程序>应用修补程序](https://experienceleague.adobe.com/zh-hans/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
+* 云基础架构上的Adobe Commerce：云基础架构上的Commerce指南中的[升级和修补程序>应用修补程序](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
 
 ## 相关阅读
 

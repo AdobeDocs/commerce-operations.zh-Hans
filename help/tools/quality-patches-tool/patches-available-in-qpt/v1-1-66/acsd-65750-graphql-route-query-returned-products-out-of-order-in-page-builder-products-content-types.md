@@ -1,17 +1,16 @@
 ---
-title: ACSD-65750： [!DNL GraphQL] "route"查询在 [!DNL Page Builder] 产品内容类型中返回不按顺序的产品
-description: 应用ACSD-65750修补程序以修复Adobe Commerce问题，该问题导致GraphQL“route”查询在 [!DNL Page Builder] Products内容类型中返回产品按顺序排列。
+title: ACSD-65750： [!DNL GraphQL]“route”查询在[!DNL Page Builder]产品内容类型中返回不按顺序的产品
+description: 应用ACSD-65750修补程序以修复Adobe Commerce问题，该问题导致GraphQL“route”查询在[!DNL Page Builder] Products内容类型中返回产品按顺序排列。
 feature: GraphQL, Page Builder, Products
 role: Admin, Developer
 type: Troubleshooting
 exl-id: 3aee28e1-1293-42d0-a62c-5021e8f75518
-source-git-commit: 4266dbeca837bc62e5a76b2ef22b065a3452e088
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '414'
+source-wordcount: '357'
 ht-degree: 0%
-
 ---
-
 # ACSD-65750： [!DNL GraphQL]“route”查询在[!DNL Page Builder]产品内容类型中返回不按顺序的产品
 
 ACSD-65750修补程序修复了[!DNL GraphQL]“route”查询在[!DNL Page Builder]产品内容类型中返回产品乱序的问题。 安装[[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.66时，此修补程序可用。 修补程序ID为ACSD-65750。 请注意，此问题计划在Adobe Commerce 2.4.9中修复。
@@ -26,9 +25,7 @@ ACSD-65750修补程序修复了[!DNL GraphQL]“route”查询在[!DNL Page Buil
 
 * Adobe Commerce（所有部署方法） 2.4.7-p1 - 2.4.8
 
->[!NOTE]
->
->该修补程序可能适用于具有新[!DNL Quality Patches Tool]发行版本的其他版本。 要检查修补程序是否与您的Adobe Commerce版本兼容，请将`magento/quality-patches`包更新到最新版本，并在[[!DNL Quality Patches Tool]：搜索修补程序页面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans)上检查兼容性。 使用修补程序ID作为搜索关键字来查找修补程序。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 问题
 
@@ -45,7 +42,7 @@ ACSD-65750修补程序修复了[!DNL GraphQL]“route”查询在[!DNL Page Buil
 1. 将&#x200B;**[!UICONTROL Row]**&#x200B;元素拖动到内容区域，然后将&#x200B;**[!UICONTROL Products]**&#x200B;元素拖动到行中。
 1. 按如下方式配置Products元素：
    * **[!UICONTROL Select Products By]**： *类别*
-   * **[!UICONTROL Category]**： *选择新创建的类别*
+   * **[!UICONTROL Category]**： *Select新创建的类别*
    * **[!UICONTROL Sort By]**： *位置*
 1. 切换到&#x200B;**[!UICONTROL Search Engine Optimization]**&#x200B;选项卡，并将&#x200B;**[!UICONTROL URL Key]**&#x200B;设置为&#x200B;*test-widget*。
 1. 保存页面。
@@ -88,7 +85,7 @@ query {
 要应用单独的修补程序，请根据您的部署方法使用以下链接：
 
 * Adobe Commerce或Magento Open Source内部部署： [!DNL Quality Patches Tool]指南中的[[!DNL Quality Patches Tool] >使用情况](/help/tools/quality-patches-tool/usage.md)。
-* 云基础架构上的Adobe Commerce：云基础架构上的Commerce指南中的[升级和修补程序>应用修补程序](https://experienceleague.adobe.com/zh-hans/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
+* 云基础架构上的Adobe Commerce：云基础架构上的Commerce指南中的[升级和修补程序>应用修补程序](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
 
 ## 相关阅读
 

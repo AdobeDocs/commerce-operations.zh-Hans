@@ -21,9 +21,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '387'
+source-wordcount: '328'
 ht-degree: 0%
 ---
 # ACSD-58828：服务器端&#x200B;*地址为必填*&#x200B;消息将显示任何空的必填字段，以及客户端验证
@@ -38,9 +39,7 @@ ACSD-58828修补程序修复了以下问题：如果任何必填字段留空，�
 **与Adobe Commerce版本兼容：**
 * Adobe Commerce（所有部署方法） 2.4.6 - 2.4.7-p3
 
->[!NOTE]
->
->该修补程序可能适用于具有新[!DNL Quality Patches Tool]发行版本的其他版本。 要检查修补程序是否与您的Adobe Commerce版本兼容，请将`magento/quality-patches`包更新到最新版本，并在[[!DNL Quality Patches Tool]：搜索修补程序页面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans)上检查兼容性。 使用修补程序ID作为搜索关键字来查找修补程序。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 问题
 
@@ -52,7 +51,7 @@ ACSD-58828修补程序修复了以下问题：如果任何必填字段留空，�
 1. 将产品添加到购物车。
 1. 继续结帐。
 1. 保持送货地址不变。
-1. 选择&#x200B;**[!UICONTROL Flat rate]**&#x200B;并选择&#x200B;**[!UICONTROL Next]**。
+1. Select **[!UICONTROL Flat rate]**&#x200B;并选择&#x200B;**[!UICONTROL Next]**。
 1. 取消选中&#x200B;**[!UICONTROL My billing and shipping address are the same]**。
 1. 从下拉列表中添加新地址。
 1. 将任何必填字段留空并选择&#x200B;**[!UICONTROL Update]**。
@@ -70,7 +69,7 @@ ACSD-58828修补程序修复了以下问题：如果任何必填字段留空，�
 要应用单独的修补程序，请根据您的部署方法使用以下链接：
 
 * Adobe Commerce或Magento Open Source内部部署： [!DNL Quality Patches Tool]指南中的[[!DNL Quality Patches Tool] >使用情况](/help/tools/quality-patches-tool/usage.md)。
-* 云基础架构上的Adobe Commerce：云基础架构上的Commerce指南中的[升级和修补程序>应用修补程序](https://experienceleague.adobe.com/zh-hans/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
+* 云基础架构上的Adobe Commerce：云基础架构上的Commerce指南中的[升级和修补程序>应用修补程序](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
 
 ## 相关阅读
 

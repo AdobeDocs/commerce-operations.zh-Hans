@@ -1,6 +1,6 @@
 ---
 title: MDVA-40830：在订单期间多次应用商店点数
-description: MDVA-40830修补程序修复了在下单期间多次应用商店点数的问题。 安装[Quality Patches Tool (QPT)](https://experienceleague.adobe.com/zh-hans/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.11后，即可使用此修补程序。 修补程序ID为MDVA-40830。 请注意，该问题计划在Adobe Commerce 2.4.5中修复。
+description: MDVA-40830修补程序修复了在下单期间多次应用商店点数的问题。 安装[Quality Patches Tool (QPT)](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.11后，即可使用此修补程序。 修补程序ID为MDVA-40830。 请注意，该问题计划在Adobe Commerce 2.4.5中修复。
 feature: Orders, Returns
 role: Admin
 exl-id: 4ee952c8-2736-47b2-84f6-a7a0556608dd
@@ -19,9 +19,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '443'
+source-wordcount: '388'
 ht-degree: 0%
 ---
 # MDVA-40830：在订单期间多次应用商店点数
@@ -38,9 +39,7 @@ MDVA-40830修补程序修复了在下单期间多次应用商店点数的问题�
 
 * Adobe Commerce（所有部署方法） 2.3.0 - 2.3.7-p2、2.4.0 - 2.4.3-p1
 
->[!NOTE]
->
->该修补程序可能适用于具有新的Quality Patches Tool版本的其他版本。 要检查修补程序是否与您的Adobe Commerce版本兼容，请将`magento/quality-patches`包更新到最新版本，并在[[!DNL Quality Patches Tool]：搜索修补程序页面](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md)上检查兼容性。 使用修补程序ID作为搜索关键字来查找修补程序。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 问题
 
@@ -56,30 +55,30 @@ MDVA-40830修补程序修复了在下单期间多次应用商店点数的问题�
 
 <pre>
 <code class="language-graphql">
-mutation &lbrace;
+mutation {
   applyStoreCreditToCart(
     input: { cart_id: "%cartId%" }
-  ) &lbrace;
-    cart &lbrace;
-      prices &lbrace;
-        grand_total &lbrace;
+  ) {
+    cart {
+      prices {
+        grand_total {
           currency
           value
-        &rbrace;
-      &rbrace;
-      applied_store_credit &lbrace;
-        applied_balance &lbrace;
+        }
+      }
+      applied_store_credit {
+        applied_balance {
           currency
           value
-        &rbrace;
-        current_balance &lbrace;
+        }
+        current_balance {
           currency
           value
-        &rbrace;
-      &rbrace;
-    &rbrace;
-  &rbrace;
-&rbrace;
+        }
+      }
+    }
+  }
+}
 </code>
 </pre>
 
@@ -96,7 +95,7 @@ applied_store_credit的值应用两次，这会同时影响购物车和grand_tot
 要应用单独的修补程序，请根据您的部署方法使用以下链接：
 
 * Adobe Commerce或Magento Open Source内部部署： [!DNL Quality Patches Tool]指南中的[[!DNL Quality Patches Tool] >使用情况](/help/tools/quality-patches-tool/usage.md)。
-* 云基础架构上的Adobe Commerce：云基础架构上的Commerce指南中的[升级和修补程序>应用修补程序](https://experienceleague.adobe.com/zh-hans/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
+* 云基础架构上的Adobe Commerce：云基础架构上的Commerce指南中的[升级和修补程序>应用修补程序](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
 
 ## 相关阅读
 
@@ -105,4 +104,4 @@ applied_store_credit的值应用两次，这会同时影响购物车和grand_tot
 * 已发布[质量修补程序工具：支持知识库中用于自助提供质量修补程序](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md)的新工具。
 * [使用[!DNL Quality Patches Tool]指南中的Quality Patches Tool](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md)，检查修补程序是否可用于Adobe Commerce问题。
 
-有关QPT中其他可用修补程序的信息，请参阅[!DNL Quality Patches Tool]指南中的[[!DNL Quality Patches Tool]：搜索修补程序](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans)。
+有关QPT中其他可用修补程序的信息，请参阅[!DNL Quality Patches Tool]指南中的[[!DNL Quality Patches Tool]：搜索修补程序](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html)。
