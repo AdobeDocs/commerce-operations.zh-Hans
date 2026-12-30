@@ -1,17 +1,16 @@
 ---
 title: ACP2E-3838： [!DNL Page Builder] CORS错误导致无法在生产模式的管理面板中保存更改
-description: 应用ACP2E-3838修补程序以修复Adobe Commerce问题，该问题导致 [!DNL Page Builder] CORS错误导致无法在生产模式的管理面板中保存更改。
+description: 应用ACP2E-3838修补程序以修复Adobe Commerce问题，该问题导致[!DNL Page Builder]个CORS错误导致无法在生产模式的管理面板中保存更改。
 feature: Page Builder, Page Content, Admin Workspace
 role: Admin, Developer
 exl-id: 0d590c0e-e21c-4553-a0a3-9332e22796f3
 type: Troubleshooting
-source-git-commit: 4266dbeca837bc62e5a76b2ef22b065a3452e088
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '367'
+source-wordcount: '309'
 ht-degree: 0%
-
 ---
-
 # ACP2E-3838： [!DNL Page Builder] CORS错误导致无法在生产模式的管理面板中保存更改
 
 ACP2E-3838修补程序修复了[!DNL Page Builder] CORS错误导致无法在生产模式的管理面板中保存更改的问题。 安装[[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.64时，此修补程序可用。 修补程序ID为ACP2E-3838。 请注意，此问题计划在Adobe Commerce 2.4.8中修复。
@@ -26,9 +25,7 @@ ACP2E-3838修补程序修复了[!DNL Page Builder] CORS错误导致无法在生�
 
 * Adobe Commerce（所有部署方法） 2.4.4-p9 - 2.4.4-p12、2.4.5-p8 - 2.4.5-p11、2.4.6-p6 - 2.4.6-p9、2.4.7 - 2.4.7-p4
 
->[!NOTE]
->
->该修补程序可能适用于具有新[!DNL Quality Patches Tool]发行版本的其他版本。 要检查修补程序是否与您的Adobe Commerce版本兼容，请将`magento/quality-patches`包更新到最新版本，并在[[!DNL Quality Patches Tool]：搜索修补程序页面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans)上检查兼容性。 使用修补程序ID作为搜索关键字来查找修补程序。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 问题
 

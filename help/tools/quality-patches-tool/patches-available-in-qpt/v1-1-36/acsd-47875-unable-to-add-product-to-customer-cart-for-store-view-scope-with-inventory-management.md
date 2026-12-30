@@ -23,9 +23,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '501'
+source-wordcount: '442'
 ht-degree: 0%
 ---
 # ACSD-47875：无法通过库存管理将产品添加到购物车以商店查看范围
@@ -42,9 +43,7 @@ ACSD-47875修补程序修复了以下问题：在具有库存管理的特定商�
 
 * Adobe Commerce（所有部署方法） 2.3.7 - 2.4.6-p2
 
->[!NOTE]
->
->该修补程序可能适用于具有新[!DNL Quality Patches Tool]发行版本的其他版本。 要检查修补程序是否与您的Adobe Commerce版本兼容，请将`magento/quality-patches`包更新到最新版本，并在[[!DNL Quality Patches Tool]：搜索修补程序页面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans)上检查兼容性。 使用修补程序ID作为搜索关键字来查找修补程序。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 问题
 
@@ -67,7 +66,7 @@ ACSD-47875修补程序修复了以下问题：在具有库存管理的特定商�
 1. 转到Admin中的&#x200B;**[!UICONTROL Customer Edit]**&#x200B;页面。 单击&#x200B;**[!UICONTROL Manage Shopping Cart]**。
 1. 将存储视图范围更改为新的存储视图。
 1. 转到&#x200B;**[!UICONTROL Products]**&#x200B;部分并搜索产品。
-1. 选择产品并单击&#x200B;**[!UICONTROL Add selections to my cart]**。
+1. Select产品，然后单击&#x200B;**[!UICONTROL Add selections to my cart]**。
 
 <u>预期的结果</u>：
 

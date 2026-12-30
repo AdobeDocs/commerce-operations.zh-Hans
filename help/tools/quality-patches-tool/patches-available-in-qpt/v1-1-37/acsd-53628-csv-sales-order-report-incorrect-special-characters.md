@@ -21,9 +21,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '354'
+source-wordcount: '295'
 ht-degree: 0%
 ---
 # ACSD-53628：CSV销售订单报表显示不正确的特殊字符
@@ -40,9 +41,7 @@ ACSD-53628修补程序修复了CSV销售订单报表显示错误的特殊字符�
 
 * Adobe Commerce（所有部署方法）： 2.3.7 - 2.4.6-p2
 
->[!NOTE]
->
->该修补程序可能适用于具有新[!DNL Quality Patches Tool]发行版本的其他版本。 要检查修补程序是否与您的Adobe Commerce版本兼容，请将`magento/quality-patches`包更新到最新版本，并在[[!DNL Quality Patches Tool]：搜索修补程序页面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans)上检查兼容性。 使用修补程序ID作为搜索关键字来查找修补程序。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 问题
 
@@ -53,7 +52,7 @@ CSV销售订单报表显示不正确的特殊字符。
 1. 在货币设置中将&#x200B;**[!UICONTROL Base Currency]**&#x200B;和&#x200B;**[!UICONTROL Default Display Currency]**&#x200B;更改为欧元。
 1. 下订单。
 1. 在管理员侧边栏上，转到&#x200B;**[!UICONTROL Reports]** > **[!UICONTROL Sales]** > **[!UICONTROL Orders]**。
-1. 选择日期。 单击&#x200B;**[!UICONTROL Show Report]**。 单击&#x200B;**[!UICONTROL Export]**&#x200B;导出CSV。
+1. Select日期。 单击&#x200B;**[!UICONTROL Show Report]**。 单击&#x200B;**[!UICONTROL Export]**&#x200B;导出CSV。
 
 <u>预期的结果</u>：
 

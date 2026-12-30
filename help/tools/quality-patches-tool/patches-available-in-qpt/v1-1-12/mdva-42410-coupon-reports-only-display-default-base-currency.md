@@ -17,9 +17,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '458'
+source-wordcount: '403'
 ht-degree: 0%
 ---
 # MDVA-42410：优惠券报表仅显示默认基本货币
@@ -36,9 +37,7 @@ MDVA-42410修补程序修复了优惠券报表仅显示基础货币的问题。 
 
 * Adobe Commerce（所有部署方法） 2.3.0 - 2.4.3-p1
 
->[!NOTE]
->
->该修补程序可能适用于具有新的Quality Patches Tool版本的其他版本。 要检查修补程序是否与您的Adobe Commerce版本兼容，请将`magento/quality-patches`包更新到最新版本，并在[[!DNL Quality Patches Tool]：搜索修补程序页面](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md)上检查兼容性。 使用修补程序ID作为搜索关键字来查找修补程序。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 问题
 
@@ -52,7 +51,7 @@ MDVA-42410修补程序修复了优惠券报表仅显示基础货币的问题。 
 1. 创建具有特定优惠券的&#x200B;**购物车价格规则** - **测试**。
 1. 转到前端，在新网站上使用&#x200B;**测试**&#x200B;优惠券下订单。
 1. 转到&#x200B;**报表** > **销售** > **优惠券**。
-1. 在范围下拉列表中选择新网站。
+1. 在范围下拉列表中Select新网站。
 1. 刷新统计信息并运行报告。
 
 <u>预期的结果</u>：

@@ -21,10 +21,11 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '712'
-ht-degree: 2%
+source-wordcount: '657'
+ht-degree: 3%
 ---
 # MDVA-41229：可配置产品导入后，前端不显示后端可用的图像
 
@@ -40,9 +41,7 @@ MDVA-41229修补程序解决了导入可配置产品后，前端上未显示后�
 
 * Adobe Commerce（所有部署方法） 2.3.0 - 2.4.3-p1
 
->[!NOTE]
->
->该修补程序可能适用于具有新的Quality Patches Tool版本的其他版本。 要检查修补程序是否与您的Adobe Commerce版本兼容，请将`magento/quality-patches`包更新到最新版本，并在[[!DNL Quality Patches Tool]：搜索修补程序页面](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md)上检查兼容性。 使用修补程序ID作为搜索关键字来查找修补程序。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 问题
 
@@ -119,7 +118,7 @@ MDVA-41229修补程序解决了导入可配置产品后，前端上未显示后�
 
    * 要导入的文件：
 
-     * 选择要导入的文件
+     * 要导入的Select文件
      * 图像文件目录：将其留空
 
 1. 转到店面到`/product-set.html`页，并在不同的集大小之间切换。 对于“设置大小24”，将没有图库。

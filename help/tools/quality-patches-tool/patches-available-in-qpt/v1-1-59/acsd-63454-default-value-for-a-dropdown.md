@@ -1,6 +1,6 @@
 ---
-title: ACSD-63454：下拉列表和多选属性的默认值未正确保存在数据库中
-description: 应用ACSD-63454修补程序以修复Adobe Commerce问题，该问题导致下拉列表和多选属性的默认值未正确保存在数据库中。
+title: ACSD-63454：下拉列表和多个Select属性的默认值未在数据库中正确保存
+description: 应用ACSD-63454修补程序以修复Adobe Commerce问题，该问题导致下拉列表和多个Select属性的默认值未正确保存在数据库中。
 feature: Attributes, Products
 role: Admin, Developer
 exl-id: fa79a3bb-e615-44cb-8d84-da892f924fd0
@@ -21,9 +21,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '430'
+source-wordcount: '371'
 ht-degree: 2%
 ---
 # ACSD-63454：数据库中未正确保存[!UICONTROL Dropdown]和[!UICONTROL Multiple Select]属性的默认值
@@ -40,9 +41,7 @@ ACSD-63454修补程序修复了[!UICONTROL Dropdown]和[!UICONTROL Multiple Sele
 
 * Adobe Commerce（所有部署方法） 2.4.7 - 2.4.7-p3
 
->[!NOTE]
->
->该修补程序可能适用于具有新[!DNL Quality Patches Tool]发行版本的其他版本。 要检查修补程序是否与您的Adobe Commerce版本兼容，请将`magento/quality-patches`包更新到最新版本，并在[[!DNL Quality Patches Tool]：搜索修补程序页面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans)上检查兼容性。 使用修补程序ID作为搜索关键字来查找修补程序。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 问题
 

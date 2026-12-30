@@ -28,9 +28,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '384'
+source-wordcount: '325'
 ht-degree: 0%
 ---
 # ACP2E-3918：使用店内取货的公司客户签出失败
@@ -47,9 +48,7 @@ ACP2E-3918修补程序修复了以下问题：使用无默认账单地址的店�
 
 * Adobe Commerce（所有部署方法） 2.4.5 - 2.4.8
 
->[!NOTE]
->
->该修补程序可能适用于具有新[!DNL Quality Patches Tool]发行版本的其他版本。 要检查修补程序是否与您的Adobe Commerce版本兼容，请将`magento/quality-patches`包更新到最新版本，并在[[!DNL Quality Patches Tool]：搜索修补程序页面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans)上检查兼容性。 使用修补程序ID作为搜索关键字来查找修补程序。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 问题
 
@@ -67,7 +66,7 @@ ACP2E-3918修补程序修复了以下问题：使用无默认账单地址的店�
 1. 前端，以公司用户身份登录。
 1. 将产品添加到&#x200B;**[!UICONTROL Cart]**。
 1. 继续结帐。
-1. 在配送步骤中选择&#x200B;**[!UICONTROL In-Store Pick Up]**。
+1. 送货步骤中的Select **[!UICONTROL In-Store Pick Up]**。
 1. 继续付款。
 
 <u>预期的结果</u>：

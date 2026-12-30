@@ -19,9 +19,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '510'
+source-wordcount: '451'
 ht-degree: 0%
 ---
 # ACSD-62758：解决了可配置产品页面上的视频渲染问题
@@ -38,9 +39,7 @@ ACSD-62758修补程序修复了当URL包含预先选定的样本选项时，可�
 
 * Adobe Commerce（所有部署方法） 2.4.4 - 2.4.7-p3
 
->[!NOTE]
->
->该修补程序可能适用于具有新[!DNL Quality Patches Tool]发行版本的其他版本。 要检查修补程序是否与您的Adobe Commerce版本兼容，请将`magento/quality-patches`包更新到最新版本，并在[[!DNL Quality Patches Tool]：搜索修补程序页面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans)上检查兼容性。 使用修补程序ID作为搜索关键字来查找修补程序。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 问题
 
@@ -49,7 +48,7 @@ ACSD-62758修补程序修复了当URL包含预先选定的样本选项时，可�
 <u>重现步骤</u>：
 
 1. 导航到[!UICONTROL Stores] > [!UICONTROL Attributes] > [!UICONTROL Product]。
-1. 选择&#x200B;**[!UICONTROL Color]**&#x200B;属性并编辑它。
+1. Select **[!UICONTROL Color]**&#x200B;属性并对其进行编辑。
 1. 更新以下设置：
    1. 将[!UICONTROL Catalog Input Type for Store Owner]设置为[!UICONTROL Visual Swatch]。
    1. 将&#x200B;**[!UICONTROL Update Product Preview Image]**&#x200B;设置为&#x200B;**[!UICONTROL Yes]**。

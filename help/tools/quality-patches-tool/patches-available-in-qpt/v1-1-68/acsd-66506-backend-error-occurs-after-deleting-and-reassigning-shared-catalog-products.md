@@ -22,9 +22,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '446'
+source-wordcount: '387'
 ht-degree: 0%
 ---
 # ACSD-66506：删除并重新分配共享目录产品后发生后端错误
@@ -41,9 +42,7 @@ ACSD-66506修补程序修复了后端引发错误&#x200B;*所请求的产品不�
 
 * Adobe Commerce（所有部署方法） 2.4.7-p3 - 2.4.8-p1
 
->[!NOTE]
->
->该修补程序可能适用于具有新[!DNL Quality Patches Tool]发行版本的其他版本。 要检查修补程序是否与您的Adobe Commerce版本兼容，请将`magento/quality-patches`包更新到最新版本，并在[[!DNL Quality Patches Tool]：搜索修补程序页面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans)上检查兼容性。 使用修补程序ID作为搜索关键字来查找修补程序。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 问题
 
@@ -57,9 +56,9 @@ ACSD-66506修补程序修复了后端引发错误&#x200B;*所请求的产品不�
 1. 将所有生成的产品分配给新创建的共享目录。
 1. 使用&#x200B;**[!UICONTROL Product Import]**&#x200B;删除分配给共享目录的产品。
    1. 导出按SKU过滤的产品。
-   1. 选择&#x200B;**[!UICONTROL Import Behavior: Delete]**，然后导入相同的文件。
+   1. Select **[!UICONTROL Import Behavior: Delete]**，然后导入相同的文件。
 1. 打开&#x200B;**[!UICONTROL Shared Catalog]**&#x200B;并配置定价和结构。
-   1. 选择&#x200B;**[!UICONTROL Set Pricing and Structure]**。
+   1. Select **[!UICONTROL Set Pricing and Structure]**。
    1. 单击&#x200B;**[!UICONTROL Next]**，然后单击&#x200B;**[!UICONTROL Generate Catalog]**。
    1. 单击&#x200B;**[!UICONTROL Save]**。
 

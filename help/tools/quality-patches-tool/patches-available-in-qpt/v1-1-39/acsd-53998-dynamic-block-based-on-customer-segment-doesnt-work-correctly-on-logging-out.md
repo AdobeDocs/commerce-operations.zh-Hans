@@ -26,9 +26,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '446'
+source-wordcount: '387'
 ht-degree: 0%
 ---
 # ACSD-53998：注销后，基于客户区段的动态块无法正常工作
@@ -45,9 +46,7 @@ ACSD-53998修补程序修复了从客户帐户注销后，基于客户区段的�
 
 * Adobe Commerce（所有部署方法） 2.4.4-p2 - 2.4.4-p6、2.4.5-p1 - 2.4.6-p3
 
->[!NOTE]
->
->该修补程序可能适用于具有新[!DNL Quality Patches Tool]发行版本的其他版本。 要检查修补程序是否与您的Adobe Commerce版本兼容，请将`magento/quality-patches`包更新到最新版本，并在[[!DNL Quality Patches Tool]：搜索修补程序页面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans)上检查兼容性。 使用修补程序ID作为搜索关键字来查找修补程序。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 问题
 

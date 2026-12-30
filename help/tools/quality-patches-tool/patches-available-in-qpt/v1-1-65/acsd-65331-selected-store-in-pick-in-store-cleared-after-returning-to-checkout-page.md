@@ -19,9 +19,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '461'
+source-wordcount: '402'
 ht-degree: 0%
 ---
 # ACSD-65331：返回签出后，**[!UICONTROL Pick in Store]**&#x200B;中的选定存储已清除
@@ -38,9 +39,7 @@ ACSD-65331修补程序修复了在用户反复返回签出页面时，清除&#x2
 
 * Adobe Commerce（所有部署方法） 2.4.4 - 2.4.7-p5
 
->[!NOTE]
->
->该修补程序可能适用于具有新[!DNL Quality Patches Tool]发行版本的其他版本。 要检查修补程序是否与您的Adobe Commerce版本兼容，请将`magento/quality-patches`包更新到最新版本，并在[[!DNL Quality Patches Tool]：搜索修补程序页面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans)上检查兼容性。 使用修补程序ID作为搜索关键字来查找修补程序。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 问题
 
@@ -73,7 +72,7 @@ ACSD-65331修补程序修复了在用户反复返回签出页面时，清除&#x2
 1. 在店面，创建新客户并将加利福尼亚地址设置为默认帐单和送货地址。
 1. 向同一客户添加一个附加的伊利诺伊地址（非默认）。
 1. 将配置的产品添加到购物车并转到&#x200B;**[!UICONTROL Checkout]**。
-1. 选择伊利诺伊地址，选择&#x200B;**[!UICONTROL Pick In Store]**&#x200B;作为送货方法，然后单击&#x200B;**[!UICONTROL Next]**。
+1. Select伊利诺伊地址，选择&#x200B;**[!UICONTROL Pick In Store]**&#x200B;作为送货方法，然后单击&#x200B;**[!UICONTROL Next]**。
 1. 等待源加载并单击&#x200B;**[!UICONTROL Next]**。
 1. 导航回主页。
 1. 重新访问&#x200B;**[!UICONTROL Checkout]**&#x200B;页面。

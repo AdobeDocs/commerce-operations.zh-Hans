@@ -26,9 +26,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '504'
+source-wordcount: '449'
 ht-degree: 0%
 ---
 # MDVA-43731：在“要匹配的最少搜索词”中添加值时，搜索同义词不起作用
@@ -45,9 +46,7 @@ MDVA-43731修补程序修复了在“要匹配的最少搜索词”中添加值�
 
 * Adobe Commerce（所有部署方法） 2.4.3 - 2.4.3-p1
 
->[!NOTE]
->
->该修补程序可能适用于具有新的Quality Patches Tool版本的其他版本。 要检查修补程序是否与您的Adobe Commerce版本兼容，请将`magento/quality-patches`包更新到最新版本，并在[[!DNL Quality Patches Tool]：搜索修补程序页面](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md)上检查兼容性。 使用修补程序ID作为搜索关键字来查找修补程序。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 问题
 
@@ -58,7 +57,7 @@ MDVA-43731修补程序修复了在“要匹配的最少搜索词”中添加值�
 1. 使用示例数据安装Adobe Commerce。
 1. 将Elasticsearch7配置为搜索引擎。
 1. 搜索“Jacket”一词。 将显示产品列表。
-1. 在&#x200B;**配置** > **目录** > **目录搜索** > **要匹配的最少搜索项**&#x200B;中添加参数[4&lt;60%]。
+1. 在&#x200B;**配置** > **目录** > **目录搜索** > **要匹配的最少搜索词**&#x200B;中添加参数[4&lt;60%]。
 1. 清除配置缓存并重新索引。
 1. 再次搜索“Jacket”一词，会注意到已显示产品列表。
 1. 转到&#x200B;**营销** > **SEO和搜索** > **搜索同义词**。

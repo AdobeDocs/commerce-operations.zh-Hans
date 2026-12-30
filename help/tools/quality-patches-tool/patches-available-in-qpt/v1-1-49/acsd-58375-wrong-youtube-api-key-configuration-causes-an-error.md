@@ -21,9 +21,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '431'
+source-wordcount: '372'
 ht-degree: 0%
 ---
 # ACSD-58735：在商店视图级别添加视频时，未正确配置YouTube API密钥会导致错误
@@ -40,9 +41,7 @@ ACSD-58735修补程序修复了在应用商店视图级别添加YouTube视频时
 
 * Adobe Commerce（所有部署方法） 2.4.2 - 2.4.6-p7
 
->[!NOTE]
->
->该修补程序可能适用于具有新[!DNL Quality Patches Tool]发行版本的其他版本。 要检查修补程序是否与您的Adobe Commerce版本兼容，请将`magento/quality-patches`包更新到最新版本，并在[[!DNL Quality Patches Tool]：搜索修补程序页面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans)上检查兼容性。 使用修补程序ID作为搜索关键字来查找修补程序。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 问题
 
@@ -54,7 +53,7 @@ ACSD-58735修补程序修复了在应用商店视图级别添加YouTube视频时
 1. 将&#x200B;*范围*&#x200B;更改为&#x200B;*[!UICONTROL Main Website]*&#x200B;级别。
 1. 添加YouTube API密钥。
 1. 转到&#x200B;**[!UICONTROL Catalog]** > **[!UICONTROL Products]**。
-1. 选择任意产品并滚动到&#x200B;*[!UICONTROL Images and Video]*。 单击&#x200B;**[!UICONTROL Add Video]**。
+1. Select any产品并滚动到&#x200B;*[!UICONTROL Images and Video]*。 单击&#x200B;**[!UICONTROL Add Video]**。
 1. 复制YouTube视频链接并将其粘贴到视频链接字段中。 从字段中移出。
 
 <u>预期的结果</u>：

@@ -19,9 +19,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '508'
+source-wordcount: '449'
 ht-degree: 0%
 ---
 # ACSD-59865：由于产品数量不足，[!UICONTROL Cart Price Rule]无法取消以前的规则
@@ -38,9 +39,7 @@ ACSD-59865修补程序修复了&#x200B;*[!UICONTROL Fixed amount discount]、* *
 
 * Adobe Commerce（所有部署方法） 2.4.4 - 2.4.6-p7
 
->[!NOTE]
->
->该修补程序可能适用于具有新[!DNL Quality Patches Tool]发行版本的其他版本。 要检查修补程序是否与您的Adobe Commerce版本兼容，请将`magento/quality-patches`包更新到最新版本，并在[[!DNL Quality Patches Tool]：搜索修补程序页面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans)上检查兼容性。 使用修补程序ID作为搜索关键字来查找修补程序。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 问题
 
@@ -51,7 +50,7 @@ ACSD-59865修补程序修复了&#x200B;*[!UICONTROL Fixed amount discount]、* *
 1. 以管理员身份登录。
 1. 转到&#x200B;**[!UICONTROL Marketing]** > **[!UICONTROL Cart Price Rules]**&#x200B;并单击&#x200B;**[!UICONTROL Add New rule]**。
    * 设置&#x200B;**[!UICONTROL Rule Name]** = *测试 — 1*
-   * 选择所有&#x200B;*网站*&#x200B;和&#x200B;*客户组*
+   * Select所有&#x200B;*网站*&#x200B;和&#x200B;*客户组*
    * 设置&#x200B;**[!UICONTROL Priority]** = *0*
    * 转到&#x200B;**[!UICONTROL Actions]**&#x200B;部分：
      * 设置&#x200B;**[!UICONTROL Apply]** = *产品价格折扣百分比*
@@ -64,7 +63,7 @@ ACSD-59865修补程序修复了&#x200B;*[!UICONTROL Fixed amount discount]、* *
 1. 验证购物车是否应用了&#x200B;*10%*&#x200B;折扣。
 1. 返回&#x200B;**[!UICONTROL Cart Price Rules]**&#x200B;并创建新规则。
    * 设置&#x200B;**[!UICONTROL Rule Name]** = *测试 — 2*
-   * 选择所有&#x200B;**[!UICONTROL Websites]**&#x200B;和&#x200B;**[!UICONTROL Customer Groups]**
+   * Select所有&#x200B;**[!UICONTROL Websites]**&#x200B;和&#x200B;**[!UICONTROL Customer Groups]**
    * 设置&#x200B;**[!UICONTROL Priority]** = *2*
    * 导航到&#x200B;**[!UICONTROL Actions]**&#x200B;部分：
      * 设置&#x200B;**[!UICONTROL Apply]** = *产品价格折扣百分比*

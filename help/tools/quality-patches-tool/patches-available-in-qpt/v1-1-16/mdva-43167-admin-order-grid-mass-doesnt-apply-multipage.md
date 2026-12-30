@@ -22,9 +22,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '441'
+source-wordcount: '386'
 ht-degree: 0%
 ---
 # MDVA-43167：管理订单网格批量操作不适用于多页
@@ -41,9 +42,7 @@ MDVA-43167修补程序修复了以下问题：当管理员用户选择所有订�
 
 * Adobe Commerce（所有部署方法） 2.4.2 - 2.4.4
 
->[!NOTE]
->
->该修补程序可能适用于具有新的Quality Patches Tool版本的其他版本。 要检查修补程序是否与您的Adobe Commerce版本兼容，请将`magento/quality-patches`包更新到最新版本，并在[[!DNL Quality Patches Tool]：搜索修补程序页面](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md)上检查兼容性。 使用修补程序ID作为搜索关键字来查找修补程序。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 问题
 
@@ -54,8 +53,8 @@ MDVA-43167修补程序修复了以下问题：当管理员用户选择所有订�
 1. 购买任何产品三次，以创建三张订单。
 1. 导航到&#x200B;**销售订单网格**。
 1. 将分页更改为自定义值2。
-1. 全选。
-1. 选择&#x200B;**保留成批操作**。
+1. Select全部。
+1. Select **保持批量操作**。
 
 <u>预期的结果</u>：
 

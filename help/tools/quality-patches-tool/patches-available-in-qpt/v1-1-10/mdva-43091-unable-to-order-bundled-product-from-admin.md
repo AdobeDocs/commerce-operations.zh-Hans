@@ -24,9 +24,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '458'
+source-wordcount: '403'
 ht-degree: 0%
 ---
 # MDVA-43091：无法从管理员处订购捆绑产品
@@ -43,9 +44,7 @@ MDVA-43091修补程序解决了用户无法从Commerce管理员订购捆绑产�
 
 * Adobe Commerce（所有部署方法） 2.4.3 - 2.4.3-p1
 
->[!NOTE]
->
->该修补程序可能适用于具有新的Quality Patches Tool版本的其他版本。 要检查修补程序是否与您的Adobe Commerce版本兼容，请将`magento/quality-patches`包更新到最新版本，并在[[!DNL Quality Patches Tool]：搜索修补程序页面](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md)上检查兼容性。 使用修补程序ID作为搜索关键字来查找修补程序。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 问题
 
@@ -58,7 +57,7 @@ MDVA-43091修补程序解决了用户无法从Commerce管理员订购捆绑产�
 1. 创建具有两个选项的捆绑产品。
 1. 在前端创建客户帐户。
 1. 转到&#x200B;**管理员** > **销售** > **订单** > **创建新订单**。
-   * 选择刚刚创建的客户帐户。
+   * Select是刚刚创建的客户帐户。
    * 尝试将捆绑的产品添加到购物车。
 
 <u>预期的结果</u>：

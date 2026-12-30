@@ -21,9 +21,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '400'
+source-wordcount: '341'
 ht-degree: 0%
 ---
 # ACSD-52095：导出CSV时[!UICONTROL Manage Stock]值错误
@@ -40,9 +41,7 @@ ACSD-52095修补程序修复了在导出CSV时产品`manage_stock`值错误的�
 
 * Adobe Commerce（所有部署方法） 2.3.7 - 2.4.5-p3
 
->[!NOTE]
->
->该修补程序可能适用于具有新[!DNL Quality Patches Tool]发行版本的其他版本。 要检查修补程序是否与您的Adobe Commerce版本兼容，请将`magento/quality-patches`包更新到最新版本，并在[[!DNL Quality Patches Tool]：搜索修补程序页面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans)上检查兼容性。 使用修补程序ID作为搜索关键字来查找修补程序。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 问题
 
@@ -53,11 +52,11 @@ ACSD-52095修补程序修复了在导出CSV时产品`manage_stock`值错误的�
 1. 转到&#x200B;**[!UICONTROL Admin]** > **[!UICONTROL Store]** > **[!UICONTROL Configuration]** > **[!UICONTROL Catalog]** > **[!UICONTROL Inventory]** > **[!UICONTROL Product Stock Options]**&#x200B;并设置&#x200B;**[!UICONTROL Manage Stock]** = *[!UICONTROL No]*。
 1. 创建新产品并保存它。
 1. 转到&#x200B;**[!UICONTROL System]** > **[!UICONTROL Export]**。
-1. 选择&#x200B;*[!UICONTROL Entity Type]* = *[!UICONTROL Products]*&#x200B;并导出产品。
+1. Select *[!UICONTROL Entity Type]* = *[!UICONTROL Products]*&#x200B;并导出产品。
 1. 检查生成的CSV文件： `manage_stock` = 0， `use_config_manage_stock` = 1。
 1. 再次转到&#x200B;**[!UICONTROL Admin]** > **[!UICONTROL Store]** > **[!UICONTROL Configuration]** > **[!UICONTROL Catalog]** > **[!UICONTROL Inventory]** > **[!UICONTROL Product Stock Options]**，并设置&#x200B;**[!UICONTROL Manage Stock]** = *[!UICONTROL Yes]*。
 1. 转到&#x200B;**系统** > **导出**。
-选择&#x200B;*[!UICONTROL Entity Type]* = *[!UICONTROL Products and export the products]*。
+Select *[!UICONTROL Entity Type]* = *[!UICONTROL Products and export the products]*。
 1. 检查生成的CSV文件： `manage_stock` = 0， `use_config_manage_stock` = 1。
 1. 在管理员中打开产品，转到&#x200B;**[!UICONTROL Advanced Inventory]**&#x200B;并检查&#x200B;**[!UICONTROL Manage Stock]**&#x200B;值。
 

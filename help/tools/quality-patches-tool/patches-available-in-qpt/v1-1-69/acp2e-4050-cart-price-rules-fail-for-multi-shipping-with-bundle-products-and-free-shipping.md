@@ -21,9 +21,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '371'
+source-wordcount: '312'
 ht-degree: 0%
 ---
 # ACP2E-4050： **[!UICONTROL Free Shipping]**&#x200B;未应用于多配送结帐
@@ -40,9 +41,7 @@ ACP2E-4050修补程序修复了以下问题：**[!UICONTROL Cart Price Rules]**&
 
 * Adobe Commerce（所有部署方法） 2.4.5 - 2.4.7-p6
 
->[!NOTE]
->
->该修补程序可能适用于具有新[!DNL Quality Patches Tool]发行版本的其他版本。 要检查修补程序是否与您的Adobe Commerce版本兼容，请将`magento/quality-patches`包更新到最新版本，并在[[!DNL Quality Patches Tool]：搜索修补程序页面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans)上检查兼容性。 使用修补程序ID作为搜索关键字来查找修补程序。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 问题
 
@@ -69,7 +68,7 @@ If ALL of these conditions are TRUE:
    * 雪碧瑜伽伴侣套装。
 1. 打开购物车并验证&#x200B;**[!UICONTROL Free Shipping]**&#x200B;选项是否可用。
 1. 单击&#x200B;**[!UICONTROL Check Out with Multiple Addresses]**。
-1. 为简单产品选择其他送货地址。
+1. Select为简单产品提供了其他送货地址。
 1. 单击&#x200B;**[!UICONTROL Go to Shipping Information]**。
 
 <u>预期的结果</u>：

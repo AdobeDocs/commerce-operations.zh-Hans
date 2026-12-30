@@ -24,9 +24,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '500'
+source-wordcount: '445'
 ht-degree: 0%
 ---
 # MDVA-43201：使用具有区域设置PT的DOB字段时出错
@@ -43,9 +44,7 @@ MDVA-43201修补程序解决了在客户注册表中使用葡萄牙语言环境�
 
 * Adobe Commerce（所有部署方法） 2.4.2 - 2.4.3-p1
 
->[!NOTE]
->
->该修补程序可能适用于具有新的Quality Patches Tool版本的其他版本。 要检查修补程序是否与您的Adobe Commerce版本兼容，请将`magento/quality-patches`包更新到最新版本，并在[[!DNL Quality Patches Tool]：搜索修补程序页面](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md)上检查兼容性。 使用修补程序ID作为搜索关键字来查找修补程序。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 问题
 
@@ -61,7 +60,7 @@ MDVA-43201修补程序解决了在客户注册表中使用葡萄牙语言环境�
 1. 重新索引并清除缓存。
 1. 转到&#x200B;**商店** > **属性** > **客户**。
 1. 打开DOB客户属性并将&#x200B;**Show on Storefront**&#x200B;设置为&#x200B;**是**。
-1. 从&#x200B;**表单中选择要在**&#x200B;中使用的全部。
+1. 从&#x200B;**表单到**&#x200B;使用的Select。
 1. 保存属性。
 1. 转到前端的“创建新帐户”页面。
 

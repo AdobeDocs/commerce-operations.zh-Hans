@@ -23,10 +23,11 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '432'
-ht-degree: 5%
+source-wordcount: '373'
+ht-degree: 6%
 ---
 # ACSD-56246：计划产品更新将清除多选属性值
 
@@ -42,9 +43,7 @@ ACSD-56246修补程序修复了计划产品更新时清除多选属性值的问�
 
 * Adobe Commerce（所有部署方法） 2.4.6 - 2.4.6-p3
 
->[!NOTE]
->
->该修补程序可能适用于具有新[!DNL Quality Patches Tool]发行版本的其他版本。 要检查修补程序是否与您的Adobe Commerce版本兼容，请将`magento/quality-patches`包更新到最新版本，并在[[!DNL Quality Patches Tool]：搜索修补程序页面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans)上检查兼容性。 使用修补程序ID作为搜索关键字来查找修补程序。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 问题
 
@@ -56,7 +55,7 @@ ACSD-56246修补程序修复了计划产品更新时清除多选属性值的问�
 1. 转到&#x200B;**[!UICONTROL Admin]** > **[!UICONTROL Stores]** > **[!UICONTROL Attributes]** > **[!UICONTROL Product]**&#x200B;并创建以下属性：
 
    * 默认标签：项目
-   * 商店所有者的目录输入类型：多选
+   * 商店所有者的目录输入类型：多个Select
    * 管理选项（属性的值）：Choice、Sunscape、Safetyshield
    * 属性代码：customer_program
    * 范围：全局
@@ -70,7 +69,7 @@ ACSD-56246修补程序修复了计划产品更新时清除多选属性值的问�
    `bin/magento setup:perf:generate-fixtures setup/performance-toolkit/profiles/ce/small.xml`.
 1. 运行
    `bin/magento setup:upgrade`.
-1. 转到&#x200B;**[!UICONTROL Admin]** >选择任何简单产品>选择项目属性中的所有项目>单击&#x200B;**[!UICONTROL Save the product]**。
+1. 转到&#x200B;**[!UICONTROL Admin]** >选择任何简单产品> Select项目属性中的所有项目>单击&#x200B;**[!UICONTROL Save the product]**。
 1. 安排在下一分钟更新此产品，并运行以下命令以使内容暂存正常运行：
    `for i in {1..100}; do bin/magento cron:run; done`.
 

@@ -17,9 +17,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '503'
+source-wordcount: '448'
 ht-degree: 0%
 ---
 # MDVA-39713：用户能够编辑活动计划更新的开始时间
@@ -36,9 +37,7 @@ MDVA-39713修补程序修复了用户能够编辑活动计划更新的开始时�
 
 * Adobe Commerce（所有部署方法） 2.3.0 - 2.3.6
 
->[!NOTE]
->
->该修补程序可能适用于具有新的Quality Patches Tool版本的其他版本。 要检查修补程序是否与您的Adobe Commerce版本兼容，请将`magento/quality-patches`包更新到最新版本，并在[[!DNL Quality Patches Tool]：搜索修补程序页面](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md)上检查兼容性。 使用修补程序ID作为搜索关键字来查找修补程序。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 问题
 
@@ -47,7 +46,7 @@ MDVA-39713修补程序修复了用户能够编辑活动计划更新的开始时�
 <u>重现步骤</u>：
 
 1. 创建新的CMS页面。
-1. 选择&#x200B;**计划新更新**&#x200B;并将&#x200B;**开始日期**&#x200B;设置为当前的+1分钟。
+1. Select **计划新更新**&#x200B;并将&#x200B;**开始日期**&#x200B;设置为当前+1分钟。
 1. 在本地环境中运行命令`bin/magento cron:run --group=staging`以激活计划更新。 等待几分钟，然后检查计划是否处于活动状态。
 1. 一旦调度处于活动状态，请刷新该页。
 1. 在“计划的更改”部分单击&#x200B;**查看/编辑**。

@@ -17,9 +17,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '508'
+source-wordcount: '453'
 ht-degree: 0%
 ---
 # MDVA-41046：具有自定义选项的简单产品不可用于分配
@@ -36,9 +37,7 @@ MDVA-41046修补程序解决了具有自定义选项的简单产品无法分配�
 
 * Adobe Commerce（所有部署方法） 2.3.0 - 2.4.3-p1
 
->[!NOTE]
->
->该修补程序可能适用于具有新的Quality Patches Tool版本的其他版本。 要检查修补程序是否与您的Adobe Commerce版本兼容，请将`magento/quality-patches`包更新到最新版本，并在[[!DNL Quality Patches Tool]：搜索修补程序页面](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md)上检查兼容性。 使用修补程序ID作为搜索关键字来查找修补程序。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 问题
 
@@ -51,7 +50,7 @@ MDVA-41046修补程序解决了具有自定义选项的简单产品无法分配�
 1. 保存简单产品。
 1. 现在，转到创建可配置产品页面。
 1. 执行“创建配置”向导，并确保选择&#x200B;*黄色*&#x200B;作为属性颜色。
-1. 不保存可配置产品，从选择下拉列表中选择“选择其他产品”选项。
+1. 不保存可配置产品，请从Select下拉列表中选择“选择其他产品”选项。
 1. 这将打开按颜色属性黄色过滤的产品网格。 现在，选择之前使用可自定义选项创建的简单产品。
 1. 保存可配置产品。
 

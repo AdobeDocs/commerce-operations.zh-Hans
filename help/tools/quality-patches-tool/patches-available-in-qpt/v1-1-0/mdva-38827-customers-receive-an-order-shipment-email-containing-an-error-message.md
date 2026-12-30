@@ -23,9 +23,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '568'
+source-wordcount: '513'
 ht-degree: 0%
 ---
 # MDVA-38827：客户通过电子邮件收到订单发运错误
@@ -42,9 +43,7 @@ MDVA-38827修补程序修复了客户收到包含以下错误消息的订单装�
 
 Adobe Commerce（所有部署方法） 2.3.3-p1 - 2.4.2-p1
 
->[!NOTE]
->
->该修补程序可能适用于具有新的Quality Patches Tool版本的其他版本。 要检查修补程序是否与您的Adobe Commerce版本兼容，请将`magento/quality-patches`包更新到最新版本，并在[[!DNL Quality Patches Tool]：搜索修补程序页面](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md)上检查兼容性。 使用修补程序ID作为搜索关键字来查找修补程序。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 问题
 
@@ -53,12 +52,12 @@ Adobe Commerce（所有部署方法） 2.3.3-p1 - 2.4.2-p1
 <u>重现步骤</u>：
 
 1. 转到&#x200B;**营销** > **通信** > **电子邮件模板**，然后选择&#x200B;**添加新模板**。
-   * 选择&#x200B;**Magento Sales** > **新装运**。
+   * Select **Magento Sales** > **新装运**。
    * 单击&#x200B;**加载模板**。
    * 添加模板名称（例如，核心送货模板）并单击&#x200B;**保存**。
 1. 转到&#x200B;**商店** >设置> **配置** > **销售** > **销售电子邮件**：
    * 启用&#x200B;**装运注释**。
-   * 在Shipment Comment Email Template and Shipment Comment Email Template for Guest下选择&#x200B;**Core Shipping Template**（参阅步骤1中的“Add a template name”部分）。
+   * Select **核心送货模板**（请参阅步骤1中的“添加模板名称”部分）位于“送货注释电子邮件模板”和“来宾送货注释电子邮件模板”下。
 1. 下订单。 转到“管理”面板> **销售** > **订单**，单击&#x200B;**查看**，然后发送该订单。
 1. 订单状态将从“待处理”更改为“正在处理”。
 1. 单击左侧边栏菜单上的&#x200B;**装运**，然后单击&#x200B;**查看**&#x200B;以查看订单。

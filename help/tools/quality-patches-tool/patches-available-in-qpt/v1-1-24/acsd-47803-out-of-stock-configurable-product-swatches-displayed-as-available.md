@@ -21,9 +21,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '420'
+source-wordcount: '361'
 ht-degree: 0%
 ---
 # ACSD-47803：缺货的可配置产品色板显示为可用
@@ -40,9 +41,7 @@ ACSD-47803修补程序修复了缺货的可配置产品样本显示为可用的�
 
 * Adobe Commerce（所有部署方法） 2.4.0 - 2.4.5-p1
 
->[!NOTE]
->
->该修补程序可能适用于具有新[!DNL Quality Patches Tool]发行版本的其他版本。 要检查修补程序是否与您的Adobe Commerce版本兼容，请将`magento/quality-patches`包更新到最新版本，并在[[!DNL Quality Patches Tool]：搜索修补程序页面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans)上检查兼容性。 使用修补程序ID作为搜索关键字来查找修补程序。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 问题
 
@@ -58,7 +57,7 @@ ACSD-47803修补程序修复了缺货的可配置产品样本显示为可用的�
 1. 再次从管理员中导航到&#x200B;**[!UICONTROL Catalog]** > **[!UICONTROL Products]**，并在产品编辑页面中编辑可配置产品（例如，如果您使用的是示例数据，则为“WB04” SKU）：
    * 对于其中一个配置变体，将数量设置为&#x200B;*0*（例如，对于“WB04-M-Purple”）。
 1. 现在，在店面中打开可配置产品。
-1. 选择零库存（即“M”）的可配置变体的产品大小。
+1. Select零库存（即“M”）的可配置变体的产品大小。
 
 <u>预期的结果</u>：
 
@@ -83,4 +82,4 @@ ACSD-47803修补程序修复了缺货的可配置产品样本显示为可用的�
 * [使用[!UICONTROL Quality Patches Tool]指南中的 [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md)检查修补程序是否可用于您的Adobe Commerce问题。
 
 
-有关QPT中其他可用修补程序的信息，请参阅[!DNL Quality Patches Tool]指南中的[[!DNL Quality Patches Tool]：搜索修补程序](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans)。
+有关QPT中其他可用修补程序的信息，请参阅[!DNL Quality Patches Tool]指南中的[[!DNL Quality Patches Tool]：搜索修补程序](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html)。

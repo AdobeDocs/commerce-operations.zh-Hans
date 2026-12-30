@@ -1,6 +1,6 @@
 ---
 title: MDVA-38447：GraphQL响应中返回“不可见”可单独配置的子产品，导致MySQL查询缓慢
-description: MDVA-38447 Adobe Commerce修补程序修复了以下问题：GraphQL响应中返回“不可见”可单独配置的子产品，以及使用类别过滤器的GraphQL产品查询MySQL速度缓慢。 安装[Quality Patches Tool (QPT)](https://experienceleague.adobe.com/zh-hans/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.2后，即可使用此修补程序。 修补程序ID为MDVA-38447。 请注意，该问题计划在Adobe Commerce 2.4.4中修复。
+description: MDVA-38447 Adobe Commerce修补程序修复了以下问题：GraphQL响应中返回“不可见”可单独配置的子产品，以及使用类别过滤器的GraphQL产品查询MySQL速度缓慢。 安装[Quality Patches Tool (QPT)](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.2后，即可使用此修补程序。 修补程序ID为MDVA-38447。 请注意，该问题计划在Adobe Commerce 2.4.4中修复。
 feature: B2B, GraphQL, Categories, Configuration, Products, Services
 role: Admin
 exl-id: d97297c5-e8e8-407b-b43b-033937426fe2
@@ -34,9 +34,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '528'
+source-wordcount: '473'
 ht-degree: 1%
 ---
 # MDVA-38447：GraphQL响应中返回“不可见”可单独配置的子产品，导致MySQL查询缓慢
@@ -53,9 +54,7 @@ MDVA-38447 Adobe Commerce修补程序修复了以下问题：GraphQL响应中返
 
 * Adobe Commerce（所有部署方法） 2.4.2 - 2.4.3
 
->[!NOTE]
->
->该修补程序可能适用于具有新的Quality Patches Tool版本的其他版本。 要检查修补程序是否与您的Adobe Commerce版本兼容，请将`magento/quality-patches`包更新到最新版本，并在[[!DNL Quality Patches Tool]：搜索修补程序页面](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md)上检查兼容性。 使用修补程序ID作为搜索关键字来查找修补程序。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 问题
 

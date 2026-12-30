@@ -21,9 +21,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '354'
+source-wordcount: '295'
 ht-degree: 0%
 ---
 # ACP2E-3767：保存捆绑产品后，将重新显示最后一个捆绑选项
@@ -40,9 +41,7 @@ ACP2E-3767修补程序修复了在保存捆绑产品后重新显示最后一个�
 
 * Adobe Commerce（所有部署方法） 2.4.4 - 2.4.8-p1
 
->[!NOTE]
->
->该修补程序可能适用于具有新[!DNL Quality Patches Tool]发行版本的其他版本。 要检查修补程序是否与您的Adobe Commerce版本兼容，请将`magento/quality-patches`包更新到最新版本，并在[[!DNL Quality Patches Tool]：搜索修补程序页面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans)上检查兼容性。 使用修补程序ID作为搜索关键字来查找修补程序。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 问题
 
@@ -51,14 +50,14 @@ ACP2E-3767修补程序修复了在保存捆绑产品后重新显示最后一个�
 <u>重现步骤</u>：
 
 1. 转到&#x200B;**[!UICONTROL Catalog]** > **[!UICONTROL Products]** > **[!UICONTROL Add Product]**。
-1. 从下拉列表中选择&#x200B;**[!UICONTROL Simple Product]**。
+1. 下拉菜单中的Select **[!UICONTROL Simple Product]**。
 1. 输入所需数据并保存。
 1. 转到&#x200B;**[!UICONTROL Catalog]** > **[!UICONTROL Products]** > **[!UICONTROL Add Product]**。
-1. 从下拉列表中选择&#x200B;**[!UICONTROL Bundle Product]**。
+1. 下拉菜单中的Select **[!UICONTROL Bundle Product]**。
 1. 输入所需数据。
 1. 在捆绑包项目中，单击&#x200B;**[!UICONTROL Add Option]**。
 1. 向新选项添加标题，然后单击&#x200B;**[!UICONTROL Add Products to Option]**。
-1. 选择之前创建的简单产品，然后选择&#x200B;**[!UICONTROL Add Selected Products]**。
+1. Select之前创建的简单产品，然后&#x200B;**[!UICONTROL Add Selected Products]**。
 1. 保存捆绑包产品。
 1. 删除捆绑包选项并保存。
 

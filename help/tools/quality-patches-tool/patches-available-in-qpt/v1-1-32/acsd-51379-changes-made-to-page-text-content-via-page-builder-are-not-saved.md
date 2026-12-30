@@ -1,17 +1,16 @@
 ---
-title: ACSD-51379：未保存通过 [!DNL Page Builder] 对页面文本内容所做的更改
-description: 应用ACSD-51379修补程序以修复通过 [!DNL Page Builder] 对页面文本内容所做的更改未保存的Adobe Commerce问题。
+title: ACSD-51379：未保存通过[!DNL Page Builder]对页面文本内容所做的更改
+description: 应用ACSD-51379修补程序以修复通过[!DNL Page Builder]对页面文本内容所做的更改未保存的Adobe Commerce问题。
 feature: Page Builder, Page Content
 role: Admin
 exl-id: 03fc2865-04b6-4330-b80c-8d694baa8c88
 type: Troubleshooting
-source-git-commit: 14c28ca8eec3348b2289b0fce2f30b563c7debe0
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '413'
+source-wordcount: '356'
 ht-degree: 0%
-
 ---
-
 # ACSD-51379：未保存通过[!DNL Page Builder]对页面文本内容所做的更改
 
 ACSD-51379修补程序修复了通过[!DNL Page Builder]对页面文本内容所做的更改未保存的问题。 安装[[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.32时，此修补程序可用。 修补程序ID为ACSD-51379。 请注意，该问题计划在Adobe Commerce 2.4.7中修复。
@@ -26,9 +25,7 @@ ACSD-51379修补程序修复了通过[!DNL Page Builder]对页面文本内容所
 
 * Adobe Commerce（所有部署方法） 2.3.7 - 2.4.6-p1
 
->[!NOTE]
->
->该修补程序可能适用于具有新[!DNL Quality Patches Tool]发行版本的其他版本。 要检查修补程序是否与您的Adobe Commerce版本兼容，请将`magento/quality-patches`包更新到最新版本，并在[[!DNL Quality Patches Tool]：搜索修补程序页面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans)上检查兼容性。 使用修补程序ID作为搜索关键字来查找修补程序。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 问题
 

@@ -28,9 +28,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '393'
+source-wordcount: '336'
 ht-degree: 0%
 ---
 # ACSD-46869：可配置产品未在签出时使用REST API进行更新
@@ -47,9 +48,7 @@ ACSD-46869修补程序修复了可配置产品在签出时未使用REST API进�
 
 * Adobe Commerce（所有部署方法） 2.4.4 - 2.4.5
 
->[!NOTE]
->
->该修补程序可能适用于具有新[!DNL Quality Patches Tool]发行版本的其他版本。 要检查修补程序是否与您的Adobe Commerce版本兼容，请将`magento/quality-patches`包更新到最新版本，并在[[!DNL QPT] 登陆页面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans)上检查兼容性。 使用修补程序ID作为搜索关键字来查找修补程序。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 问题
 
@@ -58,7 +57,7 @@ ACSD-46869修补程序修复了可配置产品在签出时未使用REST API进�
 <u>重现步骤</u>：
 
 1. 创建具有颜色和大小属性的可配置产品。
-1. 选择&#x200B;**[!UICONTROL Options]**&#x200B;并将产品添加到购物车。
+1. Select **[!UICONTROL Options]**&#x200B;并将产品添加到购物车。
 1. 转到&#x200B;**[!UICONTROL Checkout]**，多次更新大小（数量除外），然后检查请求和响应。
 1. 更新大小时，您会获得以下响应。
 

@@ -24,9 +24,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '415'
+source-wordcount: '356'
 ht-degree: 0%
 ---
 # ACSD-66865：保存&#x200B;**[!UICONTROL Catalog Price Rule]**&#x200B;将使索引器失效，并且提供替代方法，以仅对受影响的产品重新索引
@@ -43,9 +44,7 @@ ACSD-66865修补程序修复了保存&#x200B;**[!UICONTROL Catalog Price Rule]**
 
 * Adobe Commerce（所有部署方法） 2.4.7 - 2.4.7-p6
 
->[!NOTE]
->
->该修补程序可能适用于具有新[!DNL Quality Patches Tool]发行版本的其他版本。 要检查修补程序是否与您的Adobe Commerce版本兼容，请将`magento/quality-patches`包更新到最新版本，并在[[!DNL Quality Patches Tool]：搜索修补程序页面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans)上检查兼容性。 使用修补程序ID作为搜索关键字来查找修补程序。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 问题
 

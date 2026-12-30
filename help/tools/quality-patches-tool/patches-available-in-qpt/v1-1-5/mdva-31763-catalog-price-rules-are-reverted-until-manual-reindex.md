@@ -21,9 +21,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '520'
+source-wordcount: '465'
 ht-degree: 0%
 ---
 # MDVA-31763：将还原目录价格规则，直到手动重新编入索引
@@ -40,9 +41,7 @@ MDVA-31763修补程序解决了在手动重新索引之前恢复目录价格规�
 
 * Adobe Commerce（所有部署方法） 2.3.0 - 2.4.3-p1
 
->[!NOTE]
->
->该修补程序可能适用于具有新的Quality Patches Tool版本的其他版本。 要检查修补程序是否与您的Adobe Commerce版本兼容，请将`magento/quality-patches`包更新到最新版本，并在[[!DNL Quality Patches Tool]：搜索修补程序页面](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md)上检查兼容性。 使用修补程序ID作为搜索关键字来查找修补程序。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 问题
 
@@ -54,7 +53,7 @@ MDVA-31763修补程序解决了在手动重新索引之前恢复目录价格规�
 1. 转到&#x200B;**商店** > **属性** > **产品**&#x200B;并搜索“制造商”属性。
    * 添加几个选项并将“用于促销规则条件”设置为&#x200B;*是*。
 1. 转到&#x200B;**存储** > **属性** > **属性集**。
-   * 选择默认属性集并添加“manufacturer”属性。
+   * Select默认属性集并添加“manufacturer”属性。
 1. 创建具有几个变体的可配置产品。
 1. 为之前创建的可配置产品设置“制造商”属性值。
 1. 创建目录规则：

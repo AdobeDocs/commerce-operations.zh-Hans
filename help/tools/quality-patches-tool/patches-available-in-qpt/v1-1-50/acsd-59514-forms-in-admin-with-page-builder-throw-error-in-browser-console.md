@@ -1,17 +1,16 @@
 ---
-title: ACSD-59514：管理员中的Forms在浏览器控制台中出现 [!DNL Page Builder] throw错误
-description: 应用ACSD-59514修补程序以修复Adobe Commerce问题：管理员中带有 [!DNL Page Builder] 抛出的表单错误“[!DNL Page Builder]”呈现5秒钟，并且未释放锁定。 在浏览器控制台中提交表单后，无法保存更改。
+title: ACSD-59514：管理员中的Forms在浏览器控制台中抛出[!DNL Page Builder]错误
+description: 应用ACSD-59514修补程序以修复Adobe Commerce问题：具有[!DNL Page Builder]的管理员中的表单抛出“[!DNL Page Builder]”错误，该错误持续呈现5秒且未释放锁定。 在浏览器控制台中提交表单后，无法保存更改。
 feature: Page Builder
 role: Admin, Developer
 exl-id: 3d1167d2-0a75-48ac-bc31-5bbd3c4a409e
 type: Troubleshooting
-source-git-commit: 14c28ca8eec3348b2289b0fce2f30b563c7debe0
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '440'
+source-wordcount: '383'
 ht-degree: 0%
-
 ---
-
 # ACSD-59514：管理员中的Forms在浏览器控制台中抛出[!DNL Page Builder]错误
 
 ACSD-59514修补程序修复了Admin中具有[!DNL Page Builder]的表单抛出错误&#x200B;*[!DNL Page Builder]且呈现5秒而没有释放锁定的问题。* 在浏览器控制台中提交表单后，无法保存更改。 安装[[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.50时，此修补程序可用。 修补程序ID为ACSD-59514。 请注意，该问题计划在Adobe Commerce 2.4.8中修复。
@@ -26,9 +25,7 @@ ACSD-59514修补程序修复了Admin中具有[!DNL Page Builder]的表单抛出�
 
 * Adobe Commerce（所有部署方法） 2.4.4 - 2.4.6-p7
 
->[!NOTE]
->
->该修补程序可能适用于具有新[!DNL Quality Patches Tool]发行版本的其他版本。 要检查修补程序是否与您的Adobe Commerce版本兼容，请将`magento/quality-patches`包更新到最新版本，并在[[!DNL Quality Patches Tool]：搜索修补程序页面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans)上检查兼容性。 使用修补程序ID作为搜索关键字来查找修补程序。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 问题
 
@@ -41,7 +38,7 @@ ACSD-59514修补程序修复了Admin中具有[!DNL Page Builder]的表单抛出�
 <u>重现步骤</u>：
 
 1. 打开管理面板并单击[!UICONTROL Content]按钮。
-1. 选择块并编辑块。
+1. Select块并编辑块。
 1. 更改内容并单击[!UICONTROL Save]。
 1. 打开控制台并查看错误消息。
 
