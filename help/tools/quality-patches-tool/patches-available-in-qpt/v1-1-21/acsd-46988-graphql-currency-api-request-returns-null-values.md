@@ -1,6 +1,6 @@
 ---
 title: ACSD-46988：GraphQL货币API请求返回null值
-description: ACSD-46988修补程序修复了GraphQL货币API请求为自定义货币返回null值的问题。 安装[Quality Patches Tool (QPT)](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.21后，即可使用此修补程序。 修补程序ID为ACSD-46988。 请注意，该问题计划在Adobe Commerce 2.4.6中修复。
+description: ACSD-46988修补程序修复了GraphQL货币API请求为自定义货币返回null值的问题。 安装[Quality Patches Tool (QPT)](https://experienceleague.adobe.com/zh-hans/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.21后，即可使用此修补程序。 修补程序ID为ACSD-46988。 请注意，该问题计划在Adobe Commerce 2.4.6中修复。
 feature: REST, GraphQL
 role: Admin
 exl-id: 276d2c75-6e7f-4888-b4d2-ac96bea93fc1
@@ -106,4 +106,4 @@ GraphQL货币API请求为自定义货币返回null值。
 * 已发布[质量修补程序工具：支持知识库中用于自助提供质量修补程序](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md)的新工具。
 * [使用[!DNL Quality Patches Tool]指南中的Quality Patches Tool](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md)，检查修补程序是否可用于Adobe Commerce问题。
 
-有关QPT中其他可用修补程序的信息，请参阅Quality Patches Tool指南中的[[!DNL Quality Patches Tool]：搜索修补程序](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html)。
+有关QPT中其他可用修补程序的信息，请参阅Quality Patches Tool指南中的[[!DNL Quality Patches Tool]：搜索修补程序](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hans)。

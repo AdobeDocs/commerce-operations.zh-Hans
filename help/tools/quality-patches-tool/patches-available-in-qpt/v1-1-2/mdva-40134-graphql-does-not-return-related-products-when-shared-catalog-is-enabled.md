@@ -1,6 +1,6 @@
 ---
 title: MDVA-40134：启用共享目录后，GraphQL未返回相关产品
-description: MDVA-40134修补程序修复了在启用共享目录后，GraphQL未返回相关产品的问题。 安装[Quality Patches Tool (QPT)](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.2后，即可使用此修补程序。 修补程序ID为MDVA-40134。 请注意，Adobe Commerce 2.4.3中已修复此问题。
+description: MDVA-40134修补程序修复了在启用共享目录后，GraphQL未返回相关产品的问题。 安装[Quality Patches Tool (QPT)](https://experienceleague.adobe.com/zh-hans/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.2后，即可使用此修补程序。 修补程序ID为MDVA-40134。 请注意，Adobe Commerce 2.4.3中已修复此问题。
 feature: B2B, Catalog Management, GraphQL, Products
 role: Admin
 exl-id: 5d31e042-4396-40ce-8bf1-63ad9a55214d
@@ -93,7 +93,7 @@ GraphQL响应中将显示相关产品。
 要应用单独的修补程序，请根据您的部署方法使用以下链接：
 
 * Adobe Commerce或Magento Open Source内部部署： [!DNL Quality Patches Tool]指南中的[[!DNL Quality Patches Tool] >使用情况](/help/tools/quality-patches-tool/usage.md)。
-* 云基础架构上的Adobe Commerce：云基础架构上的Commerce指南中的[升级和修补程序>应用修补程序](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
+* 云基础架构上的Adobe Commerce：云基础架构上的Commerce指南中的[升级和修补程序>应用修补程序](https://experienceleague.adobe.com/zh-hans/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
 
 ## 相关阅读
 
