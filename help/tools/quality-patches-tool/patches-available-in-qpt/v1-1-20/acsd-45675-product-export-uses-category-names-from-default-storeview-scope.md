@@ -1,6 +1,6 @@
 ---
 title: ACSD-45675：产品导出使用默认商店视图范围内的类别名称
-description: ACSD-45675修补程序修复了产品导出使用默认商店视图范围内的类别名称的问题。 安装[Quality Patches Tool (QPT)](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.20后，即可使用此修补程序。 修补程序ID为ACSD-45675。 请注意，该问题计划在Adobe Commerce 2.4.6中修复。
+description: ACSD-45675修补程序修复了产品导出使用默认商店视图范围内的类别名称的问题。 安装[Quality Patches Tool (QPT)](https://experienceleague.adobe.com/zh-hans/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.20后，即可使用此修补程序。 修补程序ID为ACSD-45675。 请注意，该问题计划在Adobe Commerce 2.4.6中修复。
 feature: Categories, Data Import/Export, Products
 role: Admin
 exl-id: ebe72038-511d-43e1-bd65-e5b468342f05
@@ -78,7 +78,7 @@ ACSD-45675修补程序修复了产品导出使用默认商店视图范围内的�
 要应用单独的修补程序，请根据您的部署方法使用以下链接：
 
 * Adobe Commerce或Magento Open Source内部部署： Quality Patches Tool指南中的[[!DNL Quality Patches Tools] >用法](/help/tools/quality-patches-tool/usage.md)。
-* 云基础架构上的Adobe Commerce：云基础架构上的Commerce指南中的[升级和修补程序>应用修补程序](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
+* 云基础架构上的Adobe Commerce：云基础架构上的Commerce指南中的[升级和修补程序>应用修补程序](https://experienceleague.adobe.com/zh-hans/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
 
 ## 相关阅读
 
